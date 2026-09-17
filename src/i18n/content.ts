@@ -18,11 +18,21 @@ import type { Lang } from './ui';
 
 // Shared external links and contact details (the same in every language).
 export const links = {
-  // SPOND sign-up form. Each group/season has its own form, so check this is
-  // the right one whenever `registrationOpen` is switched back on.
-  // Currently: Tigeren (ages 6–8), 2026/27 season.
-  spond:
-    'https://club.spond.com/landing/signup/tkdjunglinster/form/21544B5262F34BC798F71A3AA682DBFE',
+  // SPOND sign-up forms, one per group (Draachen has two: young people and
+  // adults). Each group/season has its own form, so check these are the right
+  // ones whenever `registrationOpen` is switched back on. Which of them are
+  // shown on the Join page is set by `join.signupForms` below.
+  // Currently: 2026/27 season.
+  spond: {
+    tigeren:
+      'https://club.spond.com/landing/signup/tkdjunglinster/form/21544B5262F34BC798F71A3AA682DBFE',
+    kobraen:
+      'https://club.spond.com/landing/signup/tkdjunglinster/form/9CCC51F5983C4A91AA3152A2CACD68A5',
+    draachenYouth:
+      'https://club.spond.com/landing/signup/tkdjunglinster/form/52334C03CB844B62AEE4C17B50B0FAB8',
+    draachenAdults:
+      'https://club.spond.com/landing/signup/tkdjunglinster/form/82FE84FF83C04448A43AA81D2B10B2CD',
+  },
   medical: 'https://sports.public.lu/fr/programs/medico-sportif.html',
   opFreinenMap: 'https://maps.app.goo.gl/58qX6RDSrLi1TZf38',
   lensterLyceeMap:
@@ -40,9 +50,10 @@ export const links = {
  *
  * IMPORTANT: the flag only turns the buttons on — it does not say *who* may
  * sign up. Which groups are open is stated in three places (all three
- * languages): `home.newsBanner`, `home.season.body` and `join.intro`. Update
- * those when the open groups change; they currently name the Tigeren group
- * (ages 6–8).
+ * languages): `home.newsBanner`, `home.season.body` and `join.intro`, and the
+ * Join page shows one button per entry in `join.signupForms`. Update all of
+ * those when the open groups change; they currently cover all three groups
+ * (Tigeren, Kobraen and Draachen).
  */
 export const registrationOpen = true;
 
@@ -65,6 +76,10 @@ interface SeasonBlock {
 interface NamedItem {
   name: string;
   desc: string;
+}
+interface SignupForm extends NamedItem {
+  /** Which SPOND form in `links.spond` the button opens. */
+  form: keyof typeof links.spond;
 }
 interface TimetableRow {
   day: string;
@@ -91,6 +106,8 @@ interface PageContent {
     signupTitle: string;
     signupBody: string;
     signupButton: string;
+    /** One sign-up button per open form, in the order listed. */
+    signupForms: SignupForm[];
     signupClosed: string;
     feesTitle: string;
     fees: Fee[];
@@ -141,11 +158,11 @@ export const content: Record<Lang, PageContent> = {
   en: {
     home: {
       newsBanner:
-        'Registrations for the 2026/27 season are open for our Tigeren group (children aged 6–8). Places in our other groups will be announced soon.',
+        'Registrations for the 2026/27 season are open for all our groups: Tigeren (ages 6–8), Kobraen (ages 9–11) and Draachen (ages 12 and up, including adults).',
       heroStatusClosed: 'Sign-ups open in August',
       season: {
         title: 'Join the club',
-        body: 'We’re a friendly, established club and we welcome new members every year. Sign-ups for the 2026/27 season are open now for our Tigeren group (children aged 6–8), and places in our other groups will be announced soon. The season starts on 3 September, and everyone who joins gets 3 free trial sessions to try us out.',
+        body: 'We’re a friendly, established club and we welcome new members every year. Sign-ups for the 2026/27 season are open now for all our groups: Tigeren (ages 6–8), Kobraen (ages 9–11) and Draachen (ages 12 and up, including adults). The season started on 3 September, and everyone who joins gets 3 free trial sessions to try us out.',
         closedNote:
           'Registrations for the 2026/27 season aren’t open yet — they open in August 2026. Get in touch any time and we’ll let you know when places are available:',
       },
@@ -157,11 +174,17 @@ export const content: Record<Lang, PageContent> = {
     },
     join: {
       intro:
-        'Each year we welcome new members to the club. Sign-ups for the 2026/27 season are open now for our Tigeren group (children aged 6–8), and places in our other groups will be announced soon. The season starts on 3 September, and everyone who joins gets 3 free trial sessions to try us out.',
+        'Each year we welcome new members to the club. Sign-ups for the 2026/27 season are open now for all our groups: Tigeren (ages 6–8), Kobraen (ages 9–11) and Draachen (ages 12 and up, including adults). The season started on 3 September, and everyone who joins gets 3 free trial sessions to try us out.',
       signupTitle: 'How to sign up',
       signupBody:
-        'Registration is handled through SPOND. Create your account and complete the sign-up form using the button below.',
+        'Registration is handled through SPOND. Choose the form for your group below, then create your account and complete the sign-up form.',
       signupButton: 'Sign up on SPOND',
+      signupForms: [
+        { form: 'tigeren', name: 'Tigeren', desc: 'Children, ages 6–8' },
+        { form: 'kobraen', name: 'Kobraen', desc: 'Children, ages 9–11' },
+        { form: 'draachenYouth', name: 'Draachen', desc: 'Young people, ages 12–16' },
+        { form: 'draachenAdults', name: 'Draachen', desc: 'Adults, 17 and over' },
+      ],
       signupClosed:
         'Registrations for the 2026/27 season open in August 2026. Get in touch and we’ll let you know as soon as places are available:',
       feesTitle: 'Membership fees',
@@ -188,30 +211,32 @@ export const content: Record<Lang, PageContent> = {
     },
     training: {
       intro:
-        'We train several groups by age and level, at two venues in Junglinster. Below are our groups and the weekly timetable.',
+        'We train several groups by age and level in Junglinster. Below are our groups and the weekly timetable.',
       groupsTitle: 'Our groups',
       groups: [
         { name: 'Tigeren', desc: 'Children, ages 6–8' },
         { name: 'Kobraen', desc: 'Children, ages 9–11' },
-        { name: 'Draachen', desc: 'Teenagers, 12 and up' },
+        { name: 'Draachen', desc: 'Teenagers and adults, 12 and up' },
       ],
       timetableTitle: 'Weekly timetable',
       colDay: 'Day',
       colVenue: 'Venue',
       colSessions: 'Sessions',
       timetable: [
-        {
-          day: 'Monday',
-          venue: 'Lënster Lycée',
-          sessions: ['18:00–19:00 Poomsae', '19:00–20:00 Body Combat'],
-        },
+        // No Monday training at the moment (September 2026). To bring it back,
+        // remove the // from these lines and from the Lënster Lycée venue below.
+        // {
+        //   day: 'Monday',
+        //   venue: 'Lënster Lycée',
+        //   sessions: ['18:00–19:00 Poomsae', '19:00–20:00 Body Combat'],
+        // },
         {
           day: 'Tuesday',
           venue: 'Op Freinen',
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–20:30 Draachen',
+            '19:00–21:00 Draachen',
           ],
         },
         {
@@ -220,13 +245,13 @@ export const content: Record<Lang, PageContent> = {
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–20:30 Draachen',
+            '19:00–21:00 Draachen',
           ],
         },
         {
           day: 'Saturday',
           venue: 'Op Freinen',
-          sessions: ['10:00–12:00 Competitors'],
+          sessions: ['10:00–12:00 Kyorugi Competitors'],
         },
       ],
       venuesTitle: 'Where we train',
@@ -236,11 +261,11 @@ export const content: Record<Lang, PageContent> = {
           desc: 'Main training hall (Tuesday, Thursday, Saturday).',
           map: links.opFreinenMap,
         },
-        {
-          name: 'Lënster Lycée',
-          desc: 'Monday sessions.',
-          map: links.lensterLyceeMap,
-        },
+        // {
+        //   name: 'Lënster Lycée',
+        //   desc: 'Monday sessions.',
+        //   map: links.lensterLyceeMap,
+        // },
       ],
       mapLabel: 'Open in Google Maps',
     },
@@ -250,9 +275,9 @@ export const content: Record<Lang, PageContent> = {
       storyTitle: 'Our story',
       story: [
         'The club was founded in Junglinster in April 2000 by a small group of enthusiastic athletes. What began as a modest experiment has grown into an established martial arts community, with members ranging from children aged 6 to adults, of all ages and levels.',
-        'Training takes place up to four days a week across multiple groups, structured to suit different ages and abilities. We primarily train in the “op Fréinen” sports hall in Junglinster, but also use Lënster Lycée.',
+        'Training takes place up to three days a week across multiple groups, structured to suit different ages and abilities. We train in the “op Fréinen” sports hall in Junglinster.',
         'Belt gradings are held twice a year, giving members a regular opportunity to demonstrate their progress.',
-        'Our programme is grounded in World Taekwondo and Kukkiwon tradition. Sessions cover technique, fitness, body control, and discipline, with regular work on self-defence, sparring, one-step sparring, and Poomsae.',
+        'Our programme is grounded in World Taekwondo and Kukkiwon tradition. Sessions cover technique, fitness, body control, and discipline, with regular work on self-defence, Kyorugi, one-step Kyorugi, and Poomsae.',
         'Beyond training, the club organises social events and camps throughout the season. We take pride in the atmosphere we have built: one that is welcoming, serious about the art, and genuinely enjoyable to be part of.',
         'We expect all members to conduct themselves with respect toward fellow athletes, coaches, and the spirit of the martial art. Anyone who fails to do so will not remain a member of the club.',
       ],
@@ -291,11 +316,11 @@ export const content: Record<Lang, PageContent> = {
   fr: {
     home: {
       newsBanner:
-        'Les inscriptions pour la saison 2026/27 sont ouvertes pour notre groupe Tigeren (enfants de 6 à 8 ans). Les places dans nos autres groupes seront annoncées prochainement.',
+        'Les inscriptions pour la saison 2026/27 sont ouvertes pour tous nos groupes : Tigeren (6 à 8 ans), Kobraen (9 à 11 ans) et Draachen (dès 12 ans, adultes compris).',
       heroStatusClosed: 'Inscriptions en août',
       season: {
         title: 'Rejoindre le club',
-        body: 'Nous sommes un club convivial et établi, et nous accueillons de nouveaux membres chaque année. Les inscriptions pour la saison 2026/27 sont ouvertes pour notre groupe Tigeren (enfants de 6 à 8 ans), et les places dans nos autres groupes seront annoncées prochainement. La saison commence le 3 septembre et chaque nouveau membre bénéficie de 3 séances d’essai gratuites pour nous découvrir.',
+        body: 'Nous sommes un club convivial et établi, et nous accueillons de nouveaux membres chaque année. Les inscriptions pour la saison 2026/27 sont ouvertes pour tous nos groupes : Tigeren (6 à 8 ans), Kobraen (9 à 11 ans) et Draachen (dès 12 ans, adultes compris). La saison a commencé le 3 septembre et chaque nouveau membre bénéficie de 3 séances d’essai gratuites pour nous découvrir.',
         closedNote:
           'Les inscriptions pour la saison 2026/27 ne sont pas encore ouvertes — elles ouvriront en août 2026. Contactez-nous à tout moment et nous vous préviendrons dès que des places seront disponibles :',
       },
@@ -307,11 +332,17 @@ export const content: Record<Lang, PageContent> = {
     },
     join: {
       intro:
-        'Chaque année, nous accueillons de nouveaux membres au club. Les inscriptions pour la saison 2026/27 sont ouvertes pour notre groupe Tigeren (enfants de 6 à 8 ans), et les places dans nos autres groupes seront annoncées prochainement. La saison commence le 3 septembre et chaque nouveau membre bénéficie de 3 séances d’essai gratuites pour nous découvrir.',
+        'Chaque année, nous accueillons de nouveaux membres au club. Les inscriptions pour la saison 2026/27 sont ouvertes pour tous nos groupes : Tigeren (6 à 8 ans), Kobraen (9 à 11 ans) et Draachen (dès 12 ans, adultes compris). La saison a commencé le 3 septembre et chaque nouveau membre bénéficie de 3 séances d’essai gratuites pour nous découvrir.',
       signupTitle: 'Comment s’inscrire',
       signupBody:
-        'Les inscriptions se font via SPOND. Créez votre compte et remplissez le formulaire d’inscription à l’aide du bouton ci-dessous.',
+        'Les inscriptions se font via SPOND. Choisissez ci-dessous le formulaire de votre groupe, puis créez votre compte et remplissez le formulaire d’inscription.',
       signupButton: 'S’inscrire sur SPOND',
+      signupForms: [
+        { form: 'tigeren', name: 'Tigeren', desc: 'Enfants, 6–8 ans' },
+        { form: 'kobraen', name: 'Kobraen', desc: 'Enfants, 9–11 ans' },
+        { form: 'draachenYouth', name: 'Draachen', desc: 'Jeunes, 12–16 ans' },
+        { form: 'draachenAdults', name: 'Draachen', desc: 'Adultes, 17 ans et plus' },
+      ],
       signupClosed:
         'Les inscriptions pour la saison 2026/27 ouvriront en août 2026. Contactez-nous et nous vous préviendrons dès que des places seront disponibles :',
       feesTitle: 'Cotisations',
@@ -340,30 +371,31 @@ export const content: Record<Lang, PageContent> = {
     },
     training: {
       intro:
-        'Nous entraînons plusieurs groupes selon l’âge et le niveau, sur deux sites à Junglinster. Voici nos groupes et l’horaire hebdomadaire.',
+        'Nous entraînons plusieurs groupes selon l’âge et le niveau, à Junglinster. Voici nos groupes et l’horaire hebdomadaire.',
       groupsTitle: 'Nos groupes',
       groups: [
         { name: 'Tigeren', desc: 'Enfants, 6–8 ans' },
         { name: 'Kobraen', desc: 'Enfants, 9–11 ans' },
-        { name: 'Draachen', desc: 'Adolescents, 12 ans et plus' },
+        { name: 'Draachen', desc: 'Adolescents et adultes, 12 ans et plus' },
       ],
       timetableTitle: 'Horaire hebdomadaire',
       colDay: 'Jour',
       colVenue: 'Lieu',
       colSessions: 'Séances',
       timetable: [
-        {
-          day: 'Lundi',
-          venue: 'Lënster Lycée',
-          sessions: ['18:00–19:00 Poomsae', '19:00–20:00 Body Combat'],
-        },
+        // Pas d'entraînement le lundi pour le moment (voir la version anglaise).
+        // {
+        //   day: 'Lundi',
+        //   venue: 'Lënster Lycée',
+        //   sessions: ['18:00–19:00 Poomsae', '19:00–20:00 Body Combat'],
+        // },
         {
           day: 'Mardi',
           venue: 'Op Freinen',
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–20:30 Draachen',
+            '19:00–21:00 Draachen',
           ],
         },
         {
@@ -372,13 +404,13 @@ export const content: Record<Lang, PageContent> = {
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–20:30 Draachen',
+            '19:00–21:00 Draachen',
           ],
         },
         {
           day: 'Samedi',
           venue: 'Op Freinen',
-          sessions: ['10:00–12:00 Compétiteurs'],
+          sessions: ['10:00–12:00 Compétiteurs Kyorugi'],
         },
       ],
       venuesTitle: 'Où nous nous entraînons',
@@ -388,11 +420,11 @@ export const content: Record<Lang, PageContent> = {
           desc: 'Salle d’entraînement principale (mardi, jeudi, samedi).',
           map: links.opFreinenMap,
         },
-        {
-          name: 'Lënster Lycée',
-          desc: 'Séances du lundi.',
-          map: links.lensterLyceeMap,
-        },
+        // {
+        //   name: 'Lënster Lycée',
+        //   desc: 'Séances du lundi.',
+        //   map: links.lensterLyceeMap,
+        // },
       ],
       mapLabel: 'Ouvrir dans Google Maps',
     },
@@ -402,9 +434,9 @@ export const content: Record<Lang, PageContent> = {
       storyTitle: 'Notre histoire',
       story: [
         'Le club a été fondé à Junglinster en avril 2000 par un petit groupe de sportifs passionnés. Ce qui a commencé comme une modeste expérience est devenu une communauté d’arts martiaux bien établie, avec des membres allant des enfants à partir de 6 ans jusqu’aux adultes, de tous âges et de tous niveaux.',
-        'Les entraînements ont lieu jusqu’à quatre jours par semaine, répartis en plusieurs groupes structurés selon l’âge et le niveau. Nous nous entraînons principalement dans la salle sportive « op Fréinen » à Junglinster, mais utilisons également le Lënster Lycée.',
+        'Les entraînements ont lieu jusqu’à trois jours par semaine, répartis en plusieurs groupes structurés selon l’âge et le niveau. Nous nous entraînons dans la salle sportive « op Fréinen » à Junglinster.',
         'Les passages de ceinture ont lieu deux fois par an, offrant aux membres l’occasion de démontrer régulièrement leurs progrès.',
-        'Notre programme s’inscrit dans la tradition de World Taekwondo et du Kukkiwon. Les séances couvrent la technique, la condition physique, la maîtrise du corps et la discipline, avec un travail régulier sur la self-défense, le combat, le combat en un pas et le Poomsae.',
+        'Notre programme s’inscrit dans la tradition de World Taekwondo et du Kukkiwon. Les séances couvrent la technique, la condition physique, la maîtrise du corps et la discipline, avec un travail régulier sur la self-défense, le Kyorugi, le Kyorugi en un pas et le Poomsae.',
         'Au-delà de l’entraînement, le club organise des événements sociaux et des stages tout au long de la saison. Nous sommes fiers de l’atmosphère que nous avons construite : un environnement accueillant, sérieux dans sa pratique des arts martiaux, et où il fait vraiment bon se retrouver.',
         'Nous attendons de tous les membres qu’ils fassent preuve de respect envers leurs camarades, les entraîneurs et l’esprit de l’art martial. Toute personne ne respectant pas ces valeurs ne pourra pas rester membre du club.',
       ],
@@ -443,11 +475,11 @@ export const content: Record<Lang, PageContent> = {
   de: {
     home: {
       newsBanner:
-        'Die Anmeldung für die Saison 2026/27 ist für unsere Gruppe Tigeren (Kinder von 6 bis 8 Jahren) geöffnet. Plätze in unseren anderen Gruppen geben wir in Kürze bekannt.',
+        'Die Anmeldung für die Saison 2026/27 ist für alle unsere Gruppen geöffnet: Tigeren (6 bis 8 Jahre), Kobraen (9 bis 11 Jahre) und Draachen (ab 12 Jahren, auch Erwachsene).',
       heroStatusClosed: 'Anmeldung im August',
       season: {
         title: 'Dem Verein beitreten',
-        body: 'Wir sind ein freundlicher, etablierter Verein und heißen jedes Jahr neue Mitglieder willkommen. Die Anmeldung für die Saison 2026/27 ist für unsere Gruppe Tigeren (Kinder von 6 bis 8 Jahren) geöffnet, und Plätze in unseren anderen Gruppen geben wir in Kürze bekannt. Die Saison beginnt am 3. September, und jedes neue Mitglied erhält 3 kostenlose Schnuppertrainings, um uns kennenzulernen.',
+        body: 'Wir sind ein freundlicher, etablierter Verein und heißen jedes Jahr neue Mitglieder willkommen. Die Anmeldung für die Saison 2026/27 ist für alle unsere Gruppen geöffnet: Tigeren (6 bis 8 Jahre), Kobraen (9 bis 11 Jahre) und Draachen (ab 12 Jahren, auch Erwachsene). Die Saison hat am 3. September begonnen, und jedes neue Mitglied erhält 3 kostenlose Schnuppertrainings, um uns kennenzulernen.',
         closedNote:
           'Die Anmeldung für die Saison 2026/27 ist noch nicht geöffnet — sie beginnt im August 2026. Melden Sie sich jederzeit bei uns, und wir informieren Sie, sobald Plätze verfügbar sind:',
       },
@@ -459,11 +491,17 @@ export const content: Record<Lang, PageContent> = {
     },
     join: {
       intro:
-        'Jedes Jahr heißen wir neue Mitglieder im Verein willkommen. Die Anmeldung für die Saison 2026/27 ist für unsere Gruppe Tigeren (Kinder von 6 bis 8 Jahren) geöffnet, und Plätze in unseren anderen Gruppen geben wir in Kürze bekannt. Die Saison beginnt am 3. September, und jedes neue Mitglied erhält 3 kostenlose Schnuppertrainings, um uns kennenzulernen.',
+        'Jedes Jahr heißen wir neue Mitglieder im Verein willkommen. Die Anmeldung für die Saison 2026/27 ist für alle unsere Gruppen geöffnet: Tigeren (6 bis 8 Jahre), Kobraen (9 bis 11 Jahre) und Draachen (ab 12 Jahren, auch Erwachsene). Die Saison hat am 3. September begonnen, und jedes neue Mitglied erhält 3 kostenlose Schnuppertrainings, um uns kennenzulernen.',
       signupTitle: 'So melden Sie sich an',
       signupBody:
-        'Die Anmeldung erfolgt über SPOND. Erstellen Sie Ihr Konto und füllen Sie das Anmeldeformular über die Schaltfläche unten aus.',
+        'Die Anmeldung erfolgt über SPOND. Wählen Sie unten das Formular für Ihre Gruppe, erstellen Sie dann Ihr Konto und füllen Sie das Anmeldeformular aus.',
       signupButton: 'Auf SPOND anmelden',
+      signupForms: [
+        { form: 'tigeren', name: 'Tigeren', desc: 'Kinder, 6–8 Jahre' },
+        { form: 'kobraen', name: 'Kobraen', desc: 'Kinder, 9–11 Jahre' },
+        { form: 'draachenYouth', name: 'Draachen', desc: 'Jugendliche, 12–16 Jahre' },
+        { form: 'draachenAdults', name: 'Draachen', desc: 'Erwachsene, ab 17 Jahren' },
+      ],
       signupClosed:
         'Die Anmeldung für die Saison 2026/27 beginnt im August 2026. Melden Sie sich bei uns, und wir informieren Sie, sobald Plätze verfügbar sind:',
       feesTitle: 'Mitgliedsbeiträge',
@@ -492,30 +530,31 @@ export const content: Record<Lang, PageContent> = {
     },
     training: {
       intro:
-        'Wir trainieren mehrere Gruppen nach Alter und Niveau an zwei Standorten in Junglinster. Nachfolgend finden Sie unsere Gruppen und den Wochenplan.',
+        'Wir trainieren mehrere Gruppen nach Alter und Niveau in Junglinster. Nachfolgend finden Sie unsere Gruppen und den Wochenplan.',
       groupsTitle: 'Unsere Gruppen',
       groups: [
         { name: 'Tigeren', desc: 'Kinder, 6–8 Jahre' },
         { name: 'Kobraen', desc: 'Kinder, 9–11 Jahre' },
-        { name: 'Draachen', desc: 'Jugendliche, ab 12 Jahren' },
+        { name: 'Draachen', desc: 'Jugendliche und Erwachsene, ab 12 Jahren' },
       ],
       timetableTitle: 'Wochenplan',
       colDay: 'Tag',
       colVenue: 'Ort',
       colSessions: 'Einheiten',
       timetable: [
-        {
-          day: 'Montag',
-          venue: 'Lënster Lycée',
-          sessions: ['18:00–19:00 Poomsae', '19:00–20:00 Body Combat'],
-        },
+        // Derzeit kein Training am Montag (siehe englische Version).
+        // {
+        //   day: 'Montag',
+        //   venue: 'Lënster Lycée',
+        //   sessions: ['18:00–19:00 Poomsae', '19:00–20:00 Body Combat'],
+        // },
         {
           day: 'Dienstag',
           venue: 'Op Freinen',
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–20:30 Draachen',
+            '19:00–21:00 Draachen',
           ],
         },
         {
@@ -524,13 +563,13 @@ export const content: Record<Lang, PageContent> = {
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–20:30 Draachen',
+            '19:00–21:00 Draachen',
           ],
         },
         {
           day: 'Samstag',
           venue: 'Op Freinen',
-          sessions: ['10:00–12:00 Wettkämpfer'],
+          sessions: ['10:00–12:00 Kyorugi-Wettkämpfer'],
         },
       ],
       venuesTitle: 'Wo wir trainieren',
@@ -540,11 +579,11 @@ export const content: Record<Lang, PageContent> = {
           desc: 'Haupttrainingshalle (Dienstag, Donnerstag, Samstag).',
           map: links.opFreinenMap,
         },
-        {
-          name: 'Lënster Lycée',
-          desc: 'Montagseinheiten.',
-          map: links.lensterLyceeMap,
-        },
+        // {
+        //   name: 'Lënster Lycée',
+        //   desc: 'Montagseinheiten.',
+        //   map: links.lensterLyceeMap,
+        // },
       ],
       mapLabel: 'In Google Maps öffnen',
     },
@@ -554,9 +593,9 @@ export const content: Record<Lang, PageContent> = {
       storyTitle: 'Unsere Geschichte',
       story: [
         'Der Verein wurde im April 2000 in Junglinster von einer kleinen Gruppe begeisterter Sportler gegründet. Was als bescheidenes Experiment begann, hat sich zu einer etablierten Kampfsportgemeinschaft entwickelt, mit Mitgliedern von Kindern ab 6 Jahren bis hin zu Erwachsenen aller Altersgruppen und Niveaus.',
-        'Das Training findet an bis zu vier Tagen pro Woche in mehreren Gruppen statt, die nach Alter und Können strukturiert sind. Wir trainieren hauptsächlich in der Sporthalle „op Fréinen“ in Junglinster, nutzen aber auch das Lënster Lycée.',
+        'Das Training findet an bis zu drei Tagen pro Woche in mehreren Gruppen statt, die nach Alter und Können strukturiert sind. Wir trainieren in der Sporthalle „op Fréinen“ in Junglinster.',
         'Gürtelprüfungen werden zweimal jährlich abgehalten und geben den Mitgliedern regelmäßig die Möglichkeit, ihre Fortschritte unter Beweis zu stellen.',
-        'Unser Programm basiert auf der Tradition von World Taekwondo und Kukkiwon. Die Trainingseinheiten umfassen Technik, Kondition, Körperbeherrschung und Disziplin, mit regelmäßiger Arbeit an Selbstverteidigung, Kampf, Ein-Schritt-Kampf und Poomsae.',
+        'Unser Programm basiert auf der Tradition von World Taekwondo und Kukkiwon. Die Trainingseinheiten umfassen Technik, Kondition, Körperbeherrschung und Disziplin, mit regelmäßiger Arbeit an Selbstverteidigung, Kyorugi, Ein-Schritt-Kyorugi und Poomsae.',
         'Neben dem Training organisiert der Verein während der Saison gesellschaftliche Veranstaltungen und Camps. Wir sind stolz auf die Atmosphäre, die wir aufgebaut haben: eine Gemeinschaft, die offen und herzlich ist, die Kampfkunst ernst nimmt und in der man wirklich gerne dabei ist.',
         'Wir erwarten von allen Mitgliedern, dass sie ihren Mitsportlern, den Trainern und dem Geist der Kampfkunst gegenüber respektvoll auftreten. Wer dem nicht nachkommt, wird den Verein verlassen müssen.',
       ],
