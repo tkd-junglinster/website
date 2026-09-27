@@ -245,7 +245,7 @@ export const content: Record<Lang, PageContent> = {
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–21:00 Draachen',
+            '19:00–20:30 Draachen',
           ],
         },
         {
@@ -404,7 +404,7 @@ export const content: Record<Lang, PageContent> = {
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–21:00 Draachen',
+            '19:00–20:30 Draachen',
           ],
         },
         {
@@ -563,7 +563,7 @@ export const content: Record<Lang, PageContent> = {
           sessions: [
             '17:00–18:00 Tigeren',
             '18:00–19:00 Kobraen',
-            '19:00–21:00 Draachen',
+            '19:00–20:30 Draachen',
           ],
         },
         {
