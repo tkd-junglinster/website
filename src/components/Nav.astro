@@ -1,24 +1,31 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
-import { getLangFromUrl, useTranslations, localePath } from '../i18n/utils';
+import { getLangFromUrl, useTranslations, localePath, practicePath } from '../i18n/utils';
 import type { UiKey } from '../i18n/ui';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-const links: { key: UiKey; path: string }[] = [
-  { key: 'nav.home', path: '' },
-  { key: 'nav.join', path: 'join' },
-  { key: 'nav.training', path: 'training' },
-  { key: 'nav.calendar', path: 'calendar' },
-  { key: 'nav.competitions', path: 'competitions' },
-  { key: 'nav.about', path: 'about' },
+const current = Astro.url.pathname.replace(/\/$/, '');
+
+// Each link has an address (href) and a test for "this is the page we're on".
+const page = (path: string) => ({
+  href: localePath(lang, path),
+  active: current === `/${lang}${path ? '/' + path : ''}`,
+});
+const links: { key: UiKey; href: string; active: boolean }[] = [
+  { key: 'nav.home', ...page('') },
+  { key: 'nav.join', ...page('join') },
+  { key: 'nav.training', ...page('training') },
+  { key: 'nav.calendar', ...page('calendar') },
+  { key: 'nav.competitions', ...page('competitions') },
+  // Belt exam practice: language at the end (/practice/en), no French version.
+  { key: 'nav.practice', href: practicePath(lang), active: current.startsWith('/practice') },
+  { key: 'nav.about', ...page('about') },
   // News & gallery is hidden from the nav for now (hard to keep current).
   // The /news pages still exist; re-add the line above to show it again.
 ];
 
-const current = Astro.url.pathname.replace(/\/$/, '');
-const isActive = (path: string) => current === `/${lang}${path ? '/' + path : ''}`;
 ---
 
 <header class="sticky top-0 z-50 bg-brand-black text-white shadow-md">
@@ -34,10 +41,10 @@ const isActive = (path: string) => current === `/${lang}${path ? '/' + path : ''
         links.map((l) => (
           <li>
             <a
-              href={localePath(lang, l.path)}
+              href={l.href}
               class:list={[
                 'transition-colors hover:text-brand-red',
-                isActive(l.path) && 'text-brand-red',
+                l.active && 'text-brand-red',
               ]}
             >
               {t(l.key)}
@@ -71,10 +78,10 @@ const isActive = (path: string) => current === `/${lang}${path ? '/' + path : ''
         links.map((l) => (
           <li>
             <a
-              href={localePath(lang, l.path)}
+              href={l.href}
               class:list={[
                 'block py-2 transition-colors hover:text-brand-red',
-                isActive(l.path) && 'text-brand-red',
+                l.active && 'text-brand-red',
               ]}
             >
               {t(l.key)}

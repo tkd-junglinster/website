@@ -1,0 +1,482 @@
+---
+// Belt-exam practice quiz. One page per language: /practice/en, /practice/de.
+// Everything runs in the visitor's browser: there is no server, no login and
+// nothing is sent anywhere. "Which questions do I know" is kept in the
+// browser's localStorage on that device only.
+//
+// Questions come from src/data/practice/<lang>.json, written by the quiz
+// project's export script (see HANDOVER.md, "Belt exam practice").
+import { beltColours, practiceText, type PracticeLang } from '../i18n/practice';
+import en from '../data/practice/en.json';
+import de from '../data/practice/de.json';
+
+interface Props {
+  lang: PracticeLang;
+}
+
+const { lang } = Astro.props;
+const t = practiceText[lang];
+const questions = (lang === 'de' ? de : en).questions;
+const otherLang = lang === 'de' ? 'en' : 'de';
+const kups = [9, 8, 7, 6, 5, 4, 3, 2, 1];
+
+// Handed to the browser script below. `<` is escaped so no question text can
+// ever close the <script> tag early.
+const payload = JSON.stringify({ t, questions }).replace(/</g, '\\u003c');
+---
+
+<section id="practice" class="mx-auto max-w-3xl px-4 py-12 md:py-16">
+  <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+    <h1 class="border-l-4 border-brand-red pl-4 text-3xl font-bold md:text-4xl">{t.title}</h1>
+    <a href={`/practice/${otherLang}`} hreflang={otherLang} class="text-sm font-semibold text-brand-red underline">
+      {t.otherLang}
+    </a>
+  </div>
+  <p id="pq-intro" class="mt-6 text-lg text-brand-black/80">{t.intro}</p>
+
+  <noscript>
+    <p class="mt-8 rounded-md bg-amber-50 p-4 text-amber-900">{t.noScript}</p>
+  </noscript>
+
+  <!-- 1. Choose a belt, then the round's options -->
+  <div id="pq-setup" class="mt-10">
+    <div id="pq-belts">
+      <h2 class="text-xl font-bold">{t.pickBelt}</h2>
+      <p class="mt-1 text-sm text-brand-black/60">{t.pickHint}</p>
+      <div class="mt-5 grid gap-3 sm:grid-cols-3">
+        {
+          kups.map((k) => (
+            <button
+              type="button"
+              data-kup={k}
+              class="pq-belt-btn flex items-center gap-4 rounded-lg border-2 border-brand-black/10 bg-white p-3 text-left shadow-sm transition hover:border-brand-red hover:shadow-md"
+            >
+              <span
+                class="pq-belt relative block h-4 w-14 shrink-0 overflow-hidden rounded-sm border border-brand-black/25"
+                style={`background:${beltColours[k].main}`}
+                aria-hidden="true"
+              >
+                {beltColours[k].stripe && (
+                  <span class="absolute inset-x-0 top-1/2 block h-1.5 -translate-y-1/2" style={`background:${beltColours[k].stripe}`} />
+                )}
+              </span>
+              <span>
+                <span class="block font-bold">Kup {k}</span>
+                <span class="block text-sm leading-snug text-brand-black/70">{t.belts[k]}</span>
+              </span>
+            </button>
+          ))
+        }
+      </div>
+    </div>
+
+    <div id="pq-options" hidden>
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-lg bg-brand-black/5 p-4">
+        <div class="flex items-center gap-4">
+          <span id="pq-chosen-belt"></span>
+          <span>
+            <span id="pq-chosen-kup" class="block text-lg font-bold"></span>
+            <span id="pq-chosen-name" class="block text-sm text-brand-black/70"></span>
+          </span>
+        </div>
+        <button id="pq-change" type="button" class="text-sm font-semibold text-brand-red underline">{t.changeBelt}</button>
+      </div>
+
+      <div class="mt-6">
+        <p id="pq-known" class="font-medium"></p>
+        <div class="mt-2 h-3 overflow-hidden rounded-full bg-brand-black/10">
+          <div id="pq-known-bar" class="h-full rounded-full bg-green-600 transition-all" style="width:0%"></div>
+        </div>
+        <p class="mt-1 text-xs text-brand-black/50">
+          {t.savedHere}
+          <button id="pq-reset" type="button" class="ml-1 underline hover:text-brand-red">{t.resetProgress}</button>
+        </p>
+      </div>
+
+      <fieldset class="mt-8">
+        <legend class="font-semibold">{t.howMany}</legend>
+        <div class="mt-2 flex gap-2">
+          {
+            ['10', '20', 'all'].map((c) => (
+              <button
+                type="button"
+                data-count={c}
+                aria-pressed={c === '10' ? 'true' : 'false'}
+                class="pq-count min-w-16 rounded-md border-2 border-brand-black/15 px-4 py-2 font-semibold transition hover:border-brand-black aria-pressed:border-brand-black aria-pressed:bg-brand-black aria-pressed:text-white"
+              >
+                {c === 'all' ? t.all : c}
+              </button>
+            ))
+          }
+        </div>
+      </fieldset>
+
+      <fieldset id="pq-scope" class="mt-6">
+        <legend class="font-semibold">{t.which}</legend>
+        <div class="mt-2 space-y-2">
+          <label class="flex cursor-pointer items-center gap-3 rounded-md border-2 border-brand-black/10 p-3 has-checked:border-brand-black">
+            <input type="radio" name="pq-scope" value="all" checked class="size-4 accent-brand-red" />
+            <span id="pq-scope-all"></span>
+          </label>
+          <label class="flex cursor-pointer items-center gap-3 rounded-md border-2 border-brand-black/10 p-3 has-checked:border-brand-black">
+            <input type="radio" name="pq-scope" value="new" class="size-4 accent-brand-red" />
+            <span id="pq-scope-new"></span>
+          </label>
+        </div>
+        <p class="mt-2 text-sm text-brand-black/60">{t.scopeHelp}</p>
+      </fieldset>
+
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <button id="pq-start" type="button" class="rounded-md bg-brand-red px-6 py-3 text-lg font-semibold text-white transition-colors hover:bg-brand-red-dark">
+          {t.start}
+        </button>
+        <button id="pq-study-btn" type="button" class="rounded-md border-2 border-brand-black/15 px-6 py-3 font-semibold transition-colors hover:border-brand-black">
+          {t.study}
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. One question at a time -->
+  <div id="pq-quiz" class="mt-10" hidden>
+    <div class="flex items-center justify-between text-sm font-medium text-brand-black/60">
+      <span id="pq-counter"></span>
+      <button id="pq-quit" type="button" class="underline hover:text-brand-red">{t.quit}</button>
+    </div>
+    <div class="mt-2 h-2 overflow-hidden rounded-full bg-brand-black/10">
+      <div id="pq-bar" class="h-full rounded-full bg-brand-red transition-all" style="width:0%"></div>
+    </div>
+    <p id="pq-cat" class="mt-8 text-xs font-semibold uppercase tracking-wide text-brand-red"></p>
+    <h2 id="pq-question" class="mt-1 text-2xl font-bold leading-snug md:text-3xl"></h2>
+    <div id="pq-answers" class="mt-6 grid gap-3"></div>
+    <div id="pq-feedback" class="mt-6 rounded-lg p-4 text-lg" aria-live="polite" hidden></div>
+    <button id="pq-next" type="button" class="mt-6 w-full rounded-md bg-brand-black px-6 py-3 text-lg font-semibold text-white transition-colors hover:bg-brand-red sm:w-auto" hidden></button>
+  </div>
+
+  <!-- 3. Score and mistakes -->
+  <div id="pq-results" class="mt-10" hidden>
+    <div class="rounded-lg bg-brand-black/5 p-6 text-center">
+      <p id="pq-score" class="text-3xl font-bold"></p>
+      <p id="pq-verdict" class="mt-2 text-lg"></p>
+      <p class="mt-3 text-sm text-brand-black/60">{t.passNote}</p>
+    </div>
+    <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+      <button id="pq-retry" type="button" class="rounded-md bg-brand-red px-6 py-3 text-lg font-semibold text-white transition-colors hover:bg-brand-red-dark">
+        {t.retryMistakes}
+      </button>
+      <button id="pq-again" type="button" class="rounded-md border-2 border-brand-black/15 px-6 py-3 font-semibold transition-colors hover:border-brand-black">
+        {t.again}
+      </button>
+      <button id="pq-results-back" type="button" class="px-2 py-3 font-semibold text-brand-black/70 underline hover:text-brand-red">
+        {t.back}
+      </button>
+    </div>
+    <div id="pq-mistakes-wrap" class="mt-10">
+      <h2 class="text-xl font-bold">{t.mistakesTitle}</h2>
+      <ol id="pq-mistakes" class="mt-4 space-y-4"></ol>
+    </div>
+  </div>
+
+  <!-- 4. Read-through list of all questions with their answers -->
+  <div id="pq-study" class="mt-10" hidden>
+    <button id="pq-study-back" type="button" class="font-semibold text-brand-black/70 underline hover:text-brand-red">{t.back}</button>
+    <h2 class="mt-4 text-2xl font-bold">{t.studyTitle}</h2>
+    <p id="pq-study-sub" class="mt-1 text-brand-black/70"></p>
+    <p class="mt-1 text-sm text-brand-black/60">{t.studyIntro}</p>
+    <div id="pq-study-list" class="mt-6 space-y-8"></div>
+  </div>
+
+  <script is:inline type="application/json" id="pq-data" set:html={payload} />
+</section>
+
+<script>
+  type Question = { id: string; kup: number; cat: string; q: string; a: string; w: string[] };
+  type Result = { q: Question; chosen: string; ok: boolean };
+
+  const data = JSON.parse(document.getElementById('pq-data')!.textContent!);
+  const t = data.t;
+  const questions: Question[] = data.questions;
+
+  // ---- small helpers ------------------------------------------------------
+  const $ = (id: string) => document.getElementById(id)!;
+  const fill = (s: string, vars: Record<string, string | number>) =>
+    s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ''));
+  function shuffle<T>(items: T[]): T[] {
+    const a = [...items];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function el(tag: string, className: string, text?: string) {
+    const e = document.createElement(tag);
+    e.className = className;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  // ---- what this device remembers -------------------------------------------
+  // known[id] = 1 if the last answer to that question was right, 0 if wrong.
+  // The id is the same in English and German, so progress carries over.
+  const STORE = 'tkd-practice-v1';
+  const BELT_STORE = 'tkd-practice-belt';
+  let known: Record<string, 0 | 1> = {};
+  try {
+    known = JSON.parse(localStorage.getItem(STORE) || '{}');
+  } catch {
+    known = {};
+  }
+  function saveKnown() {
+    try {
+      localStorage.setItem(STORE, JSON.stringify(known));
+    } catch {
+      /* private browsing: progress just isn't kept */
+    }
+  }
+
+  // ---- state ----------------------------------------------------------------
+  let kup = 0;
+  let count: number | 'all' = 10;
+  let scope: 'all' | 'new' = 'all';
+  let round: Question[] = [];
+  let idx = 0;
+  let results: Result[] = [];
+
+  // The real quiz for Kup N covers Kup N plus everything from earlier belts
+  // (higher kup numbers). "new" = only the questions added at this belt.
+  const poolFor = (s: 'all' | 'new') =>
+    questions.filter((q) => (s === 'new' ? q.kup === kup : q.kup >= kup));
+  const pool = () => poolFor(scope);
+
+  // Questions not yet known come first, so every round teaches something new;
+  // known ones only top up the round. Order within each group is random.
+  function pickRound(from: Question[], n: number): Question[] {
+    const notKnown = shuffle(from.filter((q) => known[q.id] !== 1));
+    const isKnown = shuffle(from.filter((q) => known[q.id] === 1));
+    return shuffle([...notKnown, ...isKnown].slice(0, n));
+  }
+
+  const screens = ['pq-setup', 'pq-quiz', 'pq-results', 'pq-study'];
+  function show(id: string) {
+    for (const s of screens) $(s).hidden = s !== id;
+    $('pq-intro').hidden = id !== 'pq-setup'; // more room for the question on phones
+    const top = $('practice').getBoundingClientRect().top + window.scrollY - 72;
+    if (window.scrollY > top) window.scrollTo({ top });
+  }
+
+  // ---- 1. setup ---------------------------------------------------------------
+  function selectBelt(k: number) {
+    kup = k;
+    try {
+      localStorage.setItem(BELT_STORE, String(k));
+    } catch {}
+    history.replaceState(null, '', `#kup${k}`);
+    const swatch = document.querySelector(`[data-kup="${k}"] .pq-belt`)!.cloneNode(true) as HTMLElement;
+    swatch.classList.replace('w-14', 'w-20');
+    swatch.classList.replace('h-4', 'h-5');
+    $('pq-chosen-belt').replaceChildren(swatch);
+    $('pq-chosen-kup').textContent = `Kup ${k}`;
+    $('pq-chosen-name').textContent = t.belts[k];
+    $('pq-belts').hidden = true;
+    $('pq-options').hidden = false;
+    updateOptions();
+  }
+
+  function updateOptions() {
+    const all = poolFor('all');
+    const k = all.filter((q) => known[q.id] === 1).length;
+    $('pq-known').textContent = fill(t.known, { k, n: all.length });
+    $('pq-known-bar').style.width = `${(k / all.length) * 100}%`;
+    $('pq-scope-all').textContent = fill(t.scopeAll, { n: all.length });
+    const fresh = poolFor('new').length;
+    $('pq-scope-new').textContent = fill(t.scopeNew, { n: fresh });
+    // Kup 9 (first exam): "everything" and "only new" are the same questions.
+    $('pq-scope').hidden = fresh === all.length;
+    if (fresh === all.length) {
+      scope = 'all';
+      (document.querySelector('input[name="pq-scope"][value="all"]') as HTMLInputElement).checked = true;
+    }
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('.pq-belt-btn').forEach((b) =>
+    b.addEventListener('click', () => selectBelt(Number(b.dataset.kup))),
+  );
+  $('pq-change').addEventListener('click', () => {
+    $('pq-options').hidden = true;
+    $('pq-belts').hidden = false;
+    history.replaceState(null, '', location.pathname);
+  });
+  $('pq-reset').addEventListener('click', () => {
+    if (!confirm(t.resetConfirm)) return;
+    for (const q of poolFor('all')) delete known[q.id];
+    saveKnown();
+    updateOptions();
+  });
+  document.querySelectorAll<HTMLButtonElement>('.pq-count').forEach((b) =>
+    b.addEventListener('click', () => {
+      document.querySelectorAll('.pq-count').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+      b.setAttribute('aria-pressed', 'true');
+      count = b.dataset.count === 'all' ? 'all' : Number(b.dataset.count);
+    }),
+  );
+  document.querySelectorAll<HTMLInputElement>('input[name="pq-scope"]').forEach((r) =>
+    r.addEventListener('change', () => (scope = r.value as 'all' | 'new')),
+  );
+  const newRound = () => {
+    const p = pool();
+    startRound(pickRound(p, count === 'all' ? p.length : count));
+  };
+  $('pq-start').addEventListener('click', newRound);
+  $('pq-study-btn').addEventListener('click', showStudy);
+
+  // ---- 2. quiz ----------------------------------------------------------------
+  const ANSWER = 'w-full rounded-lg border-2 px-4 py-3 text-left text-lg transition-colors';
+  const A_OPEN = `${ANSWER} border-brand-black/15 bg-white font-medium hover:border-brand-red hover:bg-brand-red/5`;
+  const A_RIGHT = `${ANSWER} border-green-600 bg-green-50 font-semibold text-green-900`;
+  const A_WRONG = `${ANSWER} border-brand-red bg-red-50 font-semibold text-brand-red-dark`;
+  const A_OTHER = `${ANSWER} border-brand-black/10 bg-white text-brand-black/40`;
+
+  function startRound(qs: Question[]) {
+    round = qs;
+    idx = 0;
+    results = [];
+    show('pq-quiz');
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    const q = round[idx];
+    $('pq-counter').textContent = fill(t.questionOf, { i: idx + 1, n: round.length });
+    $('pq-bar').style.width = `${(idx / round.length) * 100}%`;
+    $('pq-cat').textContent = t.categories[q.cat] ?? '';
+    $('pq-question').textContent = q.q;
+    const box = $('pq-answers');
+    box.replaceChildren();
+    for (const option of shuffle([q.a, ...q.w])) {
+      const b = el('button', A_OPEN, option) as HTMLButtonElement;
+      b.type = 'button';
+      if (option === q.a) b.dataset.right = '1';
+      b.addEventListener('click', () => answer(b, option));
+      box.append(b);
+    }
+    $('pq-feedback').hidden = true;
+    $('pq-next').hidden = true;
+  }
+
+  function answer(chosen: HTMLButtonElement, option: string) {
+    const q = round[idx];
+    const ok = option === q.a;
+    for (const b of $('pq-answers').querySelectorAll('button')) {
+      b.disabled = true;
+      if (b.dataset.right) {
+        b.className = A_RIGHT;
+        b.textContent = `✓ ${b.textContent}`;
+      } else if (b === chosen) {
+        b.className = A_WRONG;
+        b.textContent = `✗ ${b.textContent}`;
+      } else b.className = A_OTHER;
+    }
+    known[q.id] = ok ? 1 : 0;
+    saveKnown();
+    results.push({ q, chosen: option, ok });
+
+    const fb = $('pq-feedback');
+    fb.className = `mt-6 rounded-lg p-4 text-lg ${ok ? 'bg-green-50 text-green-900' : 'bg-red-50 text-brand-black'}`;
+    if (ok) fb.replaceChildren(el('strong', '', t.correct));
+    else fb.replaceChildren(el('span', 'block', t.wrong), el('strong', 'block text-green-900', q.a));
+    fb.hidden = false;
+
+    const next = $('pq-next');
+    next.textContent = idx === round.length - 1 ? t.finish : t.next;
+    next.hidden = false;
+    next.focus({ preventScroll: true });
+    next.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+
+  $('pq-next').addEventListener('click', () => {
+    idx++;
+    if (idx < round.length) renderQuestion();
+    else showResults();
+  });
+  $('pq-quit').addEventListener('click', () => {
+    updateOptions();
+    show('pq-setup');
+  });
+
+  // ---- 3. results ---------------------------------------------------------------
+  function showResults() {
+    const s = results.filter((r) => r.ok).length;
+    const n = results.length;
+    $('pq-score').textContent = fill(t.score, { s, n });
+    $('pq-verdict').textContent = s === n ? t.perfect : s / n >= 0.8 ? t.great : t.keepGoing;
+
+    const mistakes = results.filter((r) => !r.ok);
+    $('pq-retry').hidden = mistakes.length === 0;
+    $('pq-mistakes-wrap').hidden = mistakes.length === 0;
+    $('pq-mistakes').replaceChildren(
+      ...mistakes.map((r) => {
+        const li = el('li', 'rounded-lg border border-brand-black/10 p-4');
+        li.append(
+          el('p', 'font-semibold', r.q.q),
+          el('p', 'mt-2 text-brand-red-dark', `${t.yourAnswer} ${r.chosen}`),
+          el('p', 'mt-1 font-semibold text-green-800', `${t.rightAnswer} ${r.q.a}`),
+        );
+        return li;
+      }),
+    );
+    show('pq-results');
+  }
+
+  $('pq-retry').addEventListener('click', () =>
+    startRound(shuffle(results.filter((r) => !r.ok).map((r) => r.q))),
+  );
+  $('pq-again').addEventListener('click', newRound);
+  $('pq-results-back').addEventListener('click', () => {
+    updateOptions();
+    show('pq-setup');
+  });
+
+  // ---- 4. study list ------------------------------------------------------------
+  function showStudy() {
+    const p = pool();
+    $('pq-study-sub').textContent = `Kup ${kup} · ${t.belts[kup]} · ${p.length}`;
+    const byCat = new Map<string, Question[]>();
+    for (const q of p) byCat.set(q.cat, [...(byCat.get(q.cat) ?? []), q]);
+    const cats = Object.keys(t.categories).filter((c) => byCat.has(c));
+    for (const c of byCat.keys()) if (!cats.includes(c)) cats.push(c);
+    $('pq-study-list').replaceChildren(
+      ...cats.map((c) => {
+        const sec = el('section', '');
+        sec.append(el('h3', 'border-b-2 border-brand-red pb-1 text-lg font-bold', t.categories[c] ?? c));
+        const ul = el('ul', 'mt-3 divide-y divide-brand-black/10');
+        for (const q of byCat.get(c)!.sort((a, b) => b.kup - a.kup)) {
+          const li = el('li', 'py-3');
+          li.append(el('p', '', q.q), el('p', 'mt-1 font-semibold text-green-800', q.a));
+          ul.append(li);
+        }
+        sec.append(ul);
+        return sec;
+      }),
+    );
+    show('pq-study');
+  }
+  $('pq-study-back').addEventListener('click', () => show('pq-setup'));
+
+  // ---- start: a link like /practice/en#kup5 opens that belt; otherwise the
+  // belt chosen last time on this device.
+  const kupFromHash = () => /^#kup([1-9])$/.exec(location.hash)?.[1];
+  let remembered: string | null = null;
+  try {
+    remembered = localStorage.getItem(BELT_STORE);
+  } catch {}
+  const startKup = Number(kupFromHash() ?? remembered);
+  if (startKup >= 1 && startKup <= 9) selectBelt(startKup);
+  window.addEventListener('hashchange', () => {
+    const k = kupFromHash();
+    if (k) {
+      selectBelt(Number(k));
+      show('pq-setup');
+    }
+  });
+</script>

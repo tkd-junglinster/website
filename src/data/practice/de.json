@@ -1,0 +1,4254 @@
+{
+ "source": "tkd_master_v9_DE.xlsx",
+ "exported": "2026-12-17",
+ "questions": [
+  {
+   "id": "v8:0",
+   "kup": 1,
+   "cat": "vocabulary",
+   "q": "Danggyeo bedeutet",
+   "a": "Ziehen",
+   "w": [
+    "Fauststoß",
+    "Form",
+    "Trennen"
+   ]
+  },
+  {
+   "id": "v8:1",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Ap-chago-ttwieo-ap-chagi bedeutet",
+   "a": "Fußstoß vorwärts gefolgt von einem Sprung-Fußstoß vorwärts",
+   "w": [
+    "Handballenblock",
+    "Ziel",
+    "Fußstoß seitwärts"
+   ]
+  },
+  {
+   "id": "v8:2",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Danggyeo-teok-jireugi bedeutet",
+   "a": "Kombination aus Zieh- und Fauststoßtechnik zum Kinn",
+   "w": [
+    "Doppelfauststoß",
+    "Seitwärtsfauststoß",
+    "Die Bereitschaftsstellung einnehmen"
+   ]
+  },
+  {
+   "id": "v8:3",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Dubal-dangseong-ap-chagi bedeutet",
+   "a": "Mit beiden Füßen in einem Sprung nach vorne treten",
+   "w": [
+    "Fußstoß seitwärts",
+    "Fußstoß seitwärts und Ellbogenstoß zum Ziel",
+    "Fußstoß vorwärts gefolgt von einem Sprung-Fußstoß vorwärts"
+   ]
+  },
+  {
+   "id": "v8:4",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Gawi-chagi bedeutet",
+   "a": "In einem Sprung wird zuerst Yeop-chagi rechts, dann Biteureo-chagi links ausgeführt",
+   "w": [
+    "Mit beiden Füßen in einem Sprung nach vorne treten",
+    "Handkantenblock; eine Hand zum Block nach unten; die andere am Solarplexus",
+    "Halbkreisfußstoß"
+   ]
+  },
+  {
+   "id": "v8:5",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Geodeureo-bakkat-makgi (gyeonumsae) bedeutet",
+   "a": "Mit beiden Fäusten unterstützter Block",
+   "w": [
+    "Unterstützter Block",
+    "Körperblock nach außen",
+    "Hammerfaust"
+   ]
+  },
+  {
+   "id": "v8:6",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Nare-chagi bedeutet",
+   "a": "In einem Sprung werden zwei Dolyo-chagi nacheinander mit wechselnden Füßen getreten; der erste auf Nabelhöhe; der zweite auf Kopfhöhe",
+   "w": [
+    "Achtungstellung einnehmen",
+    "Selbstverteidigung",
+    "Mit beiden Füßen in einem Sprung nach vorne treten"
+   ]
+  },
+  {
+   "id": "v8:7",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Palkkumchi-ollyeo-chigi bedeutet",
+   "a": "Aufsteigender Ellbogenstoß",
+   "w": [
+    "Ellbogenstoß zum Ziel",
+    "Seitlicher Ellbogenstoß",
+    "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)"
+   ]
+  },
+  {
+   "id": "v8:8",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Palkkumchi-yeop-chigi bedeutet",
+   "a": "Seitlicher Ellbogenstoß",
+   "w": [
+    "Fußstoß vorwärts gefolgt von einem Sprung-Fußstoß vorwärts",
+    "Außenseite des Unterarms",
+    "Aufsteigender Ellbogenstoß"
+   ]
+  },
+  {
+   "id": "v8:9",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Santeul-makgi bedeutet",
+   "a": "Bergblock",
+   "w": [
+    "Körperblock nach außen",
+    "Oberer Block – Kopfverteidigung",
+    "Schnapp-Fußstoß vorwärts"
+   ]
+  },
+  {
+   "id": "v8:10",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Oe-santeul-makgi bedeutet",
+   "a": "Einfacher Bergblock. Gleichzeitige Verteidigung unten und oben mit dem inneren Unterarm.",
+   "w": [
+    "Bergblock",
+    "Scherenblock",
+    "Handkantenblock; eine Hand zum Block nach unten, die andere am Solarplexus"
+   ]
+  },
+  {
+   "id": "v8:11",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für eine Sprung-Front-Axt-Kick-Kombination?",
+   "a": "Fußballen für den Sprung-Frontkick und Fersenrücken für den Axtkick",
+   "w": [
+    "Spann (oben)",
+    "Ferse (Unterseite)",
+    "Fußkante und/oder Ferse"
+   ]
+  },
+  {
+   "id": "v8:12",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen Sprung-Fußstoß rückwärts (ttwieo-dwi-chagi)?",
+   "a": "Ferse (Unterseite)",
+   "w": [
+    "Fußkante und/oder Ferse",
+    "Fersenrücken",
+    "Spann (oben)"
+   ]
+  },
+  {
+   "id": "v8:13",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen Sprung-Fußstoß vorwärts (ttwieo-ap-chagi)?",
+   "a": "Fußballen",
+   "w": [
+    "Fersenrücken",
+    "Fußaußenkante.",
+    "Fußkante und/oder Ferse"
+   ]
+  },
+  {
+   "id": "v8:14",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen gesprungenen, gedrehten Hakenkick (ttwieo-huryeo-chagi)?",
+   "a": "Fersenrücken",
+   "w": [
+    "Fußinnenkante",
+    "Spann (oben)",
+    "Fußkante und/oder Ferse"
+   ]
+  },
+  {
+   "id": "v8:15",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen Wechselschritt-Fußstoß seitwärts mit dem vorderen Bein?",
+   "a": "Ferse (Unterseite)",
+   "w": [
+    "Fußaußenkante.",
+    "Spann (oben)",
+    "Fußkante und/oder Ferse"
+   ]
+  },
+  {
+   "id": "v8:16",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "Mit welchem Teil des Fußes tritt man einen 360-Grad-gedrehten Hakenkick?",
+   "a": "Fersenrücken",
+   "w": [
+    "Fußaußenkante.",
+    "Fußballen",
+    "Fußinnenkante"
+   ]
+  },
+  {
+   "id": "v8:17",
+   "kup": 1,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk Pal Jang?",
+   "a": "Erde (Gon); Kuh",
+   "w": [
+    "Himmel und Licht (Geon); Pferd",
+    "Wind (Seon); Hahn",
+    "Feuer und Sonne (Ri); Fasan"
+   ]
+  },
+  {
+   "id": "v8:18",
+   "kup": 1,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 8 Jang?",
+   "a": "27",
+   "w": [
+    "28",
+    "36",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:19",
+   "kup": 1,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein roter Gürtel mit schwarzen Streifen?",
+   "a": "Taegeuk Pal Jang",
+   "w": [
+    "Taegeuk Yuk Jang",
+    "Taegeuk I Jang",
+    "Taegeuk Sam Jang"
+   ]
+  },
+  {
+   "id": "v8:20",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "Was bedeutet der schwarze Gürtel?",
+   "a": "Reife: der Abschluss einer Stufe, die die nächste eröffnet, eine Mischung aller Farben.",
+   "w": [
+    "Erde: der Schüler öffnet sich, um Wissen aufzunehmen, wie ein Samen, der Wurzeln schlägt.",
+    "Weiteres Pflanzenwachstum: die Taekwondo-Fähigkeiten entwickeln sich weiter.",
+    "Erde: Versprechen auf ein besseres Morgen."
+   ]
+  },
+  {
+   "id": "v8:21",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "Was bedeutet der rote Gürtel mit schwarzen Streifen?",
+   "a": "Reife: bereit sein, Verantwortung zu übernehmen.",
+   "w": [
+    "Gefahr und Feuer: mahnt den Schüler zur Kontrolle und die Gegner zur Vorsicht.",
+    "Himmel: dem die Pflanze entgegenwächst, während das Training fortschreitet.",
+    "Reinheit: kein Wissen über Taekwondo."
+   ]
+  },
+  {
+   "id": "v8:22",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "Was sind die fünf Tugenden eines Anführers?",
+   "a": "Intelligenz; Vertrauenswürdigkeit; Menschlichkeit; Mut; und Strenge",
+   "w": [
+    "Um Wissen und Vorbereitung im Tae Kwon Do zu zeigen. Um Selbstvertrauen zu gewinnen, indem man unter Druck auftritt, und um qualifizierte Kampfrichter den Zuwachs unseres Wissens beurteilen zu lassen",
+    "Kraft; Genauigkeit; Geschwindigkeit; Technik",
+    "Fokus; Wille; Visualisierung; Selbstvertrauen"
+   ]
+  },
+  {
+   "id": "v8:23",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "Höflichkeit bezieht sich auf",
+   "a": "Sowohl Demut – die einen selbst in der Beziehung zu einem anderen zurücknimmt – als auch Respekt; der die andere Person zugleich erhöht.",
+   "w": [
+    "Ehrlichkeit und die Fähigkeit, zwischen Richtig und Falsch zu unterscheiden und zu seinen Überzeugungen zu stehen.",
+    "Geduld und Beharrlichkeit, ein Ziel trotz Hindernissen und Rückschlägen unbeirrt weiterzuverfolgen.",
+    "Die Kontrolle über die eigenen Gefühle und Handlungen, besonders in schwierigen oder herausfordernden Momenten."
+   ]
+  },
+  {
+   "id": "v8:24",
+   "kup": 1,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'Pal Jang'?",
+   "a": "8",
+   "w": [
+    "20",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "id": "v8:25",
+   "kup": 1,
+   "cat": "history",
+   "q": "In welchem Jahr wurde Taekwondo Teil der Olympischen Sommerspiele?",
+   "a": "2000",
+   "w": [
+    "1957",
+    "2016",
+    "1955"
+   ]
+  },
+  {
+   "id": "v8:26",
+   "kup": 1,
+   "cat": "history",
+   "q": "In welchem Jahr wurde der Name Tae Kwon Do eingeführt?",
+   "a": "1957",
+   "w": [
+    "2000",
+    "2008",
+    "2024"
+   ]
+  },
+  {
+   "id": "v8:27",
+   "kup": 1,
+   "cat": "history",
+   "q": "Wann wurde das Kukkiwon (Hauptquartier von World Taekwondo) gegründet?",
+   "a": "1972",
+   "w": [
+    "1992",
+    "2000",
+    "1955"
+   ]
+  },
+  {
+   "id": "v8:28",
+   "kup": 1,
+   "cat": "history",
+   "q": "Welche Gruppe half, die koreanischen Königreiche zu vereinen?",
+   "a": "Hwarang-do",
+   "w": [
+    "Napoleon",
+    "Dschingis Khan",
+    "Samurai"
+   ]
+  },
+  {
+   "id": "v8:29",
+   "kup": 1,
+   "cat": "history",
+   "q": "In alten Zeiten war Korea in 3 Königreiche geteilt; nenne sie",
+   "a": "Silla; Baekje; und Goguryeo",
+   "w": [
+    "Silla; Joseon; und Goryeo",
+    "Baekje; Gaya; und Balhae",
+    "Goguryeo; Joseon; und Han"
+   ]
+  },
+  {
+   "id": "new:33",
+   "kup": 1,
+   "cat": "history",
+   "q": "In welcher Stadt war Taekwondo im Jahr 2000 erstmals offizielle olympische Sportart?",
+   "a": "Sydney",
+   "w": [
+    "Seoul",
+    "Athen",
+    "Peking"
+   ]
+  },
+  {
+   "id": "new:34",
+   "kup": 1,
+   "cat": "history",
+   "q": "In welchem Jahr schlossen sich die Kwans (Schulen) zusammen?",
+   "a": "1955",
+   "w": [
+    "1957",
+    "1972",
+    "2000"
+   ]
+  },
+  {
+   "id": "new:35",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für eine Kombination aus Fußstoß seitwärts und Fußstoß rückwärts?",
+   "a": "Ferse (Unterseite)",
+   "w": [
+    "Fußballen",
+    "Spann (oben)",
+    "Fußinnenkante"
+   ]
+  },
+  {
+   "id": "v8:30",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "Bojumeok bedeutet",
+   "a": "Bedeckte Faust",
+   "w": [
+    "Ellbogen",
+    "Hammerfaustschlag",
+    "Fauststoß zur Körpermitte (Solarplexus)"
+   ]
+  },
+  {
+   "id": "v8:31",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "Jeotyeo bedeutet",
+   "a": "Umgedreht (gewendet)",
+   "w": [
+    "Erstes Mal",
+    "Nach oben",
+    "Unten"
+   ]
+  },
+  {
+   "id": "v8:32",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "Gawi bedeutet",
+   "a": "Schere",
+   "w": [
+    "Hefter",
+    "Messer",
+    "Stock"
+   ]
+  },
+  {
+   "id": "v8:33",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Batangson-momtong-geodeureo-an-makgi bedeutet",
+   "a": "Unterstützter Handballen-Körperblock",
+   "w": [
+    "Unterstützter Block",
+    "Handkante",
+    "Körperblock nach außen"
+   ]
+  },
+  {
+   "id": "v8:34",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Dujumeok-jeotyeo-jireugi bedeutet",
+   "a": "Umgekehrter Doppelfauststoß",
+   "w": [
+    "Doppelfauststoß",
+    "Seitwärtsfauststoß",
+    "Handballenblock"
+   ]
+  },
+  {
+   "id": "v8:35",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Gawi-makgi bedeutet",
+   "a": "Scherenblock; gleichzeitig vorne und hinten",
+   "w": [
+    "Mit beiden Fäusten unterstützter Block",
+    "Fußballen",
+    "Fußstoß rückwärts"
+   ]
+  },
+  {
+   "id": "v8:36",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Geodeureo-makgi bedeutet",
+   "a": "Unterstützter Block",
+   "w": [
+    "Fußstoß rückwärts",
+    "Unterarm",
+    "Halbkreisfußstoß"
+   ]
+  },
+  {
+   "id": "v8:37",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Mureup-chigi bedeutet",
+   "a": "Kniestoß",
+   "w": [
+    "Ellbogenstoß",
+    "Ferse (Unterseite)",
+    "Verbeugung"
+   ]
+  },
+  {
+   "id": "v8:38",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Palkkumchi-pyojeok-chigi bedeutet",
+   "a": "Ellbogenstoß zum Ziel",
+   "w": [
+    "Seitlicher Ellbogenstoß",
+    "Fauststoß zum Gesicht",
+    "Faustrückenschlag nach vorne"
+   ]
+  },
+  {
+   "id": "v8:39",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Pyojeok-chagi bedeutet",
+   "a": "Zieltritt",
+   "w": [
+    "Drehfußstoß",
+    "Gerader Schubtritt",
+    "Zur Ausgangsposition zurückkehren"
+   ]
+  },
+  {
+   "id": "v8:40",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Sonnal-arae-makgi bedeutet",
+   "a": "Handkantenblock; eine Hand zum Block nach unten; die andere am Solarplexus",
+   "w": [
+    "Unterer Block",
+    "Körperblock nach außen",
+    "Oberer Block – Kopfverteidigung"
+   ]
+  },
+  {
+   "id": "v8:41",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Yeop-jireugi bedeutet",
+   "a": "Seitwärtsfauststoß",
+   "w": [
+    "Nach innen",
+    "Doppelfauststoß",
+    "Mit beiden Fäusten unterstützter Block"
+   ]
+  },
+  {
+   "id": "v8:42",
+   "kup": 2,
+   "cat": "stance",
+   "q": "Beom-seogi bedeutet",
+   "a": "Tigerstellung",
+   "w": [
+    "Geschlossene Stellung (Füße zusammen)",
+    "Kreuzstellung",
+    "Parallelstellung (Füße eine Schrittbreite auseinander)"
+   ]
+  },
+  {
+   "id": "v8:43",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 7 Jang?",
+   "a": "25",
+   "w": [
+    "27",
+    "34",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:44",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein roter Gürtel?",
+   "a": "Taegeuk Chil Jang",
+   "w": [
+    "Taegeuk I Jang",
+    "Taegeuk Sa Jang",
+    "Taegeuk Pal Jang"
+   ]
+  },
+  {
+   "id": "v8:45",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk Chil Jang?",
+   "a": "Berg (Gan); Hund",
+   "w": [
+    "Himmel und Licht (Geon); Pferd",
+    "See und Freude (Tae); Schaf",
+    "Feuer und Sonne (Ri); Fasan"
+   ]
+  },
+  {
+   "id": "v8:46",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "Was bedeutet der rote Gürtel?",
+   "a": "Gefahr und Feuer: mahnt den Schüler zur Kontrolle und die Gegner zur Vorsicht.",
+   "w": [
+    "Pflanzenwachstum: die Taekwondo-Fähigkeiten beginnen sich zu entwickeln.",
+    "Reife: bereit sein, Verantwortung zu übernehmen.",
+    "Erde: Versprechen auf ein besseres Morgen."
+   ]
+  },
+  {
+   "id": "v8:47",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "Welche drei vitalen Trefferpunkte gibt es beim Schlagen und Treten?",
+   "a": "1) Zwischen Nase und Mund – injung (Philtrum); 2) der Solarplexus – myeongchi; 3) der Unterleib – nangsim",
+   "w": [
+    "Knie. Ellbogen. Faust",
+    "Fuß. Hand. Kopf.",
+    "Vorne. Hinten. Seite."
+   ]
+  },
+  {
+   "id": "v8:48",
+   "kup": 2,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'Chil Jang'?",
+   "a": "7",
+   "w": [
+    "66",
+    "9",
+    "2"
+   ]
+  },
+  {
+   "id": "new:25",
+   "kup": 2,
+   "cat": "stance",
+   "q": "Was beschreibt Beom-seogi (Tigerstellung)?",
+   "a": "Hinterer Fuß 30° gedreht, vorderer Fuß angehoben, Fersen dicht beieinander",
+   "w": [
+    "Füße geschlossen, Zehen zeigen nach vorne",
+    "Füße parallel, eine Schrittbreite auseinander",
+    "Füße weit auseinander, Knie gebeugt wie beim Reiten"
+   ]
+  },
+  {
+   "id": "new:26",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Kniestoß'?",
+   "a": "Mureup-chigi",
+   "w": [
+    "Palkkumchi-chigi",
+    "Mejumeok-chigi",
+    "Deungjumeok-chigi"
+   ]
+  },
+  {
+   "id": "new:27",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Scherenblock'?",
+   "a": "Gawi-makgi",
+   "w": [
+    "Geodeureo-makgi",
+    "Santeul-makgi",
+    "Sonnal-makgi"
+   ]
+  },
+  {
+   "id": "new:28",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Seitwärtsfauststoß'?",
+   "a": "Yeop-jireugi",
+   "w": [
+    "Momtong-jireugi",
+    "Du-beon-jireugi",
+    "Eolgul-jireugi"
+   ]
+  },
+  {
+   "id": "new:29",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'bedeckte Faust'?",
+   "a": "Bojumeok",
+   "w": [
+    "Jumeok",
+    "Mejumeok",
+    "Deungjumeok"
+   ]
+  },
+  {
+   "id": "new:30",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "Welches Taegeuk steht für Berg (Symbol: Hund)?",
+   "a": "Taegeuk Chil Jang",
+   "w": [
+    "Taegeuk Pal Jang",
+    "Taegeuk Yuk Jang",
+    "Taegeuk O Jang"
+   ]
+  },
+  {
+   "id": "new:31",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "Welcher vitale Trefferpunkt heißt 'myeongchi'?",
+   "a": "Der Solarplexus",
+   "w": [
+    "Das Philtrum (zwischen Nase und Mund)",
+    "Der Unterleib",
+    "Die Schläfe"
+   ]
+  },
+  {
+   "id": "new:32",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "Welcher Gürtel steht für Gefahr und Feuer, eine Mahnung zur Kontrolle?",
+   "a": "Roter Gürtel",
+   "w": [
+    "Schwarzer Gürtel",
+    "Blauer Gürtel",
+    "Gelber Gürtel"
+   ]
+  },
+  {
+   "id": "v8:49",
+   "kup": 3,
+   "cat": "vocabulary",
+   "q": "Hechyeo bedeutet",
+   "a": "Auseinander",
+   "w": [
+    "Weitermachen",
+    "Doppelt",
+    "Zusammen"
+   ]
+  },
+  {
+   "id": "v8:50",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "An-palmok-bakkat-makgi bedeutet",
+   "a": "Innenunterarm blockt von innen nach außen",
+   "w": [
+    "Bein blockt von innen nach außen",
+    "Block nach unten mit dem äußeren Unterarm",
+    "Handballenblock"
+   ]
+  },
+  {
+   "id": "v8:51",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Arae-hechyeo-makgi bedeutet",
+   "a": "Block nach unten auf beiden Seiten",
+   "w": [
+    "Fußstoß seitwärts",
+    "Hakenkick",
+    "Bergblock"
+   ]
+  },
+  {
+   "id": "v8:52",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Batangson-makgi bedeutet",
+   "a": "Handballenblock",
+   "w": [
+    "Handkantenblock",
+    "Block nach unten mit dem äußeren Unterarm",
+    "Oberer Block – Kopfverteidigung"
+   ]
+  },
+  {
+   "id": "v8:53",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Biteureo-chagi bedeutet",
+   "a": "Drehfußstoß",
+   "w": [
+    "Hakenkick",
+    "Axtkick",
+    "Umgekehrter Doppelfauststoß"
+   ]
+  },
+  {
+   "id": "v8:54",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Han-sonnal-eolgul-biteureo-makgi bedeutet",
+   "a": "Einfacher Handkanten-Drehblock",
+   "w": [
+    "Innenunterarm blockt von innen nach außen",
+    "Handkanten-Mittelblock",
+    "Oberer Block – Kopfverteidigung"
+   ]
+  },
+  {
+   "id": "v8:55",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Momtong-bakkat-makgi bedeutet",
+   "a": "Körperblock nach außen",
+   "w": [
+    "Block nach unten mit dem äußeren Unterarm",
+    "Fersenrücken",
+    "Oberer Block – Kopfverteidigung"
+   ]
+  },
+  {
+   "id": "v8:56",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Eolgul-dollyeo-chagi bedeutet",
+   "a": "Halbkreisfußstoß zum Kopf",
+   "w": [
+    "Tigerstellung",
+    "Hakenkick",
+    "Ziel"
+   ]
+  },
+  {
+   "id": "v8:57",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'gedrehter Hakenkick'?",
+   "a": "Mom-dollyeo-huryeo-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Dwiro-dora",
+    "Yeop-chagi"
+   ]
+  },
+  {
+   "id": "v8:58",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Fußstoß rückwärts'?",
+   "a": "Dwi-chagi",
+   "w": [
+    "Ap-chagi",
+    "Dollyeo-chagi",
+    "Yeop-chagi"
+   ]
+  },
+  {
+   "id": "v8:59",
+   "kup": 3,
+   "cat": "technique_execution",
+   "q": "Welcher Fußstoß trifft mit der Unterseite der Ferse?",
+   "a": "Fußstoß rückwärts",
+   "w": [
+    "Fußstoß vorwärts",
+    "Halbkreisfußstoß",
+    "Innerer Halbmondkick"
+   ]
+  },
+  {
+   "id": "v8:60",
+   "kup": 3,
+   "cat": "technique_execution",
+   "q": "Welcher Fußstoß trifft mit dem Fersenrücken?",
+   "a": "Hakenkick",
+   "w": [
+    "Fußstoß vorwärts",
+    "Halbkreisfußstoß",
+    "Fußstoß seitwärts"
+   ]
+  },
+  {
+   "id": "v8:61",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk Yuk Jang?",
+   "a": "Wasser (Gam); Schwein",
+   "w": [
+    "Erde (Gon); Kuh",
+    "Donner (Jin); Drache",
+    "Feuer und Sonne (Ri); Fasan"
+   ]
+  },
+  {
+   "id": "v8:62",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 6 Jang?",
+   "a": "19",
+   "w": [
+    "20",
+    "16",
+    "25"
+   ]
+  },
+  {
+   "id": "v8:63",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein blauer Gürtel mit roten Streifen?",
+   "a": "Taegeuk Yuk Jang",
+   "w": [
+    "Taegeuk Pal Jang",
+    "Taegeuk Sa Jang",
+    "Taegeuk O Jang"
+   ]
+  },
+  {
+   "id": "v8:64",
+   "kup": 3,
+   "cat": "philosophy",
+   "q": "Was bedeutet der blaue Gürtel mit roten Streifen?",
+   "a": "Himmel: dem die Pflanze entgegenwächst, während das Training fortschreitet.",
+   "w": [
+    "Erde: der Schüler öffnet sich, um Wissen aufzunehmen, wie ein Samen, der Wurzeln schlägt.",
+    "Reinheit: kein Wissen über Taekwondo.",
+    "Gefahr und Feuer: mahnt den Schüler zur Kontrolle und die Gegner zur Vorsicht."
+   ]
+  },
+  {
+   "id": "v8:65",
+   "kup": 3,
+   "cat": "philosophy",
+   "q": "Was sind die Gebote des Tae Kwon Do?",
+   "a": "Respektiere deine Eltern, respektiere deine Geschwister, sei loyal zu deinen Freunden, respektiere deine Älteren, respektiere deine Lehrer und beende, was du begonnen hast.",
+   "w": [
+    "Intelligenz; Vertrauenswürdigkeit; Menschlichkeit; Mut; und Strenge",
+    "Fokussiere deine Augen, fokussiere deinen Geist und fokussiere deinen Körper.",
+    "Kraft; Genauigkeit; Geschwindigkeit; Technik"
+   ]
+  },
+  {
+   "id": "v8:66",
+   "kup": 3,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'Yuk Jang'?",
+   "a": "6",
+   "w": [
+    "14",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": "new:19",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Drehfußstoß'?",
+   "a": "Biteureo-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Huryeo-chagi",
+    "Naeryeo-chagi"
+   ]
+  },
+  {
+   "id": "new:20",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Handballenblock'?",
+   "a": "Batangson-makgi",
+   "w": [
+    "Sonnal-makgi",
+    "Arae-makgi",
+    "Gawi-makgi"
+   ]
+  },
+  {
+   "id": "new:21",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Körperblock nach außen'?",
+   "a": "Momtong-bakkat-makgi",
+   "w": [
+    "Momtong-an-makgi",
+    "Eolgul-makgi",
+    "Arae-makgi"
+   ]
+  },
+  {
+   "id": "new:22",
+   "kup": 3,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'auseinander' (wie bei einem Block zu beiden Seiten)?",
+   "a": "Hechyeo",
+   "w": [
+    "Gawi",
+    "Jeotyeo",
+    "Bandae"
+   ]
+  },
+  {
+   "id": "new:23",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "Welches Taegeuk steht für Wasser (Symbol: Schwein)?",
+   "a": "Taegeuk Yuk Jang",
+   "w": [
+    "Taegeuk Sa Jang",
+    "Taegeuk O Jang",
+    "Taegeuk Chil Jang"
+   ]
+  },
+  {
+   "id": "new:24",
+   "kup": 3,
+   "cat": "philosophy",
+   "q": "Ergänze die Gebote des Taekwondo: Respektiere deine Eltern, respektiere deine Geschwister, sei loyal zu deinen Freunden, respektiere deine Älteren, respektiere deine Lehrer und ...",
+   "a": "beende, was du begonnen hast",
+   "w": [
+    "gewinne immer deine Kämpfe",
+    "verpasse nie ein Training",
+    "trainiere härter als alle anderen"
+   ]
+  },
+  {
+   "id": "v8:67",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Mejumeok bedeutet",
+   "a": "Hammerfaust",
+   "w": [
+    "Faustrücken",
+    "Handkante",
+    "Bedeckte Faust"
+   ]
+  },
+  {
+   "id": "v8:68",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Mom bedeutet",
+   "a": "Körper",
+   "w": [
+    "Mutter",
+    "Arm",
+    "Solarplexus"
+   ]
+  },
+  {
+   "id": "v8:69",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Palkkumchi bedeutet",
+   "a": "Ellbogen",
+   "w": [
+    "Kopf",
+    "Schutzweste",
+    "Hammerfaust"
+   ]
+  },
+  {
+   "id": "v8:70",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Pyojeok bedeutet",
+   "a": "Ziel",
+   "w": [
+    "Schere",
+    "Ziehen",
+    "Ellbogenstoß"
+   ]
+  },
+  {
+   "id": "v8:71",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Sonnal bedeutet",
+   "a": "Handkante",
+   "w": [
+    "Fersenrücken",
+    "Handgelenkgriff",
+    "Jede Art von Fauststoß"
+   ]
+  },
+  {
+   "id": "v8:72",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Teok bedeutet",
+   "a": "Kinn",
+   "w": [
+    "Bein",
+    "Kopf",
+    "Finger"
+   ]
+  },
+  {
+   "id": "v8:73",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Deungjumeok-ap-chigi bedeutet",
+   "a": "Faustrückenschlag nach vorne",
+   "w": [
+    "Hammerfaustschlag",
+    "Ellbogenstoß zum Ziel",
+    "Kniestoß"
+   ]
+  },
+  {
+   "id": "v8:74",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Han-sonnal-makgo-palkkumchi-eolgul-dollyeo-chigi bedeutet",
+   "a": "Einfacher Handkantenblock und drehender Ellbogenschlag zum Gesicht",
+   "w": [
+    "Seitlicher Ellbogenstoß",
+    "Einfacher Handkanten-Drehblock",
+    "Aufsteigender Ellbogenstoß"
+   ]
+  },
+  {
+   "id": "v8:75",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Mejumeok-chigi bedeutet",
+   "a": "Hammerfaustschlag",
+   "w": [
+    "Gibon-junbi",
+    "Hakenkick",
+    "Faustrückenschlag"
+   ]
+  },
+  {
+   "id": "v8:76",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Mejumeok-eolgul-naeryeo-chigi bedeutet",
+   "a": "Hammerfaustschlag zum Kopf.",
+   "w": [
+    "Einfacher Bergblock. Gleichzeitige Verteidigung unten und oben mit dem inneren Unterarm.",
+    "Hammerfaustschlag",
+    "Schnapp-Fußstoß vorwärts"
+   ]
+  },
+  {
+   "id": "v8:77",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Palkkumchi-chigi bedeutet",
+   "a": "Ellbogenstoß",
+   "w": [
+    "Kniestoß",
+    "Sprungtechnik",
+    "Ellbogenstoß zum Ziel"
+   ]
+  },
+  {
+   "id": "v8:78",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Yeop-chagi bedeutet",
+   "a": "Fußstoß seitwärts",
+   "w": [
+    "Halbkreisfußstoß",
+    "Das Gleichgewicht der Natur",
+    "Axtkick"
+   ]
+  },
+  {
+   "id": "v8:79",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Yeop-chago-palkkumchi-pyojeok-chigi bedeutet",
+   "a": "Fußstoß seitwärts und Ellbogenstoß zum Ziel",
+   "w": [
+    "Fußstoß vorwärts gefolgt von einem Sprung-Fußstoß vorwärts",
+    "Kreuzstellung",
+    "Himmel und Licht; Pferd"
+   ]
+  },
+  {
+   "id": "v8:80",
+   "kup": 4,
+   "cat": "technique_execution",
+   "q": "Mit welchem Teil des Fußes tritt man einen Axtkick/naeryeo-chagi?",
+   "a": "Fersenrücken",
+   "w": [
+    "Fußkante und/oder Ferse",
+    "Spann (oben)",
+    "Fußaußenkante."
+   ]
+  },
+  {
+   "id": "v8:81",
+   "kup": 4,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen Fußstoß rückwärts (dwi-chagi)?",
+   "a": "Ferse (Unterseite)",
+   "w": [
+    "Fußballen",
+    "Fußkante und/oder Ferse",
+    "Fußinnenkante"
+   ]
+  },
+  {
+   "id": "v8:82",
+   "kup": 4,
+   "cat": "stance",
+   "q": "Kkoa-seogi bedeutet",
+   "a": "Kreuzstellung",
+   "w": [
+    "Geschlossene Stellung (Füße zusammen)",
+    "Parallelstellung (Füße eine Schrittbreite auseinander)",
+    "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)"
+   ]
+  },
+  {
+   "id": "v8:83",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk O Jang?",
+   "a": "Wind (Seon); Hahn",
+   "w": [
+    "Donner (Jin); Drache",
+    "Himmel und Licht (Geon); Pferd",
+    "Wasser (Gam); Schwein"
+   ]
+  },
+  {
+   "id": "v8:84",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 5 Jang?",
+   "a": "20",
+   "w": [
+    "27",
+    "14",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:85",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Wie viele Taegeuk-Poomsae gibt es für die Farbgürtel?",
+   "a": "8",
+   "w": [
+    "12",
+    "20",
+    "6"
+   ]
+  },
+  {
+   "id": "v8:86",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein blauer Gürtel?",
+   "a": "Taegeuk O Jang",
+   "w": [
+    "Taegeuk Sa Jang",
+    "Taegeuk Pal Jang",
+    "Taegeuk Chil Jang"
+   ]
+  },
+  {
+   "id": "v8:87",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Wie viele Punkte kostet ein kleiner Fehler im Poomsae-Wettkampf?",
+   "a": "0.1",
+   "w": [
+    "2.0",
+    "1.0",
+    "0.2"
+   ]
+  },
+  {
+   "id": "v8:88",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Wie viele Punkte kostet ein großer Fehler im Poomsae-Wettkampf (z. B. fehlender Kihap)?",
+   "a": "0.3",
+   "w": [
+    "0.1",
+    "2.0",
+    "0.5"
+   ]
+  },
+  {
+   "id": "v8:89",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Annyeonghi gaseyo bedeutet",
+   "a": "Auf Wiedersehen",
+   "w": [
+    "Begrüßung",
+    "Drehen",
+    "Bruchtest"
+   ]
+  },
+  {
+   "id": "v8:90",
+   "kup": 4,
+   "cat": "philosophy",
+   "q": "Was bedeutet der blaue Gürtel?",
+   "a": "Himmel: grenzenlose Weite, der Himmel, dem die Pflanze entgegenwächst, während das Training fortschreitet.",
+   "w": [
+    "Pflanzenwachstum: die Taekwondo-Fähigkeiten beginnen sich zu entwickeln.",
+    "Reinheit: kein Wissen über Taekwondo.",
+    "Gefahr und Feuer: mahnt den Schüler zur Kontrolle und die Gegner zur Vorsicht."
+   ]
+  },
+  {
+   "id": "v8:91",
+   "kup": 4,
+   "cat": "philosophy",
+   "q": "Was sind die vier mentalen Komponenten der Kraft?",
+   "a": "Fokus; Wille; Visualisierung; Selbstvertrauen",
+   "w": [
+    "Sowohl Demut – die einen selbst in der Beziehung zu einem anderen zurücknimmt – als auch Respekt; der die andere Person zugleich erhöht.",
+    "Kraft; Genauigkeit; Geschwindigkeit; Technik",
+    "Intelligenz; Vertrauenswürdigkeit; Menschlichkeit; Mut; und Strenge"
+   ]
+  },
+  {
+   "id": "v8:92",
+   "kup": 4,
+   "cat": "philosophy",
+   "q": "Was sind die vier körperlichen Komponenten der Kraft?",
+   "a": "Kraft; Genauigkeit; Geschwindigkeit; Technik",
+   "w": [
+    "Fokus; Wille; Visualisierung; Selbstvertrauen",
+    "Intelligenz; Vertrauenswürdigkeit; Menschlichkeit; Mut; und Strenge",
+    "Fokussiere deine Augen, fokussiere deinen Geist und fokussiere deinen Körper."
+   ]
+  },
+  {
+   "id": "v8:93",
+   "kup": 4,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'O Jang'?",
+   "a": "5",
+   "w": [
+    "25",
+    "3",
+    "8"
+   ]
+  },
+  {
+   "id": "v8:94",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Busim bedeutet",
+   "a": "Kampfrichter",
+   "w": [
+    "Kinn",
+    "Ringrichter",
+    "Punkt"
+   ]
+  },
+  {
+   "id": "v8:95",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Gam-jeom bedeutet",
+   "a": "Punktabzug",
+   "w": [
+    "Hinzufügung",
+    "Ende",
+    "Durchgefallen"
+   ]
+  },
+  {
+   "id": "v8:96",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Hogu bedeutet",
+   "a": "Schutzweste",
+   "w": [
+    "Bereit",
+    "Trennen",
+    "Kopfschutz"
+   ]
+  },
+  {
+   "id": "v8:97",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Jeon bedeutet",
+   "a": "Runde",
+   "w": [
+    "Quadrat",
+    "Pause",
+    "Verwarnung"
+   ]
+  },
+  {
+   "id": "v8:98",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Jeom bedeutet",
+   "a": "Punkt",
+   "w": [
+    "Hals",
+    "Verlierer",
+    "Sieg"
+   ]
+  },
+  {
+   "id": "v8:99",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Jusim bedeutet",
+   "a": "Ringrichter",
+   "w": [
+    "Trainingshalle",
+    "Trainer",
+    "Kopfschutz"
+   ]
+  },
+  {
+   "id": "v8:100",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Gyeong-go bedeutet",
+   "a": "Verwarnung",
+   "w": [
+    "Große Ewigkeit",
+    "Kampfrichter",
+    "Stopp"
+   ]
+  },
+  {
+   "id": "v8:101",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Sigan bedeutet",
+   "a": "Auszeit",
+   "w": [
+    "Verbeugung",
+    "Weitermachen",
+    "Achtung"
+   ]
+  },
+  {
+   "id": "v8:102",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Sihap bedeutet",
+   "a": "Kampf",
+   "w": [
+    "Trainingshalle",
+    "Teamarbeit",
+    "Kampfrichter"
+   ]
+  },
+  {
+   "id": "v8:103",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Sil-gyeok bedeutet",
+   "a": "Disqualifikation",
+   "w": [
+    "Sieg",
+    "Gegner",
+    "Schrei"
+   ]
+  },
+  {
+   "id": "v8:104",
+   "kup": 4,
+   "cat": "command",
+   "q": "Gyesok bedeutet",
+   "a": "Weitermachen",
+   "w": [
+    "Stopp",
+    "Pause",
+    "Bereit"
+   ]
+  },
+  {
+   "id": "v8:105",
+   "kup": 4,
+   "cat": "command",
+   "q": "Gallyeo bedeutet",
+   "a": "Trennen",
+   "w": [
+    "Bereit",
+    "Weitermachen",
+    "Begrüßung"
+   ]
+  },
+  {
+   "id": "v8:106",
+   "kup": 4,
+   "cat": "command",
+   "q": "Gyeongnye bedeutet",
+   "a": "Verbeugung",
+   "w": [
+    "Umgekehrt",
+    "Trennen",
+    "Auf Wiedersehen"
+   ]
+  },
+  {
+   "id": "new:18",
+   "kup": 4,
+   "cat": "history",
+   "q": "Wie nennt man eine Schule oder Stilrichtung der Kampfkunst?",
+   "a": "Kwan",
+   "w": [
+    "Kukkiwon",
+    "Sabeom-nim",
+    "Hogu"
+   ]
+  },
+  {
+   "id": "v8:107",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Stoß'?",
+   "a": "Jjireugi",
+   "w": [
+    "Chagi",
+    "Seogi",
+    "Makgi"
+   ]
+  },
+  {
+   "id": "v8:108",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Han-beon-kyorugi bedeutet",
+   "a": "Einschrittkampf",
+   "w": [
+    "Poomsae",
+    "Ringrichter",
+    "Chigi"
+   ]
+  },
+  {
+   "id": "v8:109",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Bal bedeutet",
+   "a": "Fuß",
+   "w": [
+    "Hand",
+    "Ellbogenstoß zum Ziel",
+    "Handkante"
+   ]
+  },
+  {
+   "id": "v8:110",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Balnal bedeutet",
+   "a": "Fußkante",
+   "w": [
+    "Das Gleichgewicht der Natur",
+    "Von oben nach unten drücken",
+    "Fußrücken"
+   ]
+  },
+  {
+   "id": "v8:111",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Batangson bedeutet",
+   "a": "Handballen",
+   "w": [
+    "Faustrückenschlag nach vorne",
+    "Handkante",
+    "Fußrücken"
+   ]
+  },
+  {
+   "id": "v8:112",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Dari bedeutet",
+   "a": "Bein",
+   "w": [
+    "Danke",
+    "Kopf",
+    "Rückwärts"
+   ]
+  },
+  {
+   "id": "v8:113",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Hosinsul bedeutet",
+   "a": "Selbstverteidigung",
+   "w": [
+    "Hammerfaustschlag zum Kopf.",
+    "Drehkick",
+    "Einschrittkampf"
+   ]
+  },
+  {
+   "id": "v8:114",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Jumeok bedeutet",
+   "a": "Faust",
+   "w": [
+    "Fußkante und/oder Ferse",
+    "Ellbogen",
+    "Schlag"
+   ]
+  },
+  {
+   "id": "v8:115",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Gyeokpa bedeutet",
+   "a": "Bruchtest",
+   "w": [
+    "Reparieren",
+    "Freikampf",
+    "Springen"
+   ]
+  },
+  {
+   "id": "v8:116",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Nulleo bedeutet",
+   "a": "Von oben nach unten drücken",
+   "w": [
+    "Zu sich heranziehen",
+    "Nach außen drehen",
+    "Kopfstoß"
+   ]
+  },
+  {
+   "id": "v8:117",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Pyeon bedeutet",
+   "a": "Flach",
+   "w": [
+    "Diagonal",
+    "Oben",
+    "Links"
+   ]
+  },
+  {
+   "id": "v8:118",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Sewo bedeutet",
+   "a": "Senkrecht",
+   "w": [
+    "Zurück/umgekehrt",
+    "Stopp",
+    "Seitwärts"
+   ]
+  },
+  {
+   "id": "v8:119",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Sonkkeut bedeutet",
+   "a": "Fingerspitzen",
+   "w": [
+    "Ohrläppchen",
+    "Fußkante und/oder Ferse",
+    "Einschrittkampf"
+   ]
+  },
+  {
+   "id": "v8:120",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Ttwieo bedeutet",
+   "a": "Sprungtechnik",
+   "w": [
+    "Drehtechnik",
+    "Gleitschritt",
+    "Zweimal"
+   ]
+  },
+  {
+   "id": "v8:121",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Yeop bedeutet",
+   "a": "Seitwärts",
+   "w": [
+    "Frisch",
+    "Grün",
+    "Rückwärts"
+   ]
+  },
+  {
+   "id": "v8:122",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "...Jjireugi bedeutet",
+   "a": "Jede Art von Stoß",
+   "w": [
+    "Jede Art von Fußstoß",
+    "Jede Art von Schlag",
+    "Jede Art von Block"
+   ]
+  },
+  {
+   "id": "v8:123",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Bakkat-palmok-bakkat-makgi bedeutet",
+   "a": "Außenunterarm blockt von innen nach außen",
+   "w": [
+    "Block nach unten mit dem äußeren Unterarm",
+    "Innenunterarm blockt von innen nach außen",
+    "Handballenblock"
+   ]
+  },
+  {
+   "id": "v8:124",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Deungjumeok-chigi bedeutet",
+   "a": "Faustrückenschlag",
+   "w": [
+    "Drehfußstoß",
+    "Hammerfaustschlag",
+    "Schlag"
+   ]
+  },
+  {
+   "id": "v8:125",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Han-sonnal-momtong-makgi bedeutet",
+   "a": "Handkanten-Mittelblock",
+   "w": [
+    "Körperblock nach außen",
+    "Unterstützter Handballen-Körperblock",
+    "Oberer Block – Kopfverteidigung"
+   ]
+  },
+  {
+   "id": "v8:126",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Jebipum-mok-chigi bedeutet",
+   "a": "Schwalbenform-Handkanten-Kopfblock und Schlag zum Hals",
+   "w": [
+    "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)",
+    "Aufsteigender Ellbogenstoß",
+    "Einfacher Handkantenblock und drehender Ellbogenschlag zum Gesicht"
+   ]
+  },
+  {
+   "id": "v8:127",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Naeryeo-chagi bedeutet",
+   "a": "Axtkick",
+   "w": [
+    "Jede Art von Fauststoß",
+    "Halbkreisfußstoß",
+    "Fußstoß seitwärts"
+   ]
+  },
+  {
+   "id": "v8:128",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Pyeonsonkkeut-sewo-jjireugi bedeutet",
+   "a": "Speerfingerstoß",
+   "w": [
+    "Einfacher Handkantenblock und drehender Ellbogenschlag zum Gesicht",
+    "Fußaußenkante.",
+    "Außenunterarm blockt von innen nach außen"
+   ]
+  },
+  {
+   "id": "v8:129",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Yang-sonnal-makgi bedeutet",
+   "a": "Doppelter Handkantenblock",
+   "w": [
+    "Einfacher Handkantenblock",
+    "Scherenblock",
+    "Fußkante"
+   ]
+  },
+  {
+   "id": "v8:130",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen Fußstoß vorwärts (Ap-chagi)?",
+   "a": "Fußballen",
+   "w": [
+    "Spann (oben)",
+    "Ferse (Unterseite)",
+    "Fußkante und/oder Ferse"
+   ]
+  },
+  {
+   "id": "v8:131",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen Fußstoß seitwärts (Yeop-chagi)?",
+   "a": "Fußkante und/oder Ferse",
+   "w": [
+    "Fußinnenkante",
+    "Ferse (Unterseite)",
+    "Fußaußenkante."
+   ]
+  },
+  {
+   "id": "v8:132",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen doppelten Halbkreisfußstoß (dollyeo-chagi)?",
+   "a": "Spann (oben)",
+   "w": [
+    "Fußballen",
+    "Fersenrücken",
+    "Ferse (Unterseite)"
+   ]
+  },
+  {
+   "id": "v8:133",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "Mit welchem Teil des Fußes tritt man einen hohen Halbkreisfußstoß (dollyeo-chagi)?",
+   "a": "Spann (oben)",
+   "w": [
+    "Fußkante und/oder Ferse",
+    "Fußinnenkante",
+    "Fußballen"
+   ]
+  },
+  {
+   "id": "v8:134",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "Mit welchem Teil des Fußes tritt man bei an-bandal-chagi?",
+   "a": "Fußinnenkante",
+   "w": [
+    "Fußaußenkante.",
+    "Spann (oben)",
+    "Ferse (Unterseite)"
+   ]
+  },
+  {
+   "id": "v8:135",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "Mit welchem Teil des Fußes tritt man bei bakkat-bandal-chagi?",
+   "a": "Fußaußenkante.",
+   "w": [
+    "Ferse (Unterseite)",
+    "Fußkante und/oder Ferse",
+    "Fußinnenkante"
+   ]
+  },
+  {
+   "id": "v8:136",
+   "kup": 5,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk Sa Jang?",
+   "a": "Donner (Jin); Drache",
+   "w": [
+    "Himmel und Licht (Geon); Pferd",
+    "Erde (Gon); Kuh",
+    "Feuer und Sonne (Ri); Fasan"
+   ]
+  },
+  {
+   "id": "v8:137",
+   "kup": 5,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 4 Jang?",
+   "a": "20",
+   "w": [
+    "19",
+    "27",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:138",
+   "kup": 5,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein grüner Gürtel mit blauen Streifen?",
+   "a": "Taegeuk Sa Jang",
+   "w": [
+    "Taegeuk Sam Jang",
+    "Taegeuk Il Jang",
+    "Taegeuk Chil Jang"
+   ]
+  },
+  {
+   "id": "v8:139",
+   "kup": 5,
+   "cat": "philosophy",
+   "q": "Was bedeutet der grüne Gürtel mit blauen Streifen?",
+   "a": "Weiteres Pflanzenwachstum: die Taekwondo-Fähigkeiten entwickeln sich weiter.",
+   "w": [
+    "Gefahr und Feuer: mahnt den Schüler zur Kontrolle und die Gegner zur Vorsicht.",
+    "Reife: der Abschluss einer Stufe, die die nächste eröffnet, eine Mischung aller Farben.",
+    "Himmel: dem die Pflanze entgegenwächst, während das Training fortschreitet."
+   ]
+  },
+  {
+   "id": "v8:140",
+   "kup": 5,
+   "cat": "philosophy",
+   "q": "Was sind die drei Regeln der Konzentration?",
+   "a": "Fokussiere deine Augen, fokussiere deinen Geist und fokussiere deinen Körper.",
+   "w": [
+    "Fokus; Wille; Visualisierung; Selbstvertrauen",
+    "Kraft; Genauigkeit; Geschwindigkeit; Technik",
+    "Als Team zusammenarbeiten"
+   ]
+  },
+  {
+   "id": "v8:141",
+   "kup": 5,
+   "cat": "philosophy",
+   "q": "Warum üben wir kontrollierten Freikampf?",
+   "a": "Um geistige Disziplin zu zeigen und körperliche Kontrolle über unsere Techniken zu beweisen und um Selbstvertrauen aufzubauen, das einen starken Geist erkennen lässt.",
+   "w": [
+    "Um stark zu werden",
+    "Um beweglich zu bleiben",
+    "Zum Aufwärmen"
+   ]
+  },
+  {
+   "id": "v8:142",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'Sa Jang'?",
+   "a": "4",
+   "w": [
+    "9",
+    "6",
+    "2"
+   ]
+  },
+  {
+   "id": "v8:143",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Ahop bedeutet",
+   "a": "9",
+   "w": [
+    "5",
+    "3",
+    "25"
+   ]
+  },
+  {
+   "id": "v8:144",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Daseot bedeutet",
+   "a": "5",
+   "w": [
+    "2",
+    "15",
+    "10"
+   ]
+  },
+  {
+   "id": "v8:145",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Dul bedeutet",
+   "a": "2",
+   "w": [
+    "14",
+    "19",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:146",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Hana bedeutet",
+   "a": "1",
+   "w": [
+    "19",
+    "26",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:147",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Ilgop bedeutet",
+   "a": "7",
+   "w": [
+    "8",
+    "16",
+    "30"
+   ]
+  },
+  {
+   "id": "v8:148",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Net bedeutet",
+   "a": "4",
+   "w": [
+    "21",
+    "27",
+    "5"
+   ]
+  },
+  {
+   "id": "v8:149",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Set bedeutet",
+   "a": "3",
+   "w": [
+    "4",
+    "8",
+    "6"
+   ]
+  },
+  {
+   "id": "v8:150",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seoreun bedeutet",
+   "a": "30",
+   "w": [
+    "1",
+    "11",
+    "7"
+   ]
+  },
+  {
+   "id": "v8:151",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul bedeutet",
+   "a": "20",
+   "w": [
+    "16",
+    "30",
+    "19"
+   ]
+  },
+  {
+   "id": "v8:152",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul ahop bedeutet",
+   "a": "29",
+   "w": [
+    "26",
+    "1",
+    "4"
+   ]
+  },
+  {
+   "id": "v8:153",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul daseot bedeutet",
+   "a": "25",
+   "w": [
+    "14",
+    "16",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:154",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul dul bedeutet",
+   "a": "22",
+   "w": [
+    "30",
+    "8",
+    "27"
+   ]
+  },
+  {
+   "id": "v8:155",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul hana bedeutet",
+   "a": "21",
+   "w": [
+    "20",
+    "25",
+    "13"
+   ]
+  },
+  {
+   "id": "v8:156",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul ilgop bedeutet",
+   "a": "27",
+   "w": [
+    "7",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "id": "v8:157",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul net bedeutet",
+   "a": "24",
+   "w": [
+    "30",
+    "8",
+    "2"
+   ]
+  },
+  {
+   "id": "v8:158",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul set bedeutet",
+   "a": "23",
+   "w": [
+    "25",
+    "19",
+    "21"
+   ]
+  },
+  {
+   "id": "v8:159",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul yeodeol bedeutet",
+   "a": "28",
+   "w": [
+    "18",
+    "14",
+    "7"
+   ]
+  },
+  {
+   "id": "v8:160",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul yeoseot bedeutet",
+   "a": "26",
+   "w": [
+    "3",
+    "7",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:161",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeodeol bedeutet",
+   "a": "8",
+   "w": [
+    "18",
+    "5",
+    "19"
+   ]
+  },
+  {
+   "id": "v8:162",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol bedeutet",
+   "a": "10",
+   "w": [
+    "22",
+    "25",
+    "23"
+   ]
+  },
+  {
+   "id": "v8:163",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol ahop bedeutet",
+   "a": "19",
+   "w": [
+    "9",
+    "1",
+    "28"
+   ]
+  },
+  {
+   "id": "v8:164",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol daseot bedeutet",
+   "a": "15",
+   "w": [
+    "24",
+    "4",
+    "27"
+   ]
+  },
+  {
+   "id": "v8:165",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol dul bedeutet",
+   "a": "12",
+   "w": [
+    "11",
+    "1",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:166",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol hana bedeutet",
+   "a": "11",
+   "w": [
+    "16",
+    "20",
+    "19"
+   ]
+  },
+  {
+   "id": "v8:167",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol ilgop bedeutet",
+   "a": "17",
+   "w": [
+    "21",
+    "8",
+    "24"
+   ]
+  },
+  {
+   "id": "v8:168",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol net bedeutet",
+   "a": "14",
+   "w": [
+    "21",
+    "10",
+    "30"
+   ]
+  },
+  {
+   "id": "v8:169",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol set bedeutet",
+   "a": "13",
+   "w": [
+    "21",
+    "2",
+    "11"
+   ]
+  },
+  {
+   "id": "v8:170",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol yeodeol bedeutet",
+   "a": "18",
+   "w": [
+    "24",
+    "27",
+    "28"
+   ]
+  },
+  {
+   "id": "v8:171",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol yeoseot bedeutet",
+   "a": "16",
+   "w": [
+    "24",
+    "7",
+    "23"
+   ]
+  },
+  {
+   "id": "v8:172",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeoseot bedeutet",
+   "a": "6",
+   "w": [
+    "11",
+    "17",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:173",
+   "kup": 5,
+   "cat": "history",
+   "q": "Was ist das Kukkiwon?",
+   "a": "Das Kukkiwon ist der Hauptsitz von World Taekwondo (WT). Es ist das globale TKD-Hauptquartier, in dem Regeln festgelegt und Dan-Prüfungen anerkannt werden.",
+   "w": [
+    "Es ist eine Begrüßung und ein Zeichen des Respekts.",
+    "Die Hauptstadt von Korea",
+    "Es ist das jährliche Weltmeisterschaftsturnier von World Taekwondo."
+   ]
+  },
+  {
+   "id": "v8:174",
+   "kup": 5,
+   "cat": "competition",
+   "q": "Seung bedeutet",
+   "a": "Sieg",
+   "w": [
+    "Einmal",
+    "Kampf",
+    "Stopp"
+   ]
+  },
+  {
+   "id": "v8:175",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Fauststoß'?",
+   "a": "Jireugi",
+   "w": [
+    "Chagi",
+    "Makgi",
+    "Seogi"
+   ]
+  },
+  {
+   "id": "v8:176",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "Apchuk bedeutet",
+   "a": "Fußballen",
+   "w": [
+    "Fußkante",
+    "Drehfußstoß",
+    "Fußrücken"
+   ]
+  },
+  {
+   "id": "v8:177",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "Mok bedeutet",
+   "a": "Hals",
+   "w": [
+    "Bein",
+    "Arm",
+    "Gehirn"
+   ]
+  },
+  {
+   "id": "v8:178",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "...Jireugi bedeutet",
+   "a": "Jede Art von Fauststoß",
+   "w": [
+    "Jede Art von Block",
+    "Jede Art von Stellung",
+    "Jede Art von Schlag"
+   ]
+  },
+  {
+   "id": "v8:179",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Han-sonnal-makgi bedeutet",
+   "a": "Einhändiger Handkantenblock (assistierende Hand als Faust am Gürtel)",
+   "w": [
+    "Handkantenblock; eine Hand zum Block nach unten; die andere am Solarplexus",
+    "Das Gleichgewicht der Natur",
+    "Körperblock nach außen"
+   ]
+  },
+  {
+   "id": "v8:180",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Han-sonnal-mok-chigi bedeutet",
+   "a": "Einhändiger Handkantenschlag zum Hals",
+   "w": [
+    "Faustrückenschlag",
+    "Unterstützter Block",
+    "Hammerfaustschlag"
+   ]
+  },
+  {
+   "id": "v8:181",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Mom-dollyeo-chagi bedeutet",
+   "a": "Drehkick",
+   "w": [
+    "Halbkreisfußstoß zum Kopf",
+    "Einfacher Handkantenblock und drehender Ellbogenschlag zum Gesicht",
+    "Hakenkick"
+   ]
+  },
+  {
+   "id": "v8:182",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Sonnal-makgi bedeutet",
+   "a": "Handkantenblock",
+   "w": [
+    "Handballenblock",
+    "Körperblock nach außen",
+    "Hammerfaust"
+   ]
+  },
+  {
+   "id": "v8:183",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Halbkreisfußstoß'?",
+   "a": "Dollyeo-chagi",
+   "w": [
+    "Ap-chagi",
+    "Yeop-chagi",
+    "Dwi-chagi"
+   ]
+  },
+  {
+   "id": "v8:184",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Fußstoß seitwärts'?",
+   "a": "Yeop-chagi",
+   "w": [
+    "Ap-chagi",
+    "Dollyeo-chagi",
+    "Dwi-chagi"
+   ]
+  },
+  {
+   "id": "v8:185",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Handkantenblock'?",
+   "a": "Sonnal-makgi",
+   "w": [
+    "Arae-makgi",
+    "Eolgul-makgi",
+    "Momtong-makgi"
+   ]
+  },
+  {
+   "id": "v8:186",
+   "kup": 6,
+   "cat": "technique_execution",
+   "q": "Welcher Fußstoß trifft mit dem Spann (baldeung)?",
+   "a": "Halbkreisfußstoß",
+   "w": [
+    "Fußstoß vorwärts",
+    "Fußstoß seitwärts",
+    "Fußstoß rückwärts"
+   ]
+  },
+  {
+   "id": "v8:187",
+   "kup": 6,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen baldeung-Halbkreisfußstoß (baldeung-dollyeo-chagi)?",
+   "a": "Spann (oben)",
+   "w": [
+    "Ferse (Unterseite)",
+    "Fußaußenkante.",
+    "Fußkante und/oder Ferse"
+   ]
+  },
+  {
+   "id": "v8:188",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk Sam Jang?",
+   "a": "Feuer und Sonne (Ri); Fasan",
+   "w": [
+    "Donner (Jin); Drache",
+    "Erde (Gon); Kuh",
+    "Wind (Seon); Hahn"
+   ]
+  },
+  {
+   "id": "v8:189",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 1 Jang?",
+   "a": "18",
+   "w": [
+    "25",
+    "20",
+    "12"
+   ]
+  },
+  {
+   "id": "v8:190",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 2 Jang?",
+   "a": "18",
+   "w": [
+    "27",
+    "25",
+    "20"
+   ]
+  },
+  {
+   "id": "v8:191",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Wie viele Bewegungen hat Taegeuk 3 Jang?",
+   "a": "20",
+   "w": [
+    "15",
+    "26",
+    "22"
+   ]
+  },
+  {
+   "id": "v8:192",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein grüner Gürtel?",
+   "a": "Taegeuk Sam Jang",
+   "w": [
+    "Taegeuk Sa Jang",
+    "Taegeuk Chil Jang",
+    "Taegeuk I Jang"
+   ]
+  },
+  {
+   "id": "v8:193",
+   "kup": 6,
+   "cat": "philosophy",
+   "q": "Was bedeutet der grüne Gürtel?",
+   "a": "Pflanzenwachstum: die Taekwondo-Fähigkeiten beginnen sich zu entwickeln.",
+   "w": [
+    "Himmel: dem die Pflanze entgegenwächst, während das Training fortschreitet.",
+    "Reife: der Abschluss einer Stufe, die die nächste eröffnet, eine Mischung aller Farben.",
+    "Erde: der Schüler öffnet sich, um Wissen aufzunehmen, wie ein Samen, der Wurzeln schlägt."
+   ]
+  },
+  {
+   "id": "v8:194",
+   "kup": 6,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'Sam Jang'?",
+   "a": "3",
+   "w": [
+    "13",
+    "1",
+    "6"
+   ]
+  },
+  {
+   "id": "v8:195",
+   "kup": 6,
+   "cat": "history",
+   "q": "Wofür steht WT?",
+   "a": "World Taekwondo",
+   "w": [
+    "Weltweites Turnier",
+    "Wettkampf-Team",
+    "Wertvolle Technik"
+   ]
+  },
+  {
+   "id": "new:11",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Hals'?",
+   "a": "Mok",
+   "w": [
+    "Mom",
+    "Son",
+    "Pal"
+   ]
+  },
+  {
+   "id": "new:12",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Fußballen'?",
+   "a": "Apchuk",
+   "w": [
+    "Baldeung",
+    "Balnal",
+    "Dwikkumchi"
+   ]
+  },
+  {
+   "id": "new:13",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Drehkick'?",
+   "a": "Mom-dollyeo-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Naeryeo-chagi",
+    "Mireo-chagi"
+   ]
+  },
+  {
+   "id": "new:14",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'einhändiger Handkantenschlag zum Hals'?",
+   "a": "Han-sonnal-mok-chigi",
+   "w": [
+    "Han-sonnal-makgi",
+    "Mejumeok-chigi",
+    "Deungjumeok-chigi"
+   ]
+  },
+  {
+   "id": "new:15",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Welches Taegeuk steht für Feuer und Sonne (Symbol: Fasan)?",
+   "a": "Taegeuk Sam Jang",
+   "w": [
+    "Taegeuk Il Jang",
+    "Taegeuk I Jang",
+    "Taegeuk Sa Jang"
+   ]
+  },
+  {
+   "id": "new:16",
+   "kup": 6,
+   "cat": "philosophy",
+   "q": "Welcher Gürtel steht für Pflanzenwachstum, weil sich die Taekwondo-Fähigkeiten zu entwickeln beginnen?",
+   "a": "Grüner Gürtel",
+   "w": [
+    "Gelber Gürtel",
+    "Blauer Gürtel",
+    "Roter Gürtel"
+   ]
+  },
+  {
+   "id": "new:17",
+   "kup": 6,
+   "cat": "technique_execution",
+   "q": "Welcher Fußstoß trifft mit dem Fußballen (apchuk)?",
+   "a": "Fußstoß vorwärts",
+   "w": [
+    "Fußstoß seitwärts",
+    "Fußstoß rückwärts",
+    "Hakenkick"
+   ]
+  },
+  {
+   "id": "v8:196",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Bakkat-Palmok bedeutet",
+   "a": "Außenseite des Unterarms",
+   "w": [
+    "Innenseite des Unterarms",
+    "Faustrücken",
+    "Hammerfaustschlag"
+   ]
+  },
+  {
+   "id": "v8:197",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "An-Palmok bedeutet",
+   "a": "Innenseite des Unterarms",
+   "w": [
+    "Einhändiger Handkantenschlag zum Hals",
+    "Kniestoß",
+    "Außenseite des Unterarms"
+   ]
+  },
+  {
+   "id": "v8:198",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Du-beon bedeutet",
+   "a": "Doppelt",
+   "w": [
+    "Kampfrichter",
+    "Danach",
+    "Set"
+   ]
+  },
+  {
+   "id": "v8:199",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Han-beon bedeutet",
+   "a": "Einmal",
+   "w": [
+    "2-mal (doppelt)",
+    "Beenden",
+    "Bereit"
+   ]
+  },
+  {
+   "id": "v8:200",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Pal bedeutet",
+   "a": "Arm",
+   "w": [
+    "Hals",
+    "Rechts",
+    "Fuß"
+   ]
+  },
+  {
+   "id": "v8:201",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Palmok bedeutet",
+   "a": "Unterarm",
+   "w": [
+    "Ellbogen",
+    "Handgelenk",
+    "Block nach unten auf beiden Seiten"
+   ]
+  },
+  {
+   "id": "v8:202",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Se-beon bedeutet",
+   "a": "Dreimal (dreifach)",
+   "w": [
+    "Einmal",
+    "Stopp",
+    "Begrüßung"
+   ]
+  },
+  {
+   "id": "v8:203",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "Dollyeo-chagi bedeutet",
+   "a": "Halbkreisfußstoß",
+   "w": [
+    "Fußstoß seitwärts",
+    "Axtkick",
+    "Verbeugung"
+   ]
+  },
+  {
+   "id": "v8:204",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "Huryeo-chagi bedeutet",
+   "a": "Hakenkick",
+   "w": [
+    "Einfacher Handkanten-Drehblock",
+    "Halbkreisfußstoß",
+    "Axtkick"
+   ]
+  },
+  {
+   "id": "v8:205",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "Mireo-chagi bedeutet",
+   "a": "Gerader Schubtritt",
+   "w": [
+    "Halbkreisfußstoß",
+    "Fuß",
+    "Schwalbenform-Handkanten-Kopfblock und Schlag zum Hals"
+   ]
+  },
+  {
+   "id": "v8:206",
+   "kup": 7,
+   "cat": "technique_execution",
+   "q": "Welchen Teil des Fußes benutzt man für einen Schubtritt (mireo-chagi)?",
+   "a": "Ferse (Unterseite)",
+   "w": [
+    "Fußballen",
+    "Fußkante und/oder Ferse",
+    "Spann (oben)"
+   ]
+  },
+  {
+   "id": "v8:207",
+   "kup": 7,
+   "cat": "stance",
+   "q": "Dwit-gubi bedeutet",
+   "a": "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)",
+   "w": [
+    "Einschrittkampf",
+    "Geschlossene Stellung (Füße zusammen)",
+    "Parallelstellung (Füße eine Schrittbreite auseinander)"
+   ]
+  },
+  {
+   "id": "v8:208",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk I Jang?",
+   "a": "See und Freude (Tae); Schaf",
+   "w": [
+    "Donner (Jin); Drache",
+    "Himmel und Licht (Geon); Pferd",
+    "Große Ewigkeit"
+   ]
+  },
+  {
+   "id": "v8:209",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk Il Jang?",
+   "a": "Himmel und Licht (Geon); Pferd",
+   "w": [
+    "Donner (Jin); Drache",
+    "Feuer und Sonne (Ri); Fasan",
+    "Wind (Seon); Hahn"
+   ]
+  },
+  {
+   "id": "v8:210",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein gelber Gürtel mit grünen Streifen?",
+   "a": "Taegeuk I Jang",
+   "w": [
+    "Taegeuk Yuk Jang",
+    "Taegeuk Sa Jang",
+    "Taegeuk Pal Jang"
+   ]
+  },
+  {
+   "id": "v8:211",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "Was bedeutet Taegeuk?",
+   "a": "Große Ewigkeit",
+   "w": [
+    "Poomsae",
+    "Fokus",
+    "Tanz"
+   ]
+  },
+  {
+   "id": "v8:212",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Was bedeutet der gelbe Gürtel mit grünen Streifen?",
+   "a": "Erde: Versprechen auf ein besseres Morgen.",
+   "w": [
+    "Reife: bereit sein, Verantwortung zu übernehmen.",
+    "Himmel: dem die Pflanze entgegenwächst, während das Training fortschreitet.",
+    "Reinheit: kein Wissen über Taekwondo."
+   ]
+  },
+  {
+   "id": "v8:213",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Was bedeutet Zusammenarbeit?",
+   "a": "Als Team zusammenarbeiten",
+   "w": [
+    "An sich selbst glauben",
+    "Niemals aufgeben",
+    "Den Älteren Respekt erweisen"
+   ]
+  },
+  {
+   "id": "v8:214",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Warum machen wir im Tae Kwon Do einen Kihap/Schrei?",
+   "a": "Geistige Stärke durch Konzentrationskraft und Selbstvertrauen entwickeln.",
+   "w": [
+    "Deinen Gegner erschrecken",
+    "Um zu sagen, dass man fertig ist",
+    "Weil es sich gut anfühlt"
+   ]
+  },
+  {
+   "id": "v8:215",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Warum legst du eine Gürtelprüfung ab?",
+   "a": "Um Wissen und Vorbereitung im Tae Kwon Do zu zeigen. Um Selbstvertrauen zu gewinnen, indem man unter Druck auftritt, und um qualifizierte Kampfrichter den Zuwachs unseres Wissens beurteilen zu lassen",
+   "w": [
+    "Um anzugeben",
+    "Es ist Pflicht",
+    "Um in die nächste Klasse zu dürfen"
+   ]
+  },
+  {
+   "id": "v8:216",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Warum ist es wichtig, in der Schule gute Noten zu bekommen?",
+   "a": "Um gute Selbstdisziplin und gute Arbeitsgewohnheiten zu entwickeln und um Chancen für eine bessere Zukunft zu schaffen",
+   "w": [
+    "Um deine Eltern glücklich zu machen",
+    "Um deine Klassenkameraden zu besiegen",
+    "Um viel Geld zu verdienen"
+   ]
+  },
+  {
+   "id": "v8:217",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Wie wendest du Zusammenarbeit zu Hause an?",
+   "a": "Die ganze Familie im Haushalt helfen lassen",
+   "w": [
+    "Alle Hausaufgaben allein in deinem Zimmer machen",
+    "Dein Spielzeug für dich behalten",
+    "Fernsehen, statt zu helfen"
+   ]
+  },
+  {
+   "id": "v8:218",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Wie wendest du Zusammenarbeit in der Schule an?",
+   "a": "Mit deinen Mitschülern zusammenarbeiten",
+   "w": [
+    "Deine eigene Arbeit vor allen anderen beenden",
+    "Deine Antworten für dich behalten",
+    "Nur für sich allein lernen"
+   ]
+  },
+  {
+   "id": "v8:219",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Wie wendest du Zusammenarbeit im Tae Kwon Do an?",
+   "a": "Einander helfen",
+   "w": [
+    "Versuchen, jeden im Freikampf zu besiegen",
+    "Allein hart trainieren",
+    "Die niedrigeren Gürtel ignorieren"
+   ]
+  },
+  {
+   "id": "v8:220",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Was ist Selbstvertrauen?",
+   "a": "An sich selbst glauben",
+   "w": [
+    "Stärker sein als alle anderen",
+    "Niemals einen Kampf verlieren",
+    "Immer recht haben"
+   ]
+  },
+  {
+   "id": "v8:221",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Was bedeutet geuk?",
+   "a": "Ewigkeit",
+   "w": [
+    "Verwarnung",
+    "Stopp",
+    "Drehen"
+   ]
+  },
+  {
+   "id": "v8:222",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Was bedeutet Tae? (in Tae-geuk)",
+   "a": "Groß",
+   "w": [
+    "Ruhe",
+    "Donner",
+    "Rechts"
+   ]
+  },
+  {
+   "id": "v8:223",
+   "kup": 7,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'I Jang'?",
+   "a": "2",
+   "w": [
+    "10",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": "v8:224",
+   "kup": 7,
+   "cat": "competition",
+   "q": "Cheong bedeutet",
+   "a": "Blau",
+   "w": [
+    "Arm",
+    "Pause",
+    "Grün"
+   ]
+  },
+  {
+   "id": "v8:225",
+   "kup": 7,
+   "cat": "competition",
+   "q": "Hong bedeutet",
+   "a": "Rot",
+   "w": [
+    "Groß",
+    "Kampfrichter",
+    "Blau"
+   ]
+  },
+  {
+   "id": "new:08",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Gerader Schubtritt'?",
+   "a": "Mireo-chagi",
+   "w": [
+    "Ap-chagi",
+    "Dollyeo-chagi",
+    "Naeryeo-chagi"
+   ]
+  },
+  {
+   "id": "new:09",
+   "kup": 7,
+   "cat": "stance",
+   "q": "Wie lautet das koreanische Wort für die Rückwärtsstellung",
+   "a": "Dwit-gubi",
+   "w": [
+    "Ap-gubi",
+    "Juchum-seogi",
+    "Beom-seogi"
+   ]
+  },
+  {
+   "id": "new:10",
+   "kup": 7,
+   "cat": "competition",
+   "q": "Wie lautet das koreanische Wort für 'Rot' (wie beim roten Kämpfer)?",
+   "a": "Hong",
+   "w": [
+    "Cheong",
+    "Jeon",
+    "Seung"
+   ]
+  },
+  {
+   "id": "v8:226",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Schlag'?",
+   "a": "Chigi",
+   "w": [
+    "Makgi",
+    "Jireugi",
+    "Seogi"
+   ]
+  },
+  {
+   "id": "v8:227",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Baldeung bedeutet",
+   "a": "Fußrücken",
+   "w": [
+    "Außenseite des Unterarms",
+    "Fußballen",
+    "Fußkante"
+   ]
+  },
+  {
+   "id": "v8:228",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Dollyeo bedeutet",
+   "a": "Drehen",
+   "w": [
+    "Nach oben",
+    "Herum",
+    "Trennen"
+   ]
+  },
+  {
+   "id": "v8:229",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Dwikkumchi bedeutet",
+   "a": "Fersenrücken",
+   "w": [
+    "Hand",
+    "Faust",
+    "Ellbogen"
+   ]
+  },
+  {
+   "id": "v8:230",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Son bedeutet",
+   "a": "Hand",
+   "w": [
+    "Bein",
+    "Kopf",
+    "Ellbogen"
+   ]
+  },
+  {
+   "id": "v8:231",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "...Chigi bedeutet",
+   "a": "Jede Art von Schlag",
+   "w": [
+    "Jede Art von Fußstoß",
+    "Jede Art von Fauststoß",
+    "Jede Art von Stellung"
+   ]
+  },
+  {
+   "id": "v8:232",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Momtong-an-makgi bedeutet",
+   "a": "Block der Körpermitte nach innen – der Arm wird seitlich nach innen geführt",
+   "w": [
+    "Körperblock nach außen",
+    "Oberer Block – Kopfverteidigung",
+    "Block nach unten mit dem äußeren Unterarm"
+   ]
+  },
+  {
+   "id": "v8:233",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Eolgul-jireugi bedeutet",
+   "a": "Fauststoß zum Gesicht",
+   "w": [
+    "Umgekehrter Doppelfauststoß",
+    "Scherenblock; gleichzeitig vorne und hinten",
+    "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)"
+   ]
+  },
+  {
+   "id": "v8:234",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'unterer Block'?",
+   "a": "Arae-makgi",
+   "w": [
+    "Eolgul-makgi",
+    "Gyeongnye",
+    "Yeop-chagi"
+   ]
+  },
+  {
+   "id": "v8:235",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'oberer Block'?",
+   "a": "Eolgul-makgi",
+   "w": [
+    "Poomsae",
+    "Arae-makgi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:236",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Fußstoß vorwärts'?",
+   "a": "Ap-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Gyeongnye",
+    "Hana"
+   ]
+  },
+  {
+   "id": "v8:237",
+   "kup": 8,
+   "cat": "stance",
+   "q": "Wie lautet das koreanische Wort für die Reiterstellung",
+   "a": "Juchum-seogi",
+   "w": [
+    "Ap-gubi",
+    "Moa-seogi",
+    "Ap-seogi"
+   ]
+  },
+  {
+   "id": "v8:238",
+   "kup": 8,
+   "cat": "poomsae",
+   "q": "Welche Poomsae übt ein gelber Gürtel?",
+   "a": "Taegeuk Il Jang",
+   "w": [
+    "Taegeuk Pal Jang",
+    "Taegeuk O Jang",
+    "Taegeuk Sa Jang"
+   ]
+  },
+  {
+   "id": "v8:239",
+   "kup": 8,
+   "cat": "philosophy",
+   "q": "Was bedeutet der gelbe Gürtel?",
+   "a": "Erde: der Schüler öffnet sich, um Wissen aufzunehmen, wie ein Samen, der Wurzeln schlägt.",
+   "w": [
+    "Reife: der Abschluss einer Stufe, die die nächste eröffnet, eine Mischung aller Farben.",
+    "Reinheit: kein Wissen über Taekwondo.",
+    "Himmel: grenzenlose Weite, der Himmel, dem die Pflanze entgegenwächst, während das Training fortschreitet."
+   ]
+  },
+  {
+   "id": "v8:240",
+   "kup": 8,
+   "cat": "numbers",
+   "q": "Welche Taegeuk-Nummer ist 'Il Jang'?",
+   "a": "1",
+   "w": [
+    "5",
+    "8",
+    "12"
+   ]
+  },
+  {
+   "id": "v8:241",
+   "kup": 8,
+   "cat": "command",
+   "q": "Wie lautet das koreanische Wort für Start",
+   "a": "Sijak",
+   "w": [
+    "Cheong",
+    "Kihap",
+    "Dwiro-dora"
+   ]
+  },
+  {
+   "id": "v8:242",
+   "kup": 8,
+   "cat": "command",
+   "q": "Wie lautet das koreanische Wort für Umdrehen",
+   "a": "Dwiro-dora",
+   "w": [
+    "Kihap",
+    "Geuman",
+    "Arae"
+   ]
+  },
+  {
+   "id": "v8:243",
+   "kup": 8,
+   "cat": "command",
+   "q": "Was sollst du tun, wenn der Meister 'Geuman' sagt?",
+   "a": "Stopp",
+   "w": [
+    "Verbeugung",
+    "Zur Ausgangsposition zurückkehren",
+    "Beginnen / Start"
+   ]
+  },
+  {
+   "id": "new:00",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Hand'?",
+   "a": "Son",
+   "w": [
+    "Bal",
+    "Mok",
+    "Pal"
+   ]
+  },
+  {
+   "id": "new:01",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für den Fußrücken (Spann)?",
+   "a": "Baldeung",
+   "w": [
+    "Apchuk",
+    "Balnal",
+    "Dwikkumchi"
+   ]
+  },
+  {
+   "id": "new:02",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Fauststoß zum Gesicht'?",
+   "a": "Eolgul-jireugi",
+   "w": [
+    "Momtong-jireugi",
+    "Eolgul-makgi",
+    "Arae-makgi"
+   ]
+  },
+  {
+   "id": "new:03",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Wie lautet das koreanische Wort für 'Block der Körpermitte nach innen'?",
+   "a": "Momtong-an-makgi",
+   "w": [
+    "Momtong-bakkat-makgi",
+    "Eolgul-makgi",
+    "Arae-makgi"
+   ]
+  },
+  {
+   "id": "new:04",
+   "kup": 8,
+   "cat": "command",
+   "q": "Was sollst du tun, wenn der Meister 'Dwiro-dora' sagt?",
+   "a": "Umdrehen",
+   "w": [
+    "Stopp",
+    "Verbeugung",
+    "Pause"
+   ]
+  },
+  {
+   "id": "new:05",
+   "kup": 8,
+   "cat": "poomsae",
+   "q": "Welcher Gürtel übt Taegeuk Il Jang?",
+   "a": "Gelber Gürtel",
+   "w": [
+    "Weißer Gürtel",
+    "Grüner Gürtel",
+    "Blauer Gürtel"
+   ]
+  },
+  {
+   "id": "new:06",
+   "kup": 8,
+   "cat": "philosophy",
+   "q": "Welcher Gürtel steht für die Erde: ein Samen, der Wurzeln schlägt, während die Grundlagen des Taekwondo gelegt werden?",
+   "a": "Gelber Gürtel",
+   "w": [
+    "Weißer Gürtel",
+    "Grüner Gürtel",
+    "Blauer Gürtel"
+   ]
+  },
+  {
+   "id": "new:07",
+   "kup": 8,
+   "cat": "stance",
+   "q": "Juchum-seogi bedeutet",
+   "a": "Reiterstellung",
+   "w": [
+    "Schreitstellung",
+    "Lange Frontstellung",
+    "Rückwärtsstellung"
+   ]
+  },
+  {
+   "id": "v8:244",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Fußstoß' (die Aktion)?",
+   "a": "Chagi",
+   "w": [
+    "Seogi",
+    "Chigi",
+    "Makgi"
+   ]
+  },
+  {
+   "id": "v8:245",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Block'?",
+   "a": "Makgi",
+   "w": [
+    "Jireugi",
+    "Chigi",
+    "Seogi"
+   ]
+  },
+  {
+   "id": "v8:246",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Wie lautet das koreanische Wort für 'Stellung'?",
+   "a": "Seogi",
+   "w": [
+    "Jireugi",
+    "Chigi",
+    "Chagi"
+   ]
+  },
+  {
+   "id": "v8:247",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Bandae-jireugi bedeutet",
+   "a": "Fauststoß derselben Seite (Schlagarm auf der Seite des vorderen Beins)",
+   "w": [
+    "Fauststoß der Gegenseite (Schlagarm gegenüber dem vorderen Bein)",
+    "Doppelfauststoß",
+    "Aufrechter Fauststoß"
+   ]
+  },
+  {
+   "id": "v8:248",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "An bedeutet",
+   "a": "Nach innen",
+   "w": [
+    "Nach außen",
+    "Aufwärts",
+    "Faust"
+   ]
+  },
+  {
+   "id": "v8:249",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Ap bedeutet",
+   "a": "Nach vorne",
+   "w": [
+    "Rückwärts",
+    "Seitwärts",
+    "Fußballen"
+   ]
+  },
+  {
+   "id": "v8:250",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Arae bedeutet",
+   "a": "Unten = Bauch = unterhalb des Gürtels",
+   "w": [
+    "Kniestoß",
+    "Nach unten",
+    "Spann (oben)"
+   ]
+  },
+  {
+   "id": "v8:251",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Bakkat bedeutet",
+   "a": "Nach außen",
+   "w": [
+    "Von oben nach unten drücken",
+    "Nach innen",
+    "Geschlossene Stellung (Füße zusammen)"
+   ]
+  },
+  {
+   "id": "v8:252",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Dojang bedeutet",
+   "a": "Trainingshalle",
+   "w": [
+    "Anzug (Dobok)",
+    "Lehrer",
+    "Danke"
+   ]
+  },
+  {
+   "id": "v8:253",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Momtong bedeutet",
+   "a": "Mitte = Rumpf = zwischen Gürtel und Schlüsselbein",
+   "w": [
+    "Oben = Gesicht = oberhalb des Schlüsselbeins",
+    "Unten = Bauch = unterhalb des Gürtels",
+    "Disziplin"
+   ]
+  },
+  {
+   "id": "v8:254",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Naeryeo bedeutet",
+   "a": "Nach unten",
+   "w": [
+    "Aufwärts",
+    "Nach innen",
+    "Jede Art von Fußstoß"
+   ]
+  },
+  {
+   "id": "v8:255",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Eolgul bedeutet",
+   "a": "Oben = Gesicht = oberhalb des Schlüsselbeins",
+   "w": [
+    "Mitte = Rumpf = zwischen Gürtel und Schlüsselbein",
+    "Unten = Bauch = unterhalb des Gürtels",
+    "Fersenrücken"
+   ]
+  },
+  {
+   "id": "v8:256",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Oreun bedeutet",
+   "a": "Rechts",
+   "w": [
+    "Links",
+    "Vorne",
+    "Bein"
+   ]
+  },
+  {
+   "id": "v8:257",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Tti bedeutet",
+   "a": "Gürtel",
+   "w": [
+    "Anzug (Dobok)",
+    "Stirnband",
+    "Fußstoß"
+   ]
+  },
+  {
+   "id": "v8:258",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Wen bedeutet",
+   "a": "Links",
+   "w": [
+    "Rechts",
+    "Hinten",
+    "Kopf"
+   ]
+  },
+  {
+   "id": "v8:259",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "... Chagi bedeutet",
+   "a": "Jede Art von Fußstoß",
+   "w": [
+    "Jede Art von Stellung",
+    "Jede Art von Schlag",
+    "Jede Art von Fauststoß"
+   ]
+  },
+  {
+   "id": "v8:260",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "... Makgi bedeutet",
+   "a": "Jede Art von Block",
+   "w": [
+    "Jede Art von Stellung",
+    "Jede Art von Fußstoß",
+    "Jede Art von Fauststoß"
+   ]
+  },
+  {
+   "id": "v8:261",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Ap-chagi bedeutet",
+   "a": "Schnapp-Fußstoß vorwärts",
+   "w": [
+    "Jede Art von Fauststoß",
+    "Halbkreisfußstoß",
+    "Drehkick"
+   ]
+  },
+  {
+   "id": "v8:262",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Ap-cha-olligi bedeutet",
+   "a": "Beinschwung nach vorne (geradeaus und ohne Tritt)",
+   "w": [
+    "Ferse (Unterseite)",
+    "Seitlicher Beinschwung",
+    "Halbkreisfußstoß"
+   ]
+  },
+  {
+   "id": "v8:263",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Arae-makgi /Naeryeo-makgi bedeutet",
+   "a": "Block nach unten mit dem äußeren Unterarm",
+   "w": [
+    "Oberer Block – Kopfverteidigung",
+    "Ferse (Unterseite)",
+    "Innenunterarm blockt von innen nach außen"
+   ]
+  },
+  {
+   "id": "v8:264",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Du-beon-jireugi bedeutet",
+   "a": "Doppelfauststoß",
+   "w": [
+    "Seitwärtsfauststoß",
+    "Oberer Block – Kopfverteidigung",
+    "Fauststoß zum Gesicht"
+   ]
+  },
+  {
+   "id": "v8:265",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Momtong-jireugi bedeutet",
+   "a": "Fauststoß zur Körpermitte (Solarplexus)",
+   "w": [
+    "Drehkick",
+    "Fersenrücken",
+    "Hammerfaustschlag"
+   ]
+  },
+  {
+   "id": "v8:266",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Eolgul-makgi bedeutet",
+   "a": "Oberer Block – Kopfverteidigung",
+   "w": [
+    "Körperblock nach außen",
+    "Block nach unten mit dem äußeren Unterarm",
+    "Handkante"
+   ]
+  },
+  {
+   "id": "v8:267",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Yeop-cha-olligi bedeutet",
+   "a": "Seitlicher Beinschwung",
+   "w": [
+    "Bein nach vorne schwingen (gerade nach vorne, ohne Fußstoß)",
+    "Fußstoß seitwärts",
+    "Jede Art von Schlag"
+   ]
+  },
+  {
+   "id": "v8:268",
+   "kup": 9,
+   "cat": "stance",
+   "q": "...Seogi bedeutet",
+   "a": "Jede Art von Stellung",
+   "w": [
+    "Jede Art von Fußstoß",
+    "Jede Art von Schlag",
+    "Jede Art von Stoß"
+   ]
+  },
+  {
+   "id": "v8:269",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Wie lautet das koreanische Wort für die Achtungstellung nach dem Kommando Charyeot",
+   "a": "Moa-seogi",
+   "w": [
+    "Juchum-seogi",
+    "Ap-gubi",
+    "Ap-seogi"
+   ]
+  },
+  {
+   "id": "v8:270",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Wie lautet das koreanische Wort für die lange Frontstellung",
+   "a": "Ap-gubi",
+   "w": [
+    "Ap-seogi",
+    "Juchum-seogi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:271",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Moa-seogi bedeutet",
+   "a": "Geschlossene Stellung (Füße zusammen)",
+   "w": [
+    "Parallelstellung (Füße eine Schrittbreite auseinander)",
+    "Kreuzstellung",
+    "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)"
+   ]
+  },
+  {
+   "id": "v8:272",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Naranhi-seogi bedeutet",
+   "a": "Parallelstellung (Füße eine Schrittbreite auseinander)",
+   "w": [
+    "Kreuzstellung",
+    "Geschlossene Stellung (Füße zusammen)",
+    "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)"
+   ]
+  },
+  {
+   "id": "v8:273",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Pyeonhi-seogi bedeutet",
+   "a": "Bequeme Bereitschaftsstellung – wie Naranhi-seogi, aber Füße nach außen gerichtet",
+   "w": [
+    "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)",
+    "Kreuzstellung",
+    "Geschlossene Stellung (Füße zusammen)"
+   ]
+  },
+  {
+   "id": "v8:274",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Wie lautet das koreanische Wort für die Grund-Bereitschaftsstellung?",
+   "a": "Gibon-junbi",
+   "w": [
+    "Ap-gubi",
+    "Juchum-seogi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:275",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Wie lautet das koreanische Wort für die Schreitstellung",
+   "a": "Ap-seogi",
+   "w": [
+    "Ap-gubi",
+    "Juchum-seogi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:276",
+   "kup": 9,
+   "cat": "poomsae",
+   "q": "Wo solltest du deine Poomsae beginnen und beenden?",
+   "a": "Am selben Punkt, an dem du begonnen hast",
+   "w": [
+    "Ecke der Matte",
+    "An der Tür",
+    "Neben dem Kampfrichter"
+   ]
+  },
+  {
+   "id": "v8:277",
+   "kup": 9,
+   "cat": "poomsae",
+   "q": "Was bedeutet 'gibon poomsae'?",
+   "a": "Grundform",
+   "w": [
+    "Freikampf",
+    "Bewegung",
+    "Probe"
+   ]
+  },
+  {
+   "id": "v8:278",
+   "kup": 9,
+   "cat": "poomsae",
+   "q": "Wie lautet das koreanische Wort für Form?",
+   "a": "Poomsae",
+   "w": [
+    "Kyorugi",
+    "Kihap",
+    "Dojang"
+   ]
+  },
+  {
+   "id": "v8:279",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "Was bedeutet der weiße Gürtel?",
+   "a": "Reinheit: kein Wissen über Taekwondo.",
+   "w": [
+    "Gefahr und Feuer: mahnt den Schüler zur Kontrolle und die Gegner zur Vorsicht.",
+    "Reife: der Abschluss einer Stufe, die die nächste eröffnet, eine Mischung aller Farben.",
+    "Pflanzenwachstum: die Taekwondo-Fähigkeiten beginnen sich zu entwickeln."
+   ]
+  },
+  {
+   "id": "v8:280",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "Die fünf Tugenden des Taekwondo",
+   "a": "Ausdauer (Niemals aufgeben). Mut (Keine Angst vor schwierigen Gegnern). Höflichkeit (Andere mit Respekt behandeln). Gerechtigkeit (Für alle sorgen). Freiwilligkeit (Deine Zeit geben, um andere zu unterstützen)",
+   "w": [
+    "Intelligenz; Vertrauenswürdigkeit; Menschlichkeit; Mut; und Strenge",
+    "Kraft; Genauigkeit; Geschwindigkeit; Technik",
+    "Fokus; Wille; Visualisierung; Selbstvertrauen"
+   ]
+  },
+  {
+   "id": "v8:281",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "Was bedeutet Yin?",
+   "a": "Die ultimative empfangende Kraft",
+   "w": [
+    "Reinheit",
+    "Akzeptanz",
+    "Faulheit"
+   ]
+  },
+  {
+   "id": "v8:282",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "Was ist Yang?",
+   "a": "Die ultimative schöpferische Kraft",
+   "w": [
+    "Aktion",
+    "Selbstvertrauen",
+    "Gedanke"
+   ]
+  },
+  {
+   "id": "v8:283",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "Welches davon ist NICHT Teil der Bedeutung von Tae-kwon-do?",
+   "a": "Schreien/Brüllen",
+   "w": [
+    "Fuß / Treten",
+    "Hand / Faust",
+    "Der Weg oder die Kunst des Lebens"
+   ]
+  },
+  {
+   "id": "v8:284",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "Wofür ist das Yin-Yang ein Symbol?",
+   "a": "Das Gleichgewicht der Natur",
+   "w": [
+    "Alles verschmilzt miteinander",
+    "Kreis des Lebens",
+    "Gegensätze ziehen sich an"
+   ]
+  },
+  {
+   "id": "v8:285",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 1",
+   "a": "Hana",
+   "w": [
+    "Set",
+    "Net",
+    "Yeoseot"
+   ]
+  },
+  {
+   "id": "v8:286",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 2",
+   "a": "Dul",
+   "w": [
+    "Net",
+    "Daseot",
+    "Ilgop"
+   ]
+  },
+  {
+   "id": "v8:287",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 3",
+   "a": "Set",
+   "w": [
+    "Dul",
+    "Yeoseot",
+    "Yeol"
+   ]
+  },
+  {
+   "id": "v8:288",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 4",
+   "a": "Net",
+   "w": [
+    "Set",
+    "Daseot",
+    "Ahop"
+   ]
+  },
+  {
+   "id": "v8:289",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 5",
+   "a": "Daseot",
+   "w": [
+    "Net",
+    "Yeoseot",
+    "Yeodeol"
+   ]
+  },
+  {
+   "id": "v8:290",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 6",
+   "a": "Yeoseot",
+   "w": [
+    "Daseot",
+    "Ilgop",
+    "Set"
+   ]
+  },
+  {
+   "id": "v8:291",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 7",
+   "a": "Ilgop",
+   "w": [
+    "Yeoseot",
+    "Yeodeol",
+    "Dul"
+   ]
+  },
+  {
+   "id": "v8:292",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 8",
+   "a": "Yeodeol",
+   "w": [
+    "Ilgop",
+    "Ahop",
+    "Net"
+   ]
+  },
+  {
+   "id": "v8:293",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 9",
+   "a": "Ahop",
+   "w": [
+    "Yeodeol",
+    "Yeol",
+    "Daseot"
+   ]
+  },
+  {
+   "id": "v8:294",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "Wie lautet das koreanische Wort für 10",
+   "a": "Yeol",
+   "w": [
+    "Ahop",
+    "Yeodeol",
+    "Yeoseot"
+   ]
+  },
+  {
+   "id": "v8:295",
+   "kup": 9,
+   "cat": "history",
+   "q": "Was ist Tae Kwon Do?",
+   "a": "Tae bedeutet Technik des Fußes – Treten und Springen. Kwon bedeutet Techniken der Hand – Fauststöße, Schläge und Blöcke. Do bedeutet die Kunst und Lebensweise",
+   "w": [
+    "Training. Gleichgewicht. Kraft.",
+    "Fokus; Visualisierung; Selbstvertrauen",
+    "Du, ich, Kampf"
+   ]
+  },
+  {
+   "id": "v8:296",
+   "kup": 9,
+   "cat": "history",
+   "q": "Aus welchem Land stammt Taekwondo?",
+   "a": "Korea",
+   "w": [
+    "Japan",
+    "China",
+    "Australien"
+   ]
+  },
+  {
+   "id": "v8:297",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Mit wie vielen Händen überreicht man jemandem etwas bei einer Verbeugung?",
+   "a": "2",
+   "w": [
+    "Nur links",
+    "Nur rechts",
+    "Beides"
+   ]
+  },
+  {
+   "id": "v8:298",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Wann verbeugt man sich?",
+   "a": "Wir verbeugen uns, wenn wir die Schule betreten und verlassen. Wenn wir den Dojang betreten und verlassen. Wir verbeugen uns vor den Meistern. Wir verbeugen uns vor den Trainern. Wir verbeugen uns vor allen anderen Schwarzgurten und unseren Mitschülern.",
+   "w": [
+    "Wenn du einen Fehler machst",
+    "Wann immer du eine Pause machst",
+    "Nach einem Punktgewinn im Freikampf"
+   ]
+  },
+  {
+   "id": "v8:299",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Warum verbeugen wir uns?",
+   "a": "Um Respekt zu zeigen",
+   "w": [
+    "Weil man es dir sagt",
+    "Um Ärger zu vermeiden",
+    "Um Hallo zu sagen, wenn man kein Koreanisch kann"
+   ]
+  },
+  {
+   "id": "v8:300",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Wie spricht man den Meister an?",
+   "a": "Sabeom-nim",
+   "w": [
+    "Kumpel",
+    "Kukkiwon",
+    "Chigi"
+   ]
+  },
+  {
+   "id": "v8:301",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Wie soll man sich aufstellen?",
+   "a": "Erst Graduierung, dann Alter",
+   "w": [
+    "Vom Größten zum Kleinsten",
+    "Vom Dicksten zum Dünnsten",
+    "Die Reihenfolge spielt keine Rolle"
+   ]
+  },
+  {
+   "id": "v8:302",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Was ist die Verbeugung?",
+   "a": "Es ist eine Begrüßung und ein Zeichen des Respekts.",
+   "w": [
+    "Eine Methode, sich vor dem Training aufzuwärmen",
+    "Ein Signal, dass du einen Punkt erzielt hast",
+    "Eine Art Blocktechnik"
+   ]
+  },
+  {
+   "id": "v8:303",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Wie lautet das koreanische Wort für Verbeugung",
+   "a": "Gyeongnye",
+   "w": [
+    "Seung",
+    "Kihap",
+    "Kwon"
+   ]
+  },
+  {
+   "id": "v8:304",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Wie soll ein Schüler den Meister zu Beginn der Stunde begrüßen?",
+   "a": "Verbeugung",
+   "w": [
+    "Abklatschen",
+    "Achtungstellung einnehmen",
+    "Kihap"
+   ]
+  },
+  {
+   "id": "v8:305",
+   "kup": 9,
+   "cat": "command",
+   "q": "Kyorugi-junbi bedeutet",
+   "a": "Bereitschaftsstellung für den Freikampf",
+   "w": [
+    "Grund-Bereitschaftsstellung",
+    "Bereitschaftsstellung für den Bruchtest",
+    "Es ist eine Begrüßung und ein Zeichen des Respekts."
+   ]
+  },
+  {
+   "id": "v8:306",
+   "kup": 9,
+   "cat": "command",
+   "q": "Baro bedeutet",
+   "a": "Zur Ausgangsposition zurückkehren.",
+   "w": [
+    "Umdrehen",
+    "Achtungstellung einnehmen",
+    "Hakenkick"
+   ]
+  },
+  {
+   "id": "v8:307",
+   "kup": 9,
+   "cat": "command",
+   "q": "Charyeot bedeutet",
+   "a": "Achtung",
+   "w": [
+    "Weitermachen",
+    "Schrei",
+    "Bereit"
+   ]
+  },
+  {
+   "id": "v8:308",
+   "kup": 9,
+   "cat": "command",
+   "q": "Junbi bedeutet",
+   "a": "Bereit",
+   "w": [
+    "Schrei",
+    "Auf Wiedersehen",
+    "Begrüßung"
+   ]
+  },
+  {
+   "id": "v8:309",
+   "kup": 9,
+   "cat": "command",
+   "q": "Gamsahamnida bedeutet",
+   "a": "Danke",
+   "w": [
+    "Weitermachen",
+    "Schrei",
+    "Meister"
+   ]
+  },
+  {
+   "id": "v8:310",
+   "kup": 9,
+   "cat": "command",
+   "q": "Swieo bedeutet",
+   "a": "Pause",
+   "w": [
+    "Achtung",
+    "Schrei",
+    "Bereit"
+   ]
+  },
+  {
+   "id": "v8:311",
+   "kup": 9,
+   "cat": "command",
+   "q": "Wie lautet das koreanische Wort für Stopp",
+   "a": "Geuman",
+   "w": [
+    "Kihap",
+    "Charyeot",
+    "Hong"
+   ]
+  },
+  {
+   "id": "v8:312",
+   "kup": 9,
+   "cat": "command",
+   "q": "Wie lautet das koreanische Wort für Schreien/Brüllen",
+   "a": "Kihap",
+   "w": [
+    "Geuman",
+    "Baro",
+    "Charyeot"
+   ]
+  },
+  {
+   "id": "v8:313",
+   "kup": 9,
+   "cat": "command",
+   "q": "Was sollst du tun, wenn der Meister 'Charyeot' sagt?",
+   "a": "Achtungstellung einnehmen",
+   "w": [
+    "Stopp",
+    "Warten",
+    "Verbeugung"
+   ]
+  },
+  {
+   "id": "v8:314",
+   "kup": 9,
+   "cat": "command",
+   "q": "Was sollst du tun, wenn der Meister 'Junbi' sagt?",
+   "a": "Die Bereitschaftsstellung einnehmen",
+   "w": [
+    "Stopp",
+    "Verbeugung",
+    "Pause"
+   ]
+  },
+  {
+   "id": "v8:315",
+   "kup": 9,
+   "cat": "command",
+   "q": "Was sollst du tun, wenn der Meister 'Sijak' sagt?",
+   "a": "Beginnen / Start",
+   "w": [
+    "Stopp",
+    "Pause",
+    "Zur Ausgangsposition zurückkehren"
+   ]
+  },
+  {
+   "id": "new:36",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Kyorugi bedeutet",
+   "a": "Freikampf",
+   "w": [
+    "Bruchtest",
+    "Selbstverteidigung",
+    "Formen"
+   ]
+  },
+  {
+   "id": "new:37",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Baro-jireugi bedeutet",
+   "a": "Fauststoß der Gegenseite (Schlagarm gegenüber dem vorderen Bein)",
+   "w": [
+    "Fauststoß derselben Seite (Schlagarm auf der Seite des vorderen Beins)",
+    "Doppelfauststoß",
+    "Fauststoß zum Gesicht"
+   ]
+  }
+ ]
+}

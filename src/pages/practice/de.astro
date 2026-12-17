@@ -1,0 +1,12 @@
+---
+// Belt exam practice in German. The language is at the END of this address
+// (/practice/de), unlike the rest of the site, because the practice quiz only
+// exists in English and German. See src/components/PracticeQuiz.astro.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PracticeQuiz from '../../components/PracticeQuiz.astro';
+import { practiceText } from '../../i18n/practice';
+---
+
+<BaseLayout title={practiceText.de.title} description={practiceText.de.intro}>
+  <PracticeQuiz lang="de" />
+</BaseLayout>

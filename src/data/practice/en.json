@@ -1,0 +1,4254 @@
+{
+ "source": "tkd_master_v9_EN.xlsx",
+ "exported": "2026-12-17",
+ "questions": [
+  {
+   "id": "v8:0",
+   "kup": 1,
+   "cat": "vocabulary",
+   "q": "Danggyeo means",
+   "a": "Pull",
+   "w": [
+    "Punch",
+    "Form",
+    "Break"
+   ]
+  },
+  {
+   "id": "v8:1",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Ap-chago-ttwieo-ap-chagi means",
+   "a": "Front kick followed by jumping front kick",
+   "w": [
+    "Palm block",
+    "Target",
+    "Side kick"
+   ]
+  },
+  {
+   "id": "v8:2",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Danggyeo-teok-jireugi means",
+   "a": "Combination of pulling and punching technique to the chin",
+   "w": [
+    "Double fist punch",
+    "Side punch",
+    "Take the ready position"
+   ]
+  },
+  {
+   "id": "v8:3",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Dubal-dangseong-ap-chagi means",
+   "a": "Kicking forward with both feet in one jump",
+   "w": [
+    "Side kick",
+    "Side kick and elbow Target strike",
+    "Front kick followed by jumping front kick"
+   ]
+  },
+  {
+   "id": "v8:4",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Gawi-chagi means",
+   "a": "In one jump first Yeop-chagi right then Biteureo-chagi left is executed",
+   "w": [
+    "Kicking forward with both feet in one jump",
+    "Knife hand block; one hand to downward block; the other by the solar plexus",
+    "Round house kick"
+   ]
+  },
+  {
+   "id": "v8:5",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Geodeureo-bakkat-makgi (gyeonumsae) means",
+   "a": "Two fist-assisting block",
+   "w": [
+    "Supporting block",
+    "Outward body block",
+    "Hammer-fist"
+   ]
+  },
+  {
+   "id": "v8:6",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Nare-chagi means",
+   "a": "In one jump; two Dolyo-chagi are kicked in succession with alternating feet; the first at navel level; the second at head level",
+   "w": [
+    "Stand at attention",
+    "Self-Defence",
+    "Kicking forward with both feet in one jump"
+   ]
+  },
+  {
+   "id": "v8:7",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Palkkumchi-ollyeo-chigi means",
+   "a": "Lifting elbow strike",
+   "w": [
+    "Elbow Target strike",
+    "Side elbow strike",
+    "Back stance (70% of the body weight is on the back foot)"
+   ]
+  },
+  {
+   "id": "v8:8",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Palkkumchi-yeop-chigi means",
+   "a": "Side elbow strike",
+   "w": [
+    "Front kick followed by jumping front kick",
+    "Outer part of the forearm",
+    "Lifting elbow strike"
+   ]
+  },
+  {
+   "id": "v8:9",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Santeul-makgi means",
+   "a": "Mountain Block",
+   "w": [
+    "Outward body block",
+    "High Block - Head Defence",
+    "Front Snap Kick"
+   ]
+  },
+  {
+   "id": "v8:10",
+   "kup": 1,
+   "cat": "technique_name",
+   "q": "Oe-santeul-makgi means",
+   "a": "Single Mountain Block. Simultaneous defense below and defense above with the inner forearm.",
+   "w": [
+    "Mountain block",
+    "Scissors block",
+    "Knife-hand block; one hand to downward block, the other by the solar plexus"
+   ]
+  },
+  {
+   "id": "v8:11",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a Jumping front-axe kick combination?",
+   "a": "Ball of the foot for jumping front and back of the heel for axe kick",
+   "w": [
+    "Instep (top)",
+    "Bottom of the heel",
+    "Side of the foot &/or heel"
+   ]
+  },
+  {
+   "id": "v8:12",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a jumping back kick (ttwieo-dwi-chagi)?",
+   "a": "Bottom of the heel",
+   "w": [
+    "Side of the foot &/or heel",
+    "Back of the heel",
+    "Instep (top)"
+   ]
+  },
+  {
+   "id": "v8:13",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a jumping front kick (ttwieo-ap-chagi)?",
+   "a": "Ball of the foot",
+   "w": [
+    "Back of the heel",
+    "Outside edge of the foot.",
+    "Side of the foot &/or heel"
+   ]
+  },
+  {
+   "id": "v8:14",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a jumping spinning hook kick (ttwieo-huryeo-chagi)?",
+   "a": "Back of the heel",
+   "w": [
+    "Inside edge of the foot",
+    "Instep (top)",
+    "Side of the foot &/or heel"
+   ]
+  },
+  {
+   "id": "v8:15",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a skipping front leg side kick?",
+   "a": "Bottom of the heel",
+   "w": [
+    "Outside edge of the foot.",
+    "Instep (top)",
+    "Side of the foot &/or heel"
+   ]
+  },
+  {
+   "id": "v8:16",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "With what part of the foot do you kick for 360 spinning hook kick?",
+   "a": "Back of the heel",
+   "w": [
+    "Outside edge of the foot.",
+    "Ball of the foot",
+    "Inside edge of the foot"
+   ]
+  },
+  {
+   "id": "v8:17",
+   "kup": 1,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk Pal Jang?",
+   "a": "Earth (Gon); cow",
+   "w": [
+    "Heaven and light (Geon); horse",
+    "Wind (Seon); rooster",
+    "Fire and sun (Ri); pheasant"
+   ]
+  },
+  {
+   "id": "v8:18",
+   "kup": 1,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 8 Jang?",
+   "a": "27",
+   "w": [
+    "28",
+    "36",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:19",
+   "kup": 1,
+   "cat": "poomsae",
+   "q": "Which poomsae does a red belt with black stripes practice?",
+   "a": "Taegeuk Pal Jang",
+   "w": [
+    "Taegeuk Yuk Jang",
+    "Taegeuk I Jang",
+    "Taegeuk Sam Jang"
+   ]
+  },
+  {
+   "id": "v8:20",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "What does the black belt mean?",
+   "a": "Maturity: the completion of one stage that opens the next, a mixture of all colours.",
+   "w": [
+    "Earth: the student opens up to receive knowledge, like a seed taking root.",
+    "Plant further growth: Taekwondo skills continue to develop.",
+    "Earth: promises of a better tomorrow."
+   ]
+  },
+  {
+   "id": "v8:21",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "What does the red belt with a black tags mean?",
+   "a": "Maturity: being ready to accept responsibility.",
+   "w": [
+    "Danger and fire: cautioning the student to exercise control and opponents to be wary.",
+    "Heaven: towards which the plant matures as training progresses.",
+    "Purity: no knowledge of Taekwondo."
+   ]
+  },
+  {
+   "id": "v8:22",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "What are the five virtues of leader?",
+   "a": "Intelligence; trustworthiness; humaneness; courage; and sternness",
+   "w": [
+    "To demonstrate knowledge and preparation of tae kwon do. To gain confidence by performing under pressure and to let qualify judges determine the increase in our knowledge",
+    "Force; accuracy; speed; technique",
+    "Focus; desire; visualization; confidence"
+   ]
+  },
+  {
+   "id": "v8:23",
+   "kup": 1,
+   "cat": "philosophy",
+   "q": "Which best expresses the spirit of courtesy?",
+   "a": "Both humility, which lowers oneself, and respect, which elevates the other, at the same time",
+   "w": [
+    "The mutual deference between senior and junior that keeps harmony in the club.",
+    "The ability to tell right from wrong, and to feel shame when one acts improperly.",
+    "Obedience to one's seniors and instructors, following their instructions without question."
+   ]
+  },
+  {
+   "id": "v8:24",
+   "kup": 1,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'Pal Jang'?",
+   "a": "8",
+   "w": [
+    "20",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "id": "v8:25",
+   "kup": 1,
+   "cat": "history",
+   "q": "In what year did Taekwondo join the Summer Olympics?",
+   "a": "2000",
+   "w": [
+    "1957",
+    "2016",
+    "1955"
+   ]
+  },
+  {
+   "id": "v8:26",
+   "kup": 1,
+   "cat": "history",
+   "q": "What year was the name tae kwon do adopted?",
+   "a": "1957",
+   "w": [
+    "2000",
+    "2008",
+    "2024"
+   ]
+  },
+  {
+   "id": "v8:27",
+   "kup": 1,
+   "cat": "history",
+   "q": "When was the Kukkiwon (World Taekwondo Headquarters) founded?",
+   "a": "1972",
+   "w": [
+    "1992",
+    "2000",
+    "1955"
+   ]
+  },
+  {
+   "id": "v8:28",
+   "kup": 1,
+   "cat": "history",
+   "q": "Which group helped unify the Korean kingdoms?",
+   "a": "Hwarang-do",
+   "w": [
+    "Napoleon",
+    "Genghis Khan",
+    "Samurai"
+   ]
+  },
+  {
+   "id": "v8:29",
+   "kup": 1,
+   "cat": "history",
+   "q": "In ancient times Korea was divided into 3 kingdoms; name them",
+   "a": "Silla; Baekje; and Goguryeo",
+   "w": [
+    "Silla; Joseon; and Goryeo",
+    "Baekje; Gaya; and Balhae",
+    "Goguryeo; Joseon; and Han"
+   ]
+  },
+  {
+   "id": "new:33",
+   "kup": 1,
+   "cat": "history",
+   "q": "In which city did Taekwondo first appear as a full Olympic sport, in 2000?",
+   "a": "Sydney",
+   "w": [
+    "Seoul",
+    "Athens",
+    "Beijing"
+   ]
+  },
+  {
+   "id": "new:34",
+   "kup": 1,
+   "cat": "history",
+   "q": "In what year did the kwans (schools) unify?",
+   "a": "1955",
+   "w": [
+    "1957",
+    "1972",
+    "2000"
+   ]
+  },
+  {
+   "id": "new:35",
+   "kup": 1,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a side kick and back kick combination?",
+   "a": "Bottom of the heel",
+   "w": [
+    "Ball of the foot",
+    "Instep (top)",
+    "Inside edge of the foot"
+   ]
+  },
+  {
+   "id": "v8:30",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "Bojumeok means",
+   "a": "Covered fist",
+   "w": [
+    "Elbow",
+    "Hammer-fist strike",
+    "Fist punch to the centre of the body (solar plexus)"
+   ]
+  },
+  {
+   "id": "v8:31",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "Jeotyeo means",
+   "a": "Flipped (turned over)",
+   "w": [
+    "First time",
+    "Upwards",
+    "Lower"
+   ]
+  },
+  {
+   "id": "v8:32",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "Gawi means",
+   "a": "Scissors",
+   "w": [
+    "Stapler",
+    "Knife",
+    "Stick"
+   ]
+  },
+  {
+   "id": "v8:33",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Batangson-momtong-geodeureo-an-makgi means",
+   "a": "Assisted Palm hand body block",
+   "w": [
+    "Supporting block",
+    "Knife hand",
+    "Outward body block"
+   ]
+  },
+  {
+   "id": "v8:34",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Dujumeok-jeotyeo-jireugi means",
+   "a": "Upside down two fist punch",
+   "w": [
+    "Double fist punch",
+    "Side punch",
+    "Palm block"
+   ]
+  },
+  {
+   "id": "v8:35",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Gawi-makgi means",
+   "a": "Scissor Block; At the same time front and back",
+   "w": [
+    "Two fist-assisting block",
+    "Ball of foot",
+    "Back kick"
+   ]
+  },
+  {
+   "id": "v8:36",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Geodeureo-makgi means",
+   "a": "Supporting block",
+   "w": [
+    "Back kick",
+    "Forearm",
+    "Round house kick"
+   ]
+  },
+  {
+   "id": "v8:37",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Mureup-chigi means",
+   "a": "Knee strike",
+   "w": [
+    "Elbow strike",
+    "Bottom of the heel",
+    "Bow"
+   ]
+  },
+  {
+   "id": "v8:38",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Palkkumchi-pyojeok-chigi means",
+   "a": "Elbow Target strike",
+   "w": [
+    "Side elbow strike",
+    "Fist punch to the face",
+    "Forward Back fist strike"
+   ]
+  },
+  {
+   "id": "v8:39",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Pyojeok-chagi means",
+   "a": "Target kicking",
+   "w": [
+    "Twisting kick",
+    "Push kick",
+    "Return to the starting position"
+   ]
+  },
+  {
+   "id": "v8:40",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Sonnal-arae-makgi means",
+   "a": "Knife hand block; one hand to downward block; the other by the solar plexus",
+   "w": [
+    "Low block",
+    "Outward body block",
+    "High Block - Head Defence"
+   ]
+  },
+  {
+   "id": "v8:41",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "Yeop-jireugi means",
+   "a": "Side punch",
+   "w": [
+    "Inwards",
+    "Double fist punch",
+    "Two fist-assisting block"
+   ]
+  },
+  {
+   "id": "v8:42",
+   "kup": 2,
+   "cat": "stance",
+   "q": "Beom-seogi means",
+   "a": "Tiger stance",
+   "w": [
+    "Closed position (feet together)",
+    "Cross stance",
+    "Parallel position (feet one step apart)"
+   ]
+  },
+  {
+   "id": "v8:43",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 7 Jang?",
+   "a": "25",
+   "w": [
+    "27",
+    "34",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:44",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "Which poomsae does a red belt practice?",
+   "a": "Taegeuk Chil Jang",
+   "w": [
+    "Taegeuk I Jang",
+    "Taegeuk Sa Jang",
+    "Taegeuk Pal Jang"
+   ]
+  },
+  {
+   "id": "v8:45",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk Chil Jang?",
+   "a": "Mountain (Gan); dog",
+   "w": [
+    "Heaven and light (Geon); horse",
+    "Lake and joy (Tae); sheep",
+    "Fire and sun (Ri); pheasant"
+   ]
+  },
+  {
+   "id": "v8:46",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "What does the red belt mean?",
+   "a": "Danger and fire: cautioning the student to exercise control and opponents to be wary.",
+   "w": [
+    "Plant growth: Taekwondo skills begin to develop.",
+    "Maturity: being ready to accept responsibility.",
+    "Earth: promises of a better tomorrow."
+   ]
+  },
+  {
+   "id": "v8:47",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "When punching and kicking what are three vital spots to hit?",
+   "a": "1) Between the nose and the mouth -- injung (philtrum); 2) the solar plexus; -- myeongchi; 3) the groin --nangsim",
+   "w": [
+    "Knee. Elbow. Fist",
+    "Foot. Hand. Head.",
+    "Front. Back. Side."
+   ]
+  },
+  {
+   "id": "v8:48",
+   "kup": 2,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'Chil Jang'?",
+   "a": "7",
+   "w": [
+    "66",
+    "9",
+    "2"
+   ]
+  },
+  {
+   "id": "new:25",
+   "kup": 2,
+   "cat": "stance",
+   "q": "Which describes Beom-seogi (tiger stance)?",
+   "a": "Back foot turned 30°, front foot raised, heels close together",
+   "w": [
+    "Feet together, toes pointing forward",
+    "Feet parallel, one step apart",
+    "Feet wide apart, knees bent as if riding a horse"
+   ]
+  },
+  {
+   "id": "new:26",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'knee strike'?",
+   "a": "Mureup-chigi",
+   "w": [
+    "Palkkumchi-chigi",
+    "Mejumeok-chigi",
+    "Deungjumeok-chigi"
+   ]
+  },
+  {
+   "id": "new:27",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'scissor block'?",
+   "a": "Gawi-makgi",
+   "w": [
+    "Geodeureo-makgi",
+    "Santeul-makgi",
+    "Sonnal-makgi"
+   ]
+  },
+  {
+   "id": "new:28",
+   "kup": 2,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'side punch'?",
+   "a": "Yeop-jireugi",
+   "w": [
+    "Momtong-jireugi",
+    "Du-beon-jireugi",
+    "Eolgul-jireugi"
+   ]
+  },
+  {
+   "id": "new:29",
+   "kup": 2,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'covered fist'?",
+   "a": "Bojumeok",
+   "w": [
+    "Jumeok",
+    "Mejumeok",
+    "Deungjumeok"
+   ]
+  },
+  {
+   "id": "new:30",
+   "kup": 2,
+   "cat": "poomsae",
+   "q": "Which Taegeuk stands for Mountain (symbol: dog)?",
+   "a": "Taegeuk Chil Jang",
+   "w": [
+    "Taegeuk Pal Jang",
+    "Taegeuk Yuk Jang",
+    "Taegeuk O Jang"
+   ]
+  },
+  {
+   "id": "new:31",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "Which vital point is called 'myeongchi'?",
+   "a": "The solar plexus",
+   "w": [
+    "The philtrum (between nose and mouth)",
+    "The groin",
+    "The temple"
+   ]
+  },
+  {
+   "id": "new:32",
+   "kup": 2,
+   "cat": "philosophy",
+   "q": "Which belt stands for danger and fire, a warning to exercise control?",
+   "a": "Red belt",
+   "w": [
+    "Black belt",
+    "Blue belt",
+    "Yellow belt"
+   ]
+  },
+  {
+   "id": "v8:49",
+   "kup": 3,
+   "cat": "vocabulary",
+   "q": "Hechyeo means",
+   "a": "Apart",
+   "w": [
+    "Continue",
+    "Double",
+    "Together"
+   ]
+  },
+  {
+   "id": "v8:50",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "An-palmok-bakkat-makgi means",
+   "a": "Inner forearm blocks from inside to outside",
+   "w": [
+    "Leg blocks from inside to outside",
+    "Downward block with the outer forearm",
+    "Palm block"
+   ]
+  },
+  {
+   "id": "v8:51",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Arae-hechyeo-makgi means",
+   "a": "Block downwards on both sides",
+   "w": [
+    "Side kick",
+    "Hook kick",
+    "Mountain Block"
+   ]
+  },
+  {
+   "id": "v8:52",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Batangson-makgi means",
+   "a": "Palm block",
+   "w": [
+    "Hand knife block",
+    "Downward block with the outer forearm",
+    "High Block - Head Defence"
+   ]
+  },
+  {
+   "id": "v8:53",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Biteureo-chagi means",
+   "a": "Twisting kick",
+   "w": [
+    "Hook kick",
+    "Axe kick",
+    "Upside down two fist punch"
+   ]
+  },
+  {
+   "id": "v8:54",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Han-sonnal-eolgul-biteureo-makgi means",
+   "a": "Single Knife Hand Twist Block",
+   "w": [
+    "Inner forearm blocks from inside to outside",
+    "Knife-hand middle block",
+    "High Block - Head Defence"
+   ]
+  },
+  {
+   "id": "v8:55",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Momtong-bakkat-makgi means",
+   "a": "Outward body block",
+   "w": [
+    "Downward block with the outer forearm",
+    "Back of the heel",
+    "High Block - Head Defence"
+   ]
+  },
+  {
+   "id": "v8:56",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "Eolgul-dollyeo-chagi means",
+   "a": "Face roundhouse kick",
+   "w": [
+    "Tiger stance",
+    "Hook kick",
+    "Target"
+   ]
+  },
+  {
+   "id": "v8:57",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'spinning hook kick'?",
+   "a": "Mom-dollyeo-huryeo-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Dwiro-dora",
+    "Yeop-chagi"
+   ]
+  },
+  {
+   "id": "v8:58",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'back kick'?",
+   "a": "Dwi-chagi",
+   "w": [
+    "Ap-chagi",
+    "Dollyeo-chagi",
+    "Yeop-chagi"
+   ]
+  },
+  {
+   "id": "v8:59",
+   "kup": 3,
+   "cat": "technique_execution",
+   "q": "Which kick strikes with the bottom of the heel?",
+   "a": "Back kick",
+   "w": [
+    "Front kick",
+    "Roundhouse kick",
+    "Inside crescent kick"
+   ]
+  },
+  {
+   "id": "v8:60",
+   "kup": 3,
+   "cat": "technique_execution",
+   "q": "Which kick strikes with the back of the heel?",
+   "a": "Hook kick",
+   "w": [
+    "Front kick",
+    "Roundhouse kick",
+    "Side kick"
+   ]
+  },
+  {
+   "id": "v8:61",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk Yuk Jang?",
+   "a": "Water (Gam); pig",
+   "w": [
+    "Earth (Gon); cow",
+    "Thunder (Jin); dragon",
+    "Fire and sun (Ri); pheasant"
+   ]
+  },
+  {
+   "id": "v8:62",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 6 Jang?",
+   "a": "19",
+   "w": [
+    "20",
+    "16",
+    "25"
+   ]
+  },
+  {
+   "id": "v8:63",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "Which poomsae does a blue belt with red stripes practice?",
+   "a": "Taegeuk Yuk Jang",
+   "w": [
+    "Taegeuk Pal Jang",
+    "Taegeuk Sa Jang",
+    "Taegeuk O Jang"
+   ]
+  },
+  {
+   "id": "v8:64",
+   "kup": 3,
+   "cat": "philosophy",
+   "q": "What does the blue with a red tags belt mean?",
+   "a": "Heaven: towards which the plant matures as training progresses.",
+   "w": [
+    "Earth: the student opens up to receive knowledge, like a seed taking root.",
+    "Purity: no knowledge of Taekwondo.",
+    "Danger and fire: cautioning the student to exercise control and opponents to be wary."
+   ]
+  },
+  {
+   "id": "v8:65",
+   "kup": 3,
+   "cat": "philosophy",
+   "q": "What are the Commandments of tae kwon do?",
+   "a": "Respect your parents respect your brothers and sisters loyalty to your friends respect your elders respect your teachers and finish what you begin.",
+   "w": [
+    "Intelligence; trustworthiness; humaneness; courage; and sternness",
+    "Focus your eyes, focus your mind and focus your body.",
+    "Force; accuracy; speed; technique"
+   ]
+  },
+  {
+   "id": "v8:66",
+   "kup": 3,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'Yuk Jang'?",
+   "a": "6",
+   "w": [
+    "14",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": "new:19",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'twisting kick'?",
+   "a": "Biteureo-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Huryeo-chagi",
+    "Naeryeo-chagi"
+   ]
+  },
+  {
+   "id": "new:20",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'palm block'?",
+   "a": "Batangson-makgi",
+   "w": [
+    "Sonnal-makgi",
+    "Arae-makgi",
+    "Gawi-makgi"
+   ]
+  },
+  {
+   "id": "new:21",
+   "kup": 3,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'outward body block'?",
+   "a": "Momtong-bakkat-makgi",
+   "w": [
+    "Momtong-an-makgi",
+    "Eolgul-makgi",
+    "Arae-makgi"
+   ]
+  },
+  {
+   "id": "new:22",
+   "kup": 3,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'apart' (as in a block to both sides)?",
+   "a": "Hechyeo",
+   "w": [
+    "Gawi",
+    "Jeotyeo",
+    "Bandae"
+   ]
+  },
+  {
+   "id": "new:23",
+   "kup": 3,
+   "cat": "poomsae",
+   "q": "Which Taegeuk stands for Water (symbol: pig)?",
+   "a": "Taegeuk Yuk Jang",
+   "w": [
+    "Taegeuk Sa Jang",
+    "Taegeuk O Jang",
+    "Taegeuk Chil Jang"
+   ]
+  },
+  {
+   "id": "new:24",
+   "kup": 3,
+   "cat": "philosophy",
+   "q": "Complete the commandments of Taekwondo: respect your parents, respect your brothers and sisters, loyalty to your friends, respect your elders, respect your teachers, and ...",
+   "a": "finish what you begin",
+   "w": [
+    "always win your matches",
+    "never miss a class",
+    "train harder than everyone else"
+   ]
+  },
+  {
+   "id": "v8:67",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Mejumeok means",
+   "a": "Hammer fist",
+   "w": [
+    "Back fist",
+    "Knife hand",
+    "Covered fist"
+   ]
+  },
+  {
+   "id": "v8:68",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Mom means",
+   "a": "Body",
+   "w": [
+    "Mother",
+    "Arm",
+    "Solar plexus"
+   ]
+  },
+  {
+   "id": "v8:69",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Palkkumchi means",
+   "a": "Elbow",
+   "w": [
+    "Head",
+    "Sparring vest",
+    "Hammer-fist"
+   ]
+  },
+  {
+   "id": "v8:70",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Pyojeok means",
+   "a": "Target",
+   "w": [
+    "Scissors",
+    "Pull",
+    "Elbow strike"
+   ]
+  },
+  {
+   "id": "v8:71",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Sonnal means",
+   "a": "Knife hand",
+   "w": [
+    "Back of the heel",
+    "Wrist grab",
+    "Any kind of punch"
+   ]
+  },
+  {
+   "id": "v8:72",
+   "kup": 4,
+   "cat": "vocabulary",
+   "q": "Teok means",
+   "a": "Chin",
+   "w": [
+    "Leg",
+    "Head",
+    "Finger"
+   ]
+  },
+  {
+   "id": "v8:73",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Deungjumeok-ap-chigi means",
+   "a": "Forward Back fist strike",
+   "w": [
+    "Hammer-fist strike",
+    "Elbow target strike",
+    "Knee strike"
+   ]
+  },
+  {
+   "id": "v8:74",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Han-sonnal-makgo-palkkumchi-eolgul-dollyeo-chigi means",
+   "a": "Single Knife Hand Block and Elbow turning Face Strike",
+   "w": [
+    "Side elbow strike",
+    "Single Knife Hand Twist Block",
+    "Lifting elbow strike"
+   ]
+  },
+  {
+   "id": "v8:75",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Mejumeok-chigi means",
+   "a": "Hammer-fist strike",
+   "w": [
+    "Gibon-junbi",
+    "Hook kick",
+    "Back fist strike"
+   ]
+  },
+  {
+   "id": "v8:76",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Mejumeok-eolgul-naeryeo-chigi means",
+   "a": "Hammer-fist strike to the head.",
+   "w": [
+    "Single Mountain Block. Simultaneous defense below and defense above with the inner forearm.",
+    "Hammer-fist strike",
+    "Front Snap Kick"
+   ]
+  },
+  {
+   "id": "v8:77",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Palkkumchi-chigi means",
+   "a": "Elbow strike",
+   "w": [
+    "Knee strike",
+    "Jumping technique",
+    "Elbow Target strike"
+   ]
+  },
+  {
+   "id": "v8:78",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Yeop-chagi means",
+   "a": "Side kick",
+   "w": [
+    "Round house kick",
+    "The balance of nature",
+    "Axe kick"
+   ]
+  },
+  {
+   "id": "v8:79",
+   "kup": 4,
+   "cat": "technique_name",
+   "q": "Yeop-chago-palkkumchi-pyojeok-chigi means",
+   "a": "Side kick and elbow Target strike",
+   "w": [
+    "Front kick followed by jumping front kick",
+    "Cross stance",
+    "Heaven and light; Horse"
+   ]
+  },
+  {
+   "id": "v8:80",
+   "kup": 4,
+   "cat": "technique_execution",
+   "q": "What part of the foot should you kick with for an axe kick/naeryeo-chagi?",
+   "a": "Back of the heel",
+   "w": [
+    "Side of the foot &/or heel",
+    "Instep (top)",
+    "Outside edge of the foot."
+   ]
+  },
+  {
+   "id": "v8:81",
+   "kup": 4,
+   "cat": "technique_execution",
+   "q": "What part of the foot to use for a back kick (dwi-chagi)?",
+   "a": "Bottom of the heel",
+   "w": [
+    "Ball of the foot",
+    "Side of the foot &/or heel",
+    "Inside edge of the foot"
+   ]
+  },
+  {
+   "id": "v8:82",
+   "kup": 4,
+   "cat": "stance",
+   "q": "Kkoa-seogi means",
+   "a": "Cross stance",
+   "w": [
+    "Closed position (feet together)",
+    "Parallel position (feet one step apart)",
+    "Back stance (70% of the body weight is on the back foot)"
+   ]
+  },
+  {
+   "id": "v8:83",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk O Jang?",
+   "a": "Wind (Seon); rooster",
+   "w": [
+    "Thunder (Jin); dragon",
+    "Heaven and light (Geon); horse",
+    "Water (Gam); pig"
+   ]
+  },
+  {
+   "id": "v8:84",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 5 Jang?",
+   "a": "20",
+   "w": [
+    "27",
+    "14",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:85",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "How many Taegeuk poomsae are there for colour belts?",
+   "a": "8",
+   "w": [
+    "12",
+    "20",
+    "6"
+   ]
+  },
+  {
+   "id": "v8:86",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Which poomsae does a blue belt practice?",
+   "a": "Taegeuk O Jang",
+   "w": [
+    "Taegeuk Sa Jang",
+    "Taegeuk Pal Jang",
+    "Taegeuk Chil Jang"
+   ]
+  },
+  {
+   "id": "v8:87",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "A minor mistake in a poomsae competition costs how many points?",
+   "a": "0.1",
+   "w": [
+    "2.0",
+    "1.0",
+    "0.2"
+   ]
+  },
+  {
+   "id": "v8:88",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Major mistake in a poomsae competition (e.g. missing the Kihap) costs how many points?",
+   "a": "0.3",
+   "w": [
+    "0.1",
+    "2.0",
+    "0.5"
+   ]
+  },
+  {
+   "id": "v8:89",
+   "kup": 4,
+   "cat": "poomsae",
+   "q": "Annyeonghi gaseyo means",
+   "a": "Good bye",
+   "w": [
+    "Greeting",
+    "To turn",
+    "Breaking"
+   ]
+  },
+  {
+   "id": "v8:90",
+   "kup": 4,
+   "cat": "philosophy",
+   "q": "What does the blue belt mean?",
+   "a": "Sky: unlimited boundaries, heaven towards which the plant matures as training progresses.",
+   "w": [
+    "Plant growth: Taekwondo skills begin to develop.",
+    "Purity: no knowledge of Taekwondo.",
+    "Danger and fire: cautioning the student to exercise control and opponents to be wary."
+   ]
+  },
+  {
+   "id": "v8:91",
+   "kup": 4,
+   "cat": "philosophy",
+   "q": "What are the four mental components of power?",
+   "a": "Focus; desire; visualization; confidence",
+   "w": [
+    "Both humility - which lowers oneself in a relationship with another - and respect; which elevates the other person; at the same time.",
+    "Force; accuracy; speed; technique",
+    "Intelligence; trustworthiness; humaneness; courage; and sternness"
+   ]
+  },
+  {
+   "id": "v8:92",
+   "kup": 4,
+   "cat": "philosophy",
+   "q": "What are the four physical components of power?",
+   "a": "Force; accuracy; speed; technique",
+   "w": [
+    "Focus; desire; visualization; confidence",
+    "Intelligence; trustworthiness; humaneness; courage; and sternness",
+    "Focus your eyes, focus your mind and focus your body."
+   ]
+  },
+  {
+   "id": "v8:93",
+   "kup": 4,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'O Jang'?",
+   "a": "5",
+   "w": [
+    "25",
+    "3",
+    "8"
+   ]
+  },
+  {
+   "id": "v8:94",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Busim means",
+   "a": "Judge",
+   "w": [
+    "Chin",
+    "Referee",
+    "Point"
+   ]
+  },
+  {
+   "id": "v8:95",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Gam-jeom means",
+   "a": "Deduction",
+   "w": [
+    "Addition",
+    "End",
+    "Fail"
+   ]
+  },
+  {
+   "id": "v8:96",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Hogu means",
+   "a": "Sparring Vest",
+   "w": [
+    "Ready",
+    "Break",
+    "Helmet"
+   ]
+  },
+  {
+   "id": "v8:97",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Jeon means",
+   "a": "Round",
+   "w": [
+    "Square",
+    "Rest",
+    "Warning"
+   ]
+  },
+  {
+   "id": "v8:98",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Jeom means",
+   "a": "Point",
+   "w": [
+    "Neck",
+    "Loser",
+    "Win"
+   ]
+  },
+  {
+   "id": "v8:99",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Jusim means",
+   "a": "Referee",
+   "w": [
+    "Training Hall",
+    "Coach",
+    "Helmet"
+   ]
+  },
+  {
+   "id": "v8:100",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Gyeong-go means",
+   "a": "Warning",
+   "w": [
+    "Great eternity",
+    "Judge",
+    "Stop"
+   ]
+  },
+  {
+   "id": "v8:101",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Sigan means",
+   "a": "Time out",
+   "w": [
+    "Bow",
+    "Continue",
+    "Attention"
+   ]
+  },
+  {
+   "id": "v8:102",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Sihap means",
+   "a": "Match",
+   "w": [
+    "Training Hall",
+    "Teamwork",
+    "Judge"
+   ]
+  },
+  {
+   "id": "v8:103",
+   "kup": 4,
+   "cat": "competition",
+   "q": "Sil-gyeok means",
+   "a": "Disqualification",
+   "w": [
+    "Win",
+    "Opponent",
+    "Shout"
+   ]
+  },
+  {
+   "id": "v8:104",
+   "kup": 4,
+   "cat": "command",
+   "q": "Gyesok means",
+   "a": "Continue",
+   "w": [
+    "Stop",
+    "Rest",
+    "Ready"
+   ]
+  },
+  {
+   "id": "v8:105",
+   "kup": 4,
+   "cat": "command",
+   "q": "Gallyeo means",
+   "a": "Break",
+   "w": [
+    "Ready",
+    "Continue",
+    "Greeting"
+   ]
+  },
+  {
+   "id": "v8:106",
+   "kup": 4,
+   "cat": "command",
+   "q": "Gyeongnye means",
+   "a": "Bow",
+   "w": [
+    "Reverse",
+    "Break",
+    "Goodbye"
+   ]
+  },
+  {
+   "id": "new:18",
+   "kup": 4,
+   "cat": "history",
+   "q": "What is a school or style of martial arts called?",
+   "a": "Kwan",
+   "w": [
+    "Kukkiwon",
+    "Sabeom-nim",
+    "Hogu"
+   ]
+  },
+  {
+   "id": "v8:107",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'thrust'?",
+   "a": "Jjireugi",
+   "w": [
+    "Chagi",
+    "Seogi",
+    "Makgi"
+   ]
+  },
+  {
+   "id": "v8:108",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Han-beon-kyorugi means",
+   "a": "One-step-fight",
+   "w": [
+    "Poomsae",
+    "Referee",
+    "Chigi"
+   ]
+  },
+  {
+   "id": "v8:109",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Bal means",
+   "a": "Foot",
+   "w": [
+    "Hand",
+    "Elbow Target strike",
+    "Knife hand"
+   ]
+  },
+  {
+   "id": "v8:110",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Balnal means",
+   "a": "Blade of foot",
+   "w": [
+    "The balance of nature",
+    "Press from top to bottom",
+    "Top of the foot"
+   ]
+  },
+  {
+   "id": "v8:111",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Batangson means",
+   "a": "Heel of the palm",
+   "w": [
+    "Forward Back fist strike",
+    "Knife hand",
+    "Top of the foot"
+   ]
+  },
+  {
+   "id": "v8:112",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Dari means",
+   "a": "Leg",
+   "w": [
+    "Thank you",
+    "Head",
+    "Backwards"
+   ]
+  },
+  {
+   "id": "v8:113",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Hosinsul means",
+   "a": "Self-Defence",
+   "w": [
+    "Hammer-fist strike to the head.",
+    "Spinning kick",
+    "One step fighting"
+   ]
+  },
+  {
+   "id": "v8:114",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Jumeok means",
+   "a": "Fist",
+   "w": [
+    "Side of the foot &/or heel",
+    "Elbow",
+    "Strike"
+   ]
+  },
+  {
+   "id": "v8:115",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Gyeokpa means",
+   "a": "Breaking",
+   "w": [
+    "Fixing",
+    "Sparring",
+    "Jumping"
+   ]
+  },
+  {
+   "id": "v8:116",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Nulleo means",
+   "a": "Press from top to bottom",
+   "w": [
+    "Pull towards you",
+    "Twist outwards",
+    "Head butt"
+   ]
+  },
+  {
+   "id": "v8:117",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Pyeon means",
+   "a": "Flat",
+   "w": [
+    "Diagonal",
+    "Upper",
+    "Left"
+   ]
+  },
+  {
+   "id": "v8:118",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Sewo means",
+   "a": "Vertical",
+   "w": [
+    "Back/reversed",
+    "Stop",
+    "Sideways"
+   ]
+  },
+  {
+   "id": "v8:119",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Sonkkeut means",
+   "a": "Fingertips",
+   "w": [
+    "Ear lobes",
+    "Side of the foot &/or heel",
+    "One-step-fight"
+   ]
+  },
+  {
+   "id": "v8:120",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Ttwieo means",
+   "a": "Jumping technique",
+   "w": [
+    "Spinning technique",
+    "Sliding step",
+    "Two times"
+   ]
+  },
+  {
+   "id": "v8:121",
+   "kup": 5,
+   "cat": "vocabulary",
+   "q": "Yeop means",
+   "a": "Sideways",
+   "w": [
+    "Fresh",
+    "Green",
+    "Backwards"
+   ]
+  },
+  {
+   "id": "v8:122",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "...Jjireugi means",
+   "a": "Any kind of thrust",
+   "w": [
+    "Any kind of kick",
+    "Any kind of strike",
+    "Any kind of block"
+   ]
+  },
+  {
+   "id": "v8:123",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Bakkat-palmok-bakkat-makgi means",
+   "a": "Outer forearm blocks from inside to outside",
+   "w": [
+    "Downward block with the outer forearm",
+    "Inner forearm blocks from inside to outside",
+    "Palm block"
+   ]
+  },
+  {
+   "id": "v8:124",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Deungjumeok-chigi means",
+   "a": "Back fist strike",
+   "w": [
+    "Twisting kick",
+    "Hammer-fist strike",
+    "Strike"
+   ]
+  },
+  {
+   "id": "v8:125",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Han-sonnal-momtong-makgi means",
+   "a": "Knife-hand middle block",
+   "w": [
+    "Outward body block",
+    "Assisted Palm hand body block",
+    "High Block - Head Defence"
+   ]
+  },
+  {
+   "id": "v8:126",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Jebipum-mok-chigi means",
+   "a": "Swallow Form Knife Hand head block and Strike to the neck",
+   "w": [
+    "Back stance (70% of the body weight is on the back foot)",
+    "Lifting elbow strike",
+    "Single Knife Hand Block and Elbow turning Face Strike"
+   ]
+  },
+  {
+   "id": "v8:127",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Naeryeo-chagi means",
+   "a": "Axe kick",
+   "w": [
+    "Any kind of punch",
+    "Round house kick",
+    "Side kick"
+   ]
+  },
+  {
+   "id": "v8:128",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Pyeonsonkkeut-sewo-jjireugi means",
+   "a": "Spear finger thrust",
+   "w": [
+    "Single Knife Hand Block and Elbow turning Face Strike",
+    "Outside edge of the foot.",
+    "Outer forearm blocks from inside to outside"
+   ]
+  },
+  {
+   "id": "v8:129",
+   "kup": 5,
+   "cat": "technique_name",
+   "q": "Yang-sonnal-makgi means",
+   "a": "Double knife hand block",
+   "w": [
+    "Single knife-hand block",
+    "Scissors block",
+    "Blade of foot"
+   ]
+  },
+  {
+   "id": "v8:130",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a front kick (Ap-chagi)?",
+   "a": "Ball of the foot",
+   "w": [
+    "Instep (top)",
+    "Bottom of the heel",
+    "Side of the foot &/or heel"
+   ]
+  },
+  {
+   "id": "v8:131",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a side kick (Yeop-chagi)?",
+   "a": "Side of the foot &/or heel",
+   "w": [
+    "Inside edge of the foot",
+    "Bottom of the heel",
+    "Outside edge of the foot."
+   ]
+  },
+  {
+   "id": "v8:132",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a double roundhouse kick (dollyeo-chagi)?",
+   "a": "Instep (top)",
+   "w": [
+    "Ball of the foot",
+    "Back of the heel",
+    "Bottom of the heel"
+   ]
+  },
+  {
+   "id": "v8:133",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "What part of the foot should you kick with for a high roundhouse kick (dollyeo-chagi)?",
+   "a": "Instep (top)",
+   "w": [
+    "Side of the foot &/or heel",
+    "Inside edge of the foot",
+    "Ball of the foot"
+   ]
+  },
+  {
+   "id": "v8:134",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "What part of the foot should you kick with for an-bandal-chagi?",
+   "a": "Inside edge of the foot",
+   "w": [
+    "Outside edge of the foot.",
+    "Instep (top)",
+    "Bottom of the heel"
+   ]
+  },
+  {
+   "id": "v8:135",
+   "kup": 5,
+   "cat": "technique_execution",
+   "q": "What part of the foot should you kick with for bakkat-bandal-chagi?",
+   "a": "Outside edge of the foot.",
+   "w": [
+    "Bottom of the heel",
+    "Side of the foot &/or heel",
+    "Inside edge of the foot"
+   ]
+  },
+  {
+   "id": "v8:136",
+   "kup": 5,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk Sa Jang?",
+   "a": "Thunder (Jin); dragon",
+   "w": [
+    "Heaven and light (Geon); horse",
+    "Earth (Gon); cow",
+    "Fire and sun (Ri); pheasant"
+   ]
+  },
+  {
+   "id": "v8:137",
+   "kup": 5,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 4 Jang?",
+   "a": "20",
+   "w": [
+    "19",
+    "27",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:138",
+   "kup": 5,
+   "cat": "poomsae",
+   "q": "Which poomsae does a green belt with blue stripes practice?",
+   "a": "Taegeuk Sa Jang",
+   "w": [
+    "Taegeuk Sam Jang",
+    "Taegeuk Il Jang",
+    "Taegeuk Chil Jang"
+   ]
+  },
+  {
+   "id": "v8:139",
+   "kup": 5,
+   "cat": "philosophy",
+   "q": "What does the green belt with a blue tags mean?",
+   "a": "Plant further growth: Taekwondo skills continue to develop.",
+   "w": [
+    "Danger and fire: cautioning the student to exercise control and opponents to be wary.",
+    "Maturity: the completion of one stage that opens the next, a mixture of all colours.",
+    "Heaven: towards which the plant matures as training progresses."
+   ]
+  },
+  {
+   "id": "v8:140",
+   "kup": 5,
+   "cat": "philosophy",
+   "q": "What are the three rules of concentration?",
+   "a": "Focus your eyes focus your mind and focus your body.",
+   "w": [
+    "Focus; desire; visualization; confidence",
+    "Force; accuracy; speed; technique",
+    "Working together as a team"
+   ]
+  },
+  {
+   "id": "v8:141",
+   "kup": 5,
+   "cat": "philosophy",
+   "q": "Why do we practice controlled sparring?",
+   "a": "To demonstrate mental discipline and to show physical control over our techniques, and to build self-confidence which indicates a strong mind.",
+   "w": [
+    "To get strong",
+    "To stay flexible",
+    "To warm up"
+   ]
+  },
+  {
+   "id": "v8:142",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'Sa Jang'?",
+   "a": "4",
+   "w": [
+    "9",
+    "6",
+    "2"
+   ]
+  },
+  {
+   "id": "v8:143",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Ahop means",
+   "a": "9",
+   "w": [
+    "5",
+    "3",
+    "25"
+   ]
+  },
+  {
+   "id": "v8:144",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Daseot means",
+   "a": "5",
+   "w": [
+    "2",
+    "15",
+    "10"
+   ]
+  },
+  {
+   "id": "v8:145",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Dul means",
+   "a": "2",
+   "w": [
+    "14",
+    "19",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:146",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Hana means",
+   "a": "1",
+   "w": [
+    "19",
+    "26",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:147",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Ilgop means",
+   "a": "7",
+   "w": [
+    "8",
+    "16",
+    "30"
+   ]
+  },
+  {
+   "id": "v8:148",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Net means",
+   "a": "4",
+   "w": [
+    "21",
+    "27",
+    "5"
+   ]
+  },
+  {
+   "id": "v8:149",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Set means",
+   "a": "3",
+   "w": [
+    "4",
+    "8",
+    "6"
+   ]
+  },
+  {
+   "id": "v8:150",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seoreun means",
+   "a": "30",
+   "w": [
+    "1",
+    "11",
+    "7"
+   ]
+  },
+  {
+   "id": "v8:151",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul means",
+   "a": "20",
+   "w": [
+    "16",
+    "30",
+    "19"
+   ]
+  },
+  {
+   "id": "v8:152",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul ahop means",
+   "a": "29",
+   "w": [
+    "26",
+    "1",
+    "4"
+   ]
+  },
+  {
+   "id": "v8:153",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul daseot means",
+   "a": "25",
+   "w": [
+    "14",
+    "16",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:154",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul dul means",
+   "a": "22",
+   "w": [
+    "30",
+    "8",
+    "27"
+   ]
+  },
+  {
+   "id": "v8:155",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul hana means",
+   "a": "21",
+   "w": [
+    "20",
+    "25",
+    "13"
+   ]
+  },
+  {
+   "id": "v8:156",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul ilgop means",
+   "a": "27",
+   "w": [
+    "7",
+    "5",
+    "4"
+   ]
+  },
+  {
+   "id": "v8:157",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul net means",
+   "a": "24",
+   "w": [
+    "30",
+    "8",
+    "2"
+   ]
+  },
+  {
+   "id": "v8:158",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul set means",
+   "a": "23",
+   "w": [
+    "25",
+    "19",
+    "21"
+   ]
+  },
+  {
+   "id": "v8:159",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul yeodeol means",
+   "a": "28",
+   "w": [
+    "18",
+    "14",
+    "7"
+   ]
+  },
+  {
+   "id": "v8:160",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Seumul yeoseot means",
+   "a": "26",
+   "w": [
+    "3",
+    "7",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:161",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeodeol means",
+   "a": "8",
+   "w": [
+    "18",
+    "5",
+    "19"
+   ]
+  },
+  {
+   "id": "v8:162",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol means",
+   "a": "10",
+   "w": [
+    "22",
+    "25",
+    "23"
+   ]
+  },
+  {
+   "id": "v8:163",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol ahop means",
+   "a": "19",
+   "w": [
+    "9",
+    "1",
+    "28"
+   ]
+  },
+  {
+   "id": "v8:164",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol daseot means",
+   "a": "15",
+   "w": [
+    "24",
+    "4",
+    "27"
+   ]
+  },
+  {
+   "id": "v8:165",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol dul means",
+   "a": "12",
+   "w": [
+    "11",
+    "1",
+    "18"
+   ]
+  },
+  {
+   "id": "v8:166",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol hana means",
+   "a": "11",
+   "w": [
+    "16",
+    "20",
+    "19"
+   ]
+  },
+  {
+   "id": "v8:167",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol ilgop means",
+   "a": "17",
+   "w": [
+    "21",
+    "8",
+    "24"
+   ]
+  },
+  {
+   "id": "v8:168",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol net means",
+   "a": "14",
+   "w": [
+    "21",
+    "10",
+    "30"
+   ]
+  },
+  {
+   "id": "v8:169",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol set means",
+   "a": "13",
+   "w": [
+    "21",
+    "2",
+    "11"
+   ]
+  },
+  {
+   "id": "v8:170",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol yeodeol means",
+   "a": "18",
+   "w": [
+    "24",
+    "27",
+    "28"
+   ]
+  },
+  {
+   "id": "v8:171",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeol yeoseot means",
+   "a": "16",
+   "w": [
+    "24",
+    "7",
+    "23"
+   ]
+  },
+  {
+   "id": "v8:172",
+   "kup": 5,
+   "cat": "numbers",
+   "q": "Yeoseot means",
+   "a": "6",
+   "w": [
+    "11",
+    "17",
+    "16"
+   ]
+  },
+  {
+   "id": "v8:173",
+   "kup": 5,
+   "cat": "history",
+   "q": "What is Kukkiwon?",
+   "a": "Kukkiwon is the headquarters of World Taekwondo (WT). It is the global TKD HQ where rules are set and Dan-grade exams are validated.",
+   "w": [
+    "It is a greeting and a symbol of respect.",
+    "The capital of Korea",
+    "It is the annual World Taekwondo championship tournament."
+   ]
+  },
+  {
+   "id": "v8:174",
+   "kup": 5,
+   "cat": "competition",
+   "q": "Seung means",
+   "a": "Win",
+   "w": [
+    "Once",
+    "Fight",
+    "Stop"
+   ]
+  },
+  {
+   "id": "v8:175",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'punch'?",
+   "a": "Jireugi",
+   "w": [
+    "Chagi",
+    "Makgi",
+    "Seogi"
+   ]
+  },
+  {
+   "id": "v8:176",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "Apchuk means",
+   "a": "Ball of foot",
+   "w": [
+    "Blade of foot",
+    "Twisting kick",
+    "Top of the foot"
+   ]
+  },
+  {
+   "id": "v8:177",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "Mok means",
+   "a": "Neck",
+   "w": [
+    "Leg",
+    "Arm",
+    "Brain"
+   ]
+  },
+  {
+   "id": "v8:178",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "...Jireugi means",
+   "a": "Any kind of punch",
+   "w": [
+    "Any kind of block",
+    "Any kind of stance",
+    "Any kind of strike"
+   ]
+  },
+  {
+   "id": "v8:179",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Han-sonnal-makgi means",
+   "a": "One-handed hand knife block (assisting hand as fist on belt)",
+   "w": [
+    "Knife hand block; one hand to downward block; the other by the solar plexus",
+    "The balance of nature",
+    "Outward body block"
+   ]
+  },
+  {
+   "id": "v8:180",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Han-sonnal-mok-chigi means",
+   "a": "One-handed hand knife strike to the neck",
+   "w": [
+    "Back fist strike",
+    "Supporting block",
+    "Hammer-fist strike"
+   ]
+  },
+  {
+   "id": "v8:181",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Mom-dollyeo-chagi means",
+   "a": "Spinning kick",
+   "w": [
+    "Face roundhouse kick",
+    "Single Knife Hand Block and Elbow turning Face Strike",
+    "Hook kick"
+   ]
+  },
+  {
+   "id": "v8:182",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "Sonnal-makgi means",
+   "a": "Hand knife block",
+   "w": [
+    "Palm block",
+    "Outward body block",
+    "Hammer-fist"
+   ]
+  },
+  {
+   "id": "v8:183",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'roundhouse kick'?",
+   "a": "Dollyeo-chagi",
+   "w": [
+    "Ap-chagi",
+    "Yeop-chagi",
+    "Dwi-chagi"
+   ]
+  },
+  {
+   "id": "v8:184",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'side kick'?",
+   "a": "Yeop-chagi",
+   "w": [
+    "Ap-chagi",
+    "Dollyeo-chagi",
+    "Dwi-chagi"
+   ]
+  },
+  {
+   "id": "v8:185",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'knife-hand block'?",
+   "a": "Sonnal-makgi",
+   "w": [
+    "Arae-makgi",
+    "Eolgul-makgi",
+    "Momtong-makgi"
+   ]
+  },
+  {
+   "id": "v8:186",
+   "kup": 6,
+   "cat": "technique_execution",
+   "q": "Which kick strikes with the instep (baldeung)?",
+   "a": "Roundhouse kick",
+   "w": [
+    "Front kick",
+    "Side kick",
+    "Back kick"
+   ]
+  },
+  {
+   "id": "v8:187",
+   "kup": 6,
+   "cat": "technique_execution",
+   "q": "What part of the foot do you use for a baldeung-roundhouse kick (baldeung-dollyeo-chagi)?",
+   "a": "Instep (top)",
+   "w": [
+    "Bottom of the heel",
+    "Outside edge of the foot.",
+    "Side of the foot &/or heel"
+   ]
+  },
+  {
+   "id": "v8:188",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk Sam Jang?",
+   "a": "Fire and sun (Ri); pheasant",
+   "w": [
+    "Thunder (Jin); dragon",
+    "Earth (Gon); cow",
+    "Wind (Seon); rooster"
+   ]
+  },
+  {
+   "id": "v8:189",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 1 Jang?",
+   "a": "18",
+   "w": [
+    "25",
+    "20",
+    "12"
+   ]
+  },
+  {
+   "id": "v8:190",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 2 Jang?",
+   "a": "18",
+   "w": [
+    "27",
+    "25",
+    "20"
+   ]
+  },
+  {
+   "id": "v8:191",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "How many movements has Taegeuk 3 Jang?",
+   "a": "20",
+   "w": [
+    "15",
+    "26",
+    "22"
+   ]
+  },
+  {
+   "id": "v8:192",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Which poomsae does a green belt practice?",
+   "a": "Taegeuk Sam Jang",
+   "w": [
+    "Taegeuk Sa Jang",
+    "Taegeuk Chil Jang",
+    "Taegeuk I Jang"
+   ]
+  },
+  {
+   "id": "v8:193",
+   "kup": 6,
+   "cat": "philosophy",
+   "q": "What does the green belt mean?",
+   "a": "Plant growth: Taekwondo skills begin to develop.",
+   "w": [
+    "Heaven: towards which the plant matures as training progresses.",
+    "Maturity: the completion of one stage that opens the next, a mixture of all colours.",
+    "Earth: the student opens up to receive knowledge, like a seed taking root."
+   ]
+  },
+  {
+   "id": "v8:194",
+   "kup": 6,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'Sam Jang'?",
+   "a": "3",
+   "w": [
+    "13",
+    "1",
+    "6"
+   ]
+  },
+  {
+   "id": "v8:195",
+   "kup": 6,
+   "cat": "history",
+   "q": "What does WT stand for?",
+   "a": "World Taekwondo",
+   "w": [
+    "Winning Team",
+    "Worthy Target",
+    "World Tournament"
+   ]
+  },
+  {
+   "id": "new:11",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'neck'?",
+   "a": "Mok",
+   "w": [
+    "Mom",
+    "Son",
+    "Pal"
+   ]
+  },
+  {
+   "id": "new:12",
+   "kup": 6,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'ball of the foot'?",
+   "a": "Apchuk",
+   "w": [
+    "Baldeung",
+    "Balnal",
+    "Dwikkumchi"
+   ]
+  },
+  {
+   "id": "new:13",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'spinning kick'?",
+   "a": "Mom-dollyeo-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Naeryeo-chagi",
+    "Mireo-chagi"
+   ]
+  },
+  {
+   "id": "new:14",
+   "kup": 6,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'one-handed knife-hand strike to the neck'?",
+   "a": "Han-sonnal-mok-chigi",
+   "w": [
+    "Han-sonnal-makgi",
+    "Mejumeok-chigi",
+    "Deungjumeok-chigi"
+   ]
+  },
+  {
+   "id": "new:15",
+   "kup": 6,
+   "cat": "poomsae",
+   "q": "Which Taegeuk stands for Fire and sun (symbol: pheasant)?",
+   "a": "Taegeuk Sam Jang",
+   "w": [
+    "Taegeuk Il Jang",
+    "Taegeuk I Jang",
+    "Taegeuk Sa Jang"
+   ]
+  },
+  {
+   "id": "new:16",
+   "kup": 6,
+   "cat": "philosophy",
+   "q": "Which belt stands for plant growth, as Taekwondo skills begin to develop?",
+   "a": "Green belt",
+   "w": [
+    "Yellow belt",
+    "Blue belt",
+    "Red belt"
+   ]
+  },
+  {
+   "id": "new:17",
+   "kup": 6,
+   "cat": "technique_execution",
+   "q": "Which kick strikes with the ball of the foot (apchuk)?",
+   "a": "Front kick",
+   "w": [
+    "Side kick",
+    "Back kick",
+    "Hook kick"
+   ]
+  },
+  {
+   "id": "v8:196",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Bakkat-Palmok means",
+   "a": "Outer part of the forearm",
+   "w": [
+    "Inner part of the forearm",
+    "Back of the fist",
+    "Hammer-fist strike"
+   ]
+  },
+  {
+   "id": "v8:197",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "An-Palmok means",
+   "a": "Inner part of the forearm",
+   "w": [
+    "One-handed hand knife strike to the neck",
+    "Knee strike",
+    "Outer part of the forearm"
+   ]
+  },
+  {
+   "id": "v8:198",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Du-beon means",
+   "a": "Double",
+   "w": [
+    "Judge",
+    "After",
+    "Set"
+   ]
+  },
+  {
+   "id": "v8:199",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Han-beon means",
+   "a": "1 Time",
+   "w": [
+    "2 Times (double)",
+    "Finish",
+    "Ready"
+   ]
+  },
+  {
+   "id": "v8:200",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Pal means",
+   "a": "Arm",
+   "w": [
+    "Neck",
+    "Right",
+    "Foot"
+   ]
+  },
+  {
+   "id": "v8:201",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Palmok means",
+   "a": "Forearm",
+   "w": [
+    "Elbow",
+    "Wrist",
+    "Block downwards on both sides"
+   ]
+  },
+  {
+   "id": "v8:202",
+   "kup": 7,
+   "cat": "vocabulary",
+   "q": "Se-beon means",
+   "a": "3 Times (triple)",
+   "w": [
+    "1 Time (once)",
+    "Stop",
+    "Greeting"
+   ]
+  },
+  {
+   "id": "v8:203",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "Dollyeo-chagi means",
+   "a": "Round house kick",
+   "w": [
+    "Side kick",
+    "Axe kick",
+    "Bow"
+   ]
+  },
+  {
+   "id": "v8:204",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "Huryeo-chagi means",
+   "a": "Hook kick",
+   "w": [
+    "Single Knife Hand Twist Block",
+    "Round house kick",
+    "Axe kick"
+   ]
+  },
+  {
+   "id": "v8:205",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "Mireo-chagi means",
+   "a": "Straight push kick",
+   "w": [
+    "Round house kick",
+    "Foot",
+    "Swallow Form Knife Hand head block and Strike to the neck"
+   ]
+  },
+  {
+   "id": "v8:206",
+   "kup": 7,
+   "cat": "technique_execution",
+   "q": "What part of the foot to use for a push kick (mireo-chagi)?",
+   "a": "Bottom of the heel",
+   "w": [
+    "Ball of the foot",
+    "Side of the foot &/or heel",
+    "Instep (top)"
+   ]
+  },
+  {
+   "id": "v8:207",
+   "kup": 7,
+   "cat": "stance",
+   "q": "Dwit-gubi means",
+   "a": "Back stance (70% of the body weight is on the back foot)",
+   "w": [
+    "One-step-fight",
+    "Closed position (feet together)",
+    "Parallel position (feet one step apart)"
+   ]
+  },
+  {
+   "id": "v8:208",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk I Jang?",
+   "a": "Lake and joy (Tae); sheep",
+   "w": [
+    "Thunder (Jin); dragon",
+    "Heaven and light (Geon); horse",
+    "Great eternity"
+   ]
+  },
+  {
+   "id": "v8:209",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "What is the meaning of Taegeuk Il Jang?",
+   "a": "Heaven and light (Geon); horse",
+   "w": [
+    "Thunder (Jin); dragon",
+    "Fire and sun (Ri); pheasant",
+    "Wind (Seon); rooster"
+   ]
+  },
+  {
+   "id": "v8:210",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "Which poomsae does a yellow belt with green stripes practice?",
+   "a": "Taegeuk I Jang",
+   "w": [
+    "Taegeuk Yuk Jang",
+    "Taegeuk Sa Jang",
+    "Taegeuk Pal Jang"
+   ]
+  },
+  {
+   "id": "v8:211",
+   "kup": 7,
+   "cat": "poomsae",
+   "q": "Taegeuk means what?",
+   "a": "Great eternity",
+   "w": [
+    "Poomsae",
+    "Focus",
+    "Dance"
+   ]
+  },
+  {
+   "id": "v8:212",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "What does the yellow with green tags belt mean?",
+   "a": "Earth: promises of a better tomorrow.",
+   "w": [
+    "Maturity: being ready to accept responsibility.",
+    "Heaven: towards which the plant matures as training progresses.",
+    "Purity: no knowledge of Taekwondo."
+   ]
+  },
+  {
+   "id": "v8:213",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "What does cooperation mean?",
+   "a": "Working together as a team",
+   "w": [
+    "Believing in yourself",
+    "Never giving up",
+    "Showing respect to your elders"
+   ]
+  },
+  {
+   "id": "v8:214",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Why do we kihap/yell in tae kwon do?",
+   "a": "Develop spiritual strength with concentration power and confidence.",
+   "w": [
+    "Scare your opponent",
+    "To say you are finished",
+    "Because it feels good"
+   ]
+  },
+  {
+   "id": "v8:215",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Why do you belt test?",
+   "a": "To demonstrate knowledge and preparation of tae kwon do. To gain confidence by performing under pressure and to let qualified judges determine the increase in our knowledge",
+   "w": [
+    "To show off",
+    "It is compulsory",
+    "To be allowed into the next class"
+   ]
+  },
+  {
+   "id": "v8:216",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "Why is it important to get good grades in school?",
+   "a": "To develop good self-discipline and to develop good work habits and to provide opportunities for a better future",
+   "w": [
+    "To keep your parents happy",
+    "To beat your class mates",
+    "To earn lots of money"
+   ]
+  },
+  {
+   "id": "v8:217",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "How do you use cooperation at home?",
+   "a": "Have your whole family help around the house",
+   "w": [
+    "Doing all your homework alone in your room",
+    "Keeping your toys to yourself",
+    "Watching television instead of helping"
+   ]
+  },
+  {
+   "id": "v8:218",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "How do you use cooperation at school?",
+   "a": "Working together with your other fellow classmates",
+   "w": [
+    "Finishing your own work before everyone else",
+    "Keeping your answers to yourself",
+    "Studying only on your own"
+   ]
+  },
+  {
+   "id": "v8:219",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "How do you use cooperation at tae kwon do?",
+   "a": "Helping each other out",
+   "w": [
+    "Trying to beat everyone in sparring",
+    "Training hard by yourself",
+    "Ignoring the belts lower than you"
+   ]
+  },
+  {
+   "id": "v8:220",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "What is confidence?",
+   "a": "Believing in yourself",
+   "w": [
+    "Being stronger than everyone else",
+    "Never losing a match",
+    "Always being right"
+   ]
+  },
+  {
+   "id": "v8:221",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "What does geuk mean?",
+   "a": "Eternity",
+   "w": [
+    "Warning",
+    "Stop",
+    "To turn"
+   ]
+  },
+  {
+   "id": "v8:222",
+   "kup": 7,
+   "cat": "philosophy",
+   "q": "What does Tae mean? (in Tae-geuk)",
+   "a": "Great",
+   "w": [
+    "Quiet",
+    "Thunder",
+    "Right"
+   ]
+  },
+  {
+   "id": "v8:223",
+   "kup": 7,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'I Jang'?",
+   "a": "2",
+   "w": [
+    "10",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": "v8:224",
+   "kup": 7,
+   "cat": "competition",
+   "q": "Cheong means",
+   "a": "Blue",
+   "w": [
+    "Arm",
+    "Rest",
+    "Green"
+   ]
+  },
+  {
+   "id": "v8:225",
+   "kup": 7,
+   "cat": "competition",
+   "q": "Hong means",
+   "a": "Red",
+   "w": [
+    "Great",
+    "Judge",
+    "Blue"
+   ]
+  },
+  {
+   "id": "new:08",
+   "kup": 7,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'push kick'?",
+   "a": "Mireo-chagi",
+   "w": [
+    "Ap-chagi",
+    "Dollyeo-chagi",
+    "Naeryeo-chagi"
+   ]
+  },
+  {
+   "id": "new:09",
+   "kup": 7,
+   "cat": "stance",
+   "q": "What is the Korean for Back stance",
+   "a": "Dwit-gubi",
+   "w": [
+    "Ap-gubi",
+    "Juchum-seogi",
+    "Beom-seogi"
+   ]
+  },
+  {
+   "id": "new:10",
+   "kup": 7,
+   "cat": "competition",
+   "q": "What is the Korean word for 'red' (as in the red competitor)?",
+   "a": "Hong",
+   "w": [
+    "Cheong",
+    "Jeon",
+    "Seung"
+   ]
+  },
+  {
+   "id": "v8:226",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'strike'?",
+   "a": "Chigi",
+   "w": [
+    "Makgi",
+    "Jireugi",
+    "Seogi"
+   ]
+  },
+  {
+   "id": "v8:227",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Baldeung means",
+   "a": "Top of the foot",
+   "w": [
+    "Outer part of the forearm",
+    "Ball of foot",
+    "Blade of foot"
+   ]
+  },
+  {
+   "id": "v8:228",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Dollyeo means",
+   "a": "To turn",
+   "w": [
+    "Upwards",
+    "Around",
+    "Break"
+   ]
+  },
+  {
+   "id": "v8:229",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Dwikkumchi means",
+   "a": "Back of the heel",
+   "w": [
+    "Hand",
+    "Fist",
+    "Elbow"
+   ]
+  },
+  {
+   "id": "v8:230",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "Son means",
+   "a": "Hand",
+   "w": [
+    "Leg",
+    "Head",
+    "Elbow"
+   ]
+  },
+  {
+   "id": "v8:231",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "...Chigi means",
+   "a": "Any kind of strike",
+   "w": [
+    "Any kind of kick",
+    "Any kind of punch",
+    "Any kind of stance"
+   ]
+  },
+  {
+   "id": "v8:232",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Momtong-an-makgi means",
+   "a": "Block the middle body part inwards - arm is brought inwards sideways",
+   "w": [
+    "Outward body block",
+    "High Block - Head Defence",
+    "Downward block with the outer forearm"
+   ]
+  },
+  {
+   "id": "v8:233",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "Eolgul-jireugi means",
+   "a": "Fist punch to the face",
+   "w": [
+    "Upside down two fist punch",
+    "Scissor Block; At the same time front and back",
+    "Back stance (70% of the body weight is on the back foot)"
+   ]
+  },
+  {
+   "id": "v8:234",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'low block'?",
+   "a": "Arae-makgi",
+   "w": [
+    "Eolgul-makgi",
+    "Gyeongnye",
+    "Yeop-chagi"
+   ]
+  },
+  {
+   "id": "v8:235",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'high block'?",
+   "a": "Eolgul-makgi",
+   "w": [
+    "Poomsae",
+    "Arae-makgi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:236",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'front kick'?",
+   "a": "Ap-chagi",
+   "w": [
+    "Dollyeo-chagi",
+    "Gyeongnye",
+    "Hana"
+   ]
+  },
+  {
+   "id": "v8:237",
+   "kup": 8,
+   "cat": "stance",
+   "q": "What is the Korean for Horse stance",
+   "a": "Juchum-seogi",
+   "w": [
+    "Ap-gubi",
+    "Moa-seogi",
+    "Ap-seogi"
+   ]
+  },
+  {
+   "id": "v8:238",
+   "kup": 8,
+   "cat": "poomsae",
+   "q": "Which poomsae does a yellow belt practice?",
+   "a": "Taegeuk Il Jang",
+   "w": [
+    "Taegeuk Pal Jang",
+    "Taegeuk O Jang",
+    "Taegeuk Sa Jang"
+   ]
+  },
+  {
+   "id": "v8:239",
+   "kup": 8,
+   "cat": "philosophy",
+   "q": "What does the yellow belt mean?",
+   "a": "Earth: the student opens up to receive knowledge, like a seed taking root.",
+   "w": [
+    "Maturity: the completion of one stage that opens the next, a mixture of all colours.",
+    "Purity: no knowledge of Taekwondo.",
+    "Sky: unlimited boundaries, heaven towards which the plant matures as training progresses."
+   ]
+  },
+  {
+   "id": "v8:240",
+   "kup": 8,
+   "cat": "numbers",
+   "q": "What Taegeuk number is 'Il Jang'?",
+   "a": "1",
+   "w": [
+    "5",
+    "8",
+    "12"
+   ]
+  },
+  {
+   "id": "v8:241",
+   "kup": 8,
+   "cat": "command",
+   "q": "What is the Korean for Start",
+   "a": "Sijak",
+   "w": [
+    "Cheong",
+    "Kihap",
+    "Dwiro-dora"
+   ]
+  },
+  {
+   "id": "v8:242",
+   "kup": 8,
+   "cat": "command",
+   "q": "What is the Korean for Turn around",
+   "a": "Dwiro-dora",
+   "w": [
+    "Kihap",
+    "Geuman",
+    "Arae"
+   ]
+  },
+  {
+   "id": "v8:243",
+   "kup": 8,
+   "cat": "command",
+   "q": "What should you do when the master says 'Geuman'?",
+   "a": "Stop",
+   "w": [
+    "Bow",
+    "Return to the starting position",
+    "Begin / start"
+   ]
+  },
+  {
+   "id": "new:00",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'hand'?",
+   "a": "Son",
+   "w": [
+    "Bal",
+    "Mok",
+    "Pal"
+   ]
+  },
+  {
+   "id": "new:01",
+   "kup": 8,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for the top of the foot (instep)?",
+   "a": "Baldeung",
+   "w": [
+    "Apchuk",
+    "Balnal",
+    "Dwikkumchi"
+   ]
+  },
+  {
+   "id": "new:02",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'punch to the face'?",
+   "a": "Eolgul-jireugi",
+   "w": [
+    "Momtong-jireugi",
+    "Eolgul-makgi",
+    "Arae-makgi"
+   ]
+  },
+  {
+   "id": "new:03",
+   "kup": 8,
+   "cat": "technique_name",
+   "q": "What is the Korean for 'inward middle block'?",
+   "a": "Momtong-an-makgi",
+   "w": [
+    "Momtong-bakkat-makgi",
+    "Eolgul-makgi",
+    "Arae-makgi"
+   ]
+  },
+  {
+   "id": "new:04",
+   "kup": 8,
+   "cat": "command",
+   "q": "What should you do when the master says 'Dwiro-dora'?",
+   "a": "Turn around",
+   "w": [
+    "Stop",
+    "Bow",
+    "Rest"
+   ]
+  },
+  {
+   "id": "new:05",
+   "kup": 8,
+   "cat": "poomsae",
+   "q": "Which belt practises Taegeuk Il Jang?",
+   "a": "Yellow belt",
+   "w": [
+    "White belt",
+    "Green belt",
+    "Blue belt"
+   ]
+  },
+  {
+   "id": "new:06",
+   "kup": 8,
+   "cat": "philosophy",
+   "q": "Which belt stands for Earth: a seed taking root as the foundations of Taekwondo are laid?",
+   "a": "Yellow belt",
+   "w": [
+    "White belt",
+    "Green belt",
+    "Blue belt"
+   ]
+  },
+  {
+   "id": "new:07",
+   "kup": 8,
+   "cat": "stance",
+   "q": "Juchum-seogi means",
+   "a": "Horse stance",
+   "w": [
+    "Walking stance",
+    "Front long stance",
+    "Back stance"
+   ]
+  },
+  {
+   "id": "v8:244",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'kick' (the action)?",
+   "a": "Chagi",
+   "w": [
+    "Seogi",
+    "Chigi",
+    "Makgi"
+   ]
+  },
+  {
+   "id": "v8:245",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'block'?",
+   "a": "Makgi",
+   "w": [
+    "Jireugi",
+    "Chigi",
+    "Seogi"
+   ]
+  },
+  {
+   "id": "v8:246",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "What is the Korean word for 'stance'?",
+   "a": "Seogi",
+   "w": [
+    "Jireugi",
+    "Chigi",
+    "Chagi"
+   ]
+  },
+  {
+   "id": "v8:247",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Bandae-jireugi means",
+   "a": "Same-side punch (punching arm on the same side as the front leg)",
+   "w": [
+    "Opposite-hand punch (punching arm opposite the front leg)",
+    "Double punch",
+    "Upright punch"
+   ]
+  },
+  {
+   "id": "v8:248",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "An means",
+   "a": "Inwards",
+   "w": [
+    "Outwards",
+    "Upwards",
+    "Fist"
+   ]
+  },
+  {
+   "id": "v8:249",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Ap means",
+   "a": "To the front",
+   "w": [
+    "Backwards",
+    "Sideways",
+    "Ball of the foot"
+   ]
+  },
+  {
+   "id": "v8:250",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Arae means",
+   "a": "Lower = abdomen = below the belt",
+   "w": [
+    "Knee strike",
+    "Downwards",
+    "Instep (top)"
+   ]
+  },
+  {
+   "id": "v8:251",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Bakkat means",
+   "a": "Outwards",
+   "w": [
+    "Press from top to bottom",
+    "Inwards",
+    "Closed position (feet together)"
+   ]
+  },
+  {
+   "id": "v8:252",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Dojang means",
+   "a": "Training Hall",
+   "w": [
+    "Uniform",
+    "Instructor",
+    "Thank you"
+   ]
+  },
+  {
+   "id": "v8:253",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Momtong means",
+   "a": "Centre = torso = between belt and collarbone",
+   "w": [
+    "Top = face = above the collarbone",
+    "Lower = abdomen = below the belt",
+    "Discipline"
+   ]
+  },
+  {
+   "id": "v8:254",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Naeryeo means",
+   "a": "Downwards",
+   "w": [
+    "Upwards",
+    "Inwards",
+    "Any kind of kick"
+   ]
+  },
+  {
+   "id": "v8:255",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Eolgul means",
+   "a": "Top = face = above clavicle",
+   "w": [
+    "Centre = torso = between belt and collarbone",
+    "Lower = abdomen = below the belt",
+    "Back of the heel"
+   ]
+  },
+  {
+   "id": "v8:256",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Oreun means",
+   "a": "Right",
+   "w": [
+    "Left",
+    "Front",
+    "Leg"
+   ]
+  },
+  {
+   "id": "v8:257",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Tti means",
+   "a": "Belt",
+   "w": [
+    "Uniform",
+    "Headband",
+    "Kick"
+   ]
+  },
+  {
+   "id": "v8:258",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Wen means",
+   "a": "Left",
+   "w": [
+    "Right",
+    "Behind",
+    "Head"
+   ]
+  },
+  {
+   "id": "v8:259",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "... Chagi means",
+   "a": "Any kind of kick",
+   "w": [
+    "Any kind of stance",
+    "Any kind of strike",
+    "Any kind of punch"
+   ]
+  },
+  {
+   "id": "v8:260",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "... Makgi means",
+   "a": "Any kind of block",
+   "w": [
+    "Any kind of stance",
+    "Any kind of kick",
+    "Any kind of punch"
+   ]
+  },
+  {
+   "id": "v8:261",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Ap-chagi means",
+   "a": "Front Snap Kick",
+   "w": [
+    "Any kind of punch",
+    "Round house kick",
+    "Spinning kick"
+   ]
+  },
+  {
+   "id": "v8:262",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Ap-cha-olligi means",
+   "a": "Forward leg swing (straight ahead and no kick)",
+   "w": [
+    "Bottom of the heel",
+    "Sideways leg swing",
+    "Round house kick"
+   ]
+  },
+  {
+   "id": "v8:263",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Arae-makgi /Naeryeo-makgi means",
+   "a": "Downward block with the outer forearm",
+   "w": [
+    "High Block - Head Defence",
+    "Bottom of the heel",
+    "Inner forearm blocks from inside to outside"
+   ]
+  },
+  {
+   "id": "v8:264",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Du-beon-jireugi means",
+   "a": "Double fist punch",
+   "w": [
+    "Side punch",
+    "High Block - Head Defence",
+    "Fist punch to the face"
+   ]
+  },
+  {
+   "id": "v8:265",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Momtong-jireugi means",
+   "a": "Fist punch to the centre of the body (solar plexus)",
+   "w": [
+    "Spinning kick",
+    "Back of the heel",
+    "Hammer-fist strike"
+   ]
+  },
+  {
+   "id": "v8:266",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Eolgul-makgi means",
+   "a": "High Block - Head Defence",
+   "w": [
+    "Outward body block",
+    "Downward block with the outer forearm",
+    "Edge of the hand"
+   ]
+  },
+  {
+   "id": "v8:267",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Yeop-cha-olligi means",
+   "a": "Sideways leg swing",
+   "w": [
+    "Forward leg swing (straight ahead, no kick)",
+    "Side kick",
+    "Any kind of strike"
+   ]
+  },
+  {
+   "id": "v8:268",
+   "kup": 9,
+   "cat": "stance",
+   "q": "...Seogi means",
+   "a": "Any kind of stance",
+   "w": [
+    "Any kind of kick",
+    "Any kind of strike",
+    "Any kind of thrust"
+   ]
+  },
+  {
+   "id": "v8:269",
+   "kup": 9,
+   "cat": "stance",
+   "q": "What is the Korean for Attention Stance following Charyeot command",
+   "a": "Moa-seogi",
+   "w": [
+    "Juchum-seogi",
+    "Ap-gubi",
+    "Ap-seogi"
+   ]
+  },
+  {
+   "id": "v8:270",
+   "kup": 9,
+   "cat": "stance",
+   "q": "What is the Korean for Front long stance",
+   "a": "Ap-gubi",
+   "w": [
+    "Ap-seogi",
+    "Juchum-seogi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:271",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Moa-seogi means",
+   "a": "Closed position (feet together)",
+   "w": [
+    "Parallel position (feet one step apart)",
+    "Cross stance",
+    "Back stance (70% of the body weight is on the back foot)"
+   ]
+  },
+  {
+   "id": "v8:272",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Naranhi-seogi means",
+   "a": "Parallel position (feet one step apart)",
+   "w": [
+    "Cross stance",
+    "Closed stance (feet together)",
+    "Back stance (70% of the body weight is on the back foot)"
+   ]
+  },
+  {
+   "id": "v8:273",
+   "kup": 9,
+   "cat": "stance",
+   "q": "Pyeonhi-seogi means",
+   "a": "Comfortable Preparation Position - Like Naranhi-seogi but feet pointing outwards",
+   "w": [
+    "Back stance (70% of the body weight is on the back foot)",
+    "Cross stance",
+    "Closed position (feet together)"
+   ]
+  },
+  {
+   "id": "v8:274",
+   "kup": 9,
+   "cat": "stance",
+   "q": "What is the Korean for the basic ready stance?",
+   "a": "Gibon-junbi",
+   "w": [
+    "Ap-gubi",
+    "Juchum-seogi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:275",
+   "kup": 9,
+   "cat": "stance",
+   "q": "What is the Korean for Walking Stance",
+   "a": "Ap-seogi",
+   "w": [
+    "Ap-gubi",
+    "Juchum-seogi",
+    "Moa-seogi"
+   ]
+  },
+  {
+   "id": "v8:276",
+   "kup": 9,
+   "cat": "poomsae",
+   "q": "Where should you begin and end your Poomsae?",
+   "a": "The same spot that you started in",
+   "w": [
+    "Corner of the mat",
+    "At the door",
+    "Next to the judge"
+   ]
+  },
+  {
+   "id": "v8:277",
+   "kup": 9,
+   "cat": "poomsae",
+   "q": "What does 'gibon poomsae' mean?",
+   "a": "Basic form",
+   "w": [
+    "Sparring",
+    "Movement",
+    "Rehearsal"
+   ]
+  },
+  {
+   "id": "v8:278",
+   "kup": 9,
+   "cat": "poomsae",
+   "q": "What is the Korean word for form?",
+   "a": "Poomsae",
+   "w": [
+    "Kyorugi",
+    "Kihap",
+    "Dojang"
+   ]
+  },
+  {
+   "id": "v8:279",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "What does the white belt mean?",
+   "a": "Purity: no knowledge of Taekwondo.",
+   "w": [
+    "Danger and fire: cautioning the student to exercise control and opponents to be wary.",
+    "Maturity: the completion of one stage that opens the next, a mixture of all colours.",
+    "Plant growth: Taekwondo skills begin to develop."
+   ]
+  },
+  {
+   "id": "v8:280",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "The five virtues of Taekwondo",
+   "a": "Perseverance (Never give up). Courage (Don't be afraid of difficult opponents). Courtesy (treat others with respect). Justice (Caring for everyone). Volunteering (Giving your time to support others)",
+   "w": [
+    "Intelligence; trustworthiness; humaneness; courage; and sternness",
+    "Force; accuracy; speed; technique",
+    "Focus; desire; visualization; confidence"
+   ]
+  },
+  {
+   "id": "v8:281",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "What does Yin mean?",
+   "a": "The ultimate receptive power",
+   "w": [
+    "Purity",
+    "Acceptance",
+    "Laziness"
+   ]
+  },
+  {
+   "id": "v8:282",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "What is Yang?",
+   "a": "The ultimate creative power",
+   "w": [
+    "Action",
+    "Confidence",
+    "Thought"
+   ]
+  },
+  {
+   "id": "v8:283",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "Which of these is NOT part of the meaning of Tae-kwon-do?",
+   "a": "Shout/yell",
+   "w": [
+    "Foot / kicking",
+    "Hand / fist",
+    "The way or art of life"
+   ]
+  },
+  {
+   "id": "v8:284",
+   "kup": 9,
+   "cat": "philosophy",
+   "q": "What is the Ying Yang a symbol a of?",
+   "a": "The balance of nature",
+   "w": [
+    "Everything blends together",
+    "Circle of life",
+    "Opposites attract"
+   ]
+  },
+  {
+   "id": "v8:285",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 1",
+   "a": "Hana",
+   "w": [
+    "Set",
+    "Net",
+    "Yeoseot"
+   ]
+  },
+  {
+   "id": "v8:286",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 2",
+   "a": "Dul",
+   "w": [
+    "Net",
+    "Daseot",
+    "Ilgop"
+   ]
+  },
+  {
+   "id": "v8:287",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 3",
+   "a": "Set",
+   "w": [
+    "Dul",
+    "Yeoseot",
+    "Yeol"
+   ]
+  },
+  {
+   "id": "v8:288",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 4",
+   "a": "Net",
+   "w": [
+    "Set",
+    "Daseot",
+    "Ahop"
+   ]
+  },
+  {
+   "id": "v8:289",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 5",
+   "a": "Daseot",
+   "w": [
+    "Net",
+    "Yeoseot",
+    "Yeodeol"
+   ]
+  },
+  {
+   "id": "v8:290",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 6",
+   "a": "Yeoseot",
+   "w": [
+    "Daseot",
+    "Ilgop",
+    "Set"
+   ]
+  },
+  {
+   "id": "v8:291",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 7",
+   "a": "Ilgop",
+   "w": [
+    "Yeoseot",
+    "Yeodeol",
+    "Dul"
+   ]
+  },
+  {
+   "id": "v8:292",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 8",
+   "a": "Yeodeol",
+   "w": [
+    "Ilgop",
+    "Ahop",
+    "Net"
+   ]
+  },
+  {
+   "id": "v8:293",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 9",
+   "a": "Ahop",
+   "w": [
+    "Yeodeol",
+    "Yeol",
+    "Daseot"
+   ]
+  },
+  {
+   "id": "v8:294",
+   "kup": 9,
+   "cat": "numbers",
+   "q": "What is the Korean for 10",
+   "a": "Yeol",
+   "w": [
+    "Ahop",
+    "Yeodeol",
+    "Yeoseot"
+   ]
+  },
+  {
+   "id": "v8:295",
+   "kup": 9,
+   "cat": "history",
+   "q": "What is tae kwon do?",
+   "a": "Tae means technique of the foot kicking and jumping. Kwon means techniques of the hand punches strikes and blocks. Do means the art and manner of life",
+   "w": [
+    "Train. Balance. Strength.",
+    "Focus; visualization; confidence",
+    "You, me, fight"
+   ]
+  },
+  {
+   "id": "v8:296",
+   "kup": 9,
+   "cat": "history",
+   "q": "Which country does Taekwondo come from?",
+   "a": "Korea",
+   "w": [
+    "Japan",
+    "China",
+    "Australia"
+   ]
+  },
+  {
+   "id": "v8:297",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "How many hands to use when you're bowing to give something to somebody else?",
+   "a": "2",
+   "w": [
+    "Left only",
+    "Right only",
+    "Either"
+   ]
+  },
+  {
+   "id": "v8:298",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "When do you bow?",
+   "a": "We bow when we enter and exit the school. When we enter and exit the dojang. We bow to the Masters. We bow to the instructors. We bow to all other black belts and our fellow students.",
+   "w": [
+    "When you make a mistake",
+    "Whenever you take a rest",
+    "After scoring a point in sparring"
+   ]
+  },
+  {
+   "id": "v8:299",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "Why do we bow?",
+   "a": "To show respect",
+   "w": [
+    "Because you are told to",
+    "To stay out of trouble",
+    "To say hello when you don’t know Korean"
+   ]
+  },
+  {
+   "id": "v8:300",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "How do you address the master?",
+   "a": "Sabeom-nim",
+   "w": [
+    "Bro",
+    "Kukkiwon",
+    "Chigi"
+   ]
+  },
+  {
+   "id": "v8:301",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "How should you line up?",
+   "a": "Rank then age",
+   "w": [
+    "Tallest to shortest",
+    "Fattest to thinnest",
+    "Order does not matter"
+   ]
+  },
+  {
+   "id": "v8:302",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "What is the bow?",
+   "a": "It is a greeting and a symbol of respect.",
+   "w": [
+    "A way to warm up before training",
+    "A signal that you have scored a point",
+    "A type of blocking technique"
+   ]
+  },
+  {
+   "id": "v8:303",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "What is the Korean for Bow",
+   "a": "Gyeongnye",
+   "w": [
+    "Seung",
+    "Kihap",
+    "Kwon"
+   ]
+  },
+  {
+   "id": "v8:304",
+   "kup": 9,
+   "cat": "etiquette",
+   "q": "How should a student greet the master at the start of class?",
+   "a": "Bow",
+   "w": [
+    "High-5",
+    "Stand at attention",
+    "Kihap"
+   ]
+  },
+  {
+   "id": "v8:305",
+   "kup": 9,
+   "cat": "command",
+   "q": "Kyorugi-junbi means",
+   "a": "Preparation position for sparring",
+   "w": [
+    "Basic ready stance",
+    "Breaking ready stance",
+    "It is a greeting and a symbol of respect."
+   ]
+  },
+  {
+   "id": "v8:306",
+   "kup": 9,
+   "cat": "command",
+   "q": "Baro means",
+   "a": "Return to the starting position.",
+   "w": [
+    "Turn around",
+    "Stand at attention",
+    "Hook kick"
+   ]
+  },
+  {
+   "id": "v8:307",
+   "kup": 9,
+   "cat": "command",
+   "q": "Charyeot means",
+   "a": "Attention",
+   "w": [
+    "Continue",
+    "Shout",
+    "Ready"
+   ]
+  },
+  {
+   "id": "v8:308",
+   "kup": 9,
+   "cat": "command",
+   "q": "Junbi means",
+   "a": "Ready",
+   "w": [
+    "Shout",
+    "Goodbye",
+    "Greeting"
+   ]
+  },
+  {
+   "id": "v8:309",
+   "kup": 9,
+   "cat": "command",
+   "q": "Gamsahamnida means",
+   "a": "Thank you",
+   "w": [
+    "Continue",
+    "Shout",
+    "Master"
+   ]
+  },
+  {
+   "id": "v8:310",
+   "kup": 9,
+   "cat": "command",
+   "q": "Swieo means",
+   "a": "Rest",
+   "w": [
+    "Attention",
+    "Shout",
+    "Ready"
+   ]
+  },
+  {
+   "id": "v8:311",
+   "kup": 9,
+   "cat": "command",
+   "q": "What is the Korean for Stop",
+   "a": "Geuman",
+   "w": [
+    "Kihap",
+    "Charyeot",
+    "Hong"
+   ]
+  },
+  {
+   "id": "v8:312",
+   "kup": 9,
+   "cat": "command",
+   "q": "What is the Korean for Yell/shout",
+   "a": "Kihap",
+   "w": [
+    "Geuman",
+    "Baro",
+    "Charyeot"
+   ]
+  },
+  {
+   "id": "v8:313",
+   "kup": 9,
+   "cat": "command",
+   "q": "What should you do when the master says 'Charyeot'?",
+   "a": "Stand at attention",
+   "w": [
+    "Stop",
+    "Wait",
+    "Bow"
+   ]
+  },
+  {
+   "id": "v8:314",
+   "kup": 9,
+   "cat": "command",
+   "q": "What should you do when the master says 'Junbi'?",
+   "a": "Take the ready position",
+   "w": [
+    "Stop",
+    "Bow",
+    "Rest"
+   ]
+  },
+  {
+   "id": "v8:315",
+   "kup": 9,
+   "cat": "command",
+   "q": "What should you do when the master says 'Sijak'?",
+   "a": "Begin / start",
+   "w": [
+    "Stop",
+    "Rest",
+    "Return to the starting position"
+   ]
+  },
+  {
+   "id": "new:36",
+   "kup": 9,
+   "cat": "vocabulary",
+   "q": "Kyorugi means",
+   "a": "Sparring",
+   "w": [
+    "Breaking",
+    "Self-defence",
+    "Forms"
+   ]
+  },
+  {
+   "id": "new:37",
+   "kup": 9,
+   "cat": "technique_name",
+   "q": "Baro-jireugi means",
+   "a": "Opposite-hand punch (punching arm opposite the front leg)",
+   "w": [
+    "Same-side punch (punching arm on the same side as the front leg)",
+    "Double punch",
+    "Face punch"
+   ]
+  }
+ ]
+}

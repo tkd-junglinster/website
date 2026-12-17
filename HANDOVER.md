@@ -106,6 +106,8 @@ are added:
 - **Competitions** ✅ (built) — automatically updated calendar (see below)
 - **About** ✅ (built) — what taekwondo is, the five virtues, dojang etiquette,
   photo use (still to add: coach names/grades)
+- **Belt quiz** ✅ (built) — practice for the belt-exam quiz, English and German
+  only (see below)
 - **News & gallery** — simple posts with a photo and text (hidden from the nav
   for now; the `/news` pages exist but aren't linked)
 
@@ -164,6 +166,28 @@ inside:
 
 To remove an event, delete its folder. There is a worked example you can safely
 delete: `src/content/events/club-belt-grading-2026/`.
+
+### Belt exam practice (the "Belt quiz" menu item)
+
+A practice page for the children's belt-exam quiz, at **`/practice/en`** and
+**`/practice/de`**. Unlike the rest of the site, the language comes at the end of the
+address. There is no French version, because the real exam quiz (Google Forms) is
+only in English and German. In French, the menu goes to `/practice/`, where you
+choose English or Deutsch.
+
+- Children pick the belt they are **testing for**, answer 10, 20 or all questions,
+  and see the right answer straight away. At the end they can practise just
+  their mistakes, or read every question with its answer.
+- The page remembers which questions a child already knows **on that device
+  only** (the browser's local storage). There is no login, and nothing is sent anywhere.
+- A link like `/practice/en#kup5` opens a belt directly, which is handy to send to parents.
+
+**The questions are not edited here.** They come from the quiz project
+(`C:\code\tkd-kup-quiz`): after changing its master spreadsheets, run
+`uv run tools/export_practice_questions.py` there. It rewrites
+`src/data/practice/en.json` and `de.json` in this project; then publish as usual.
+The page's own wording (buttons, belt names, topic names) is in
+`src/i18n/practice.ts`; the page itself is `src/components/PracticeQuiz.astro`.
 
 ---
 

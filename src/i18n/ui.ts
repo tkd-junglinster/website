@@ -30,6 +30,7 @@ export const ui = {
     'nav.training': 'Entraînement',
     'nav.competitions': 'Compétitions',
     'nav.calendar': 'Calendrier',
+    'nav.practice': 'Quiz de grade',
     'nav.news': 'Actualités',
 
     'home.hero.title': 'Bienvenue au TKD Junglinster',
@@ -85,6 +86,7 @@ export const ui = {
     'nav.training': 'Training',
     'nav.competitions': 'Competitions',
     'nav.calendar': 'Calendar',
+    'nav.practice': 'Belt quiz',
     'nav.news': 'News & gallery',
 
     'home.hero.title': 'Welcome to TKD Junglinster',
@@ -141,6 +143,7 @@ export const ui = {
     'nav.training': 'Training',
     'nav.competitions': 'Wettkämpfe',
     'nav.calendar': 'Kalender',
+    'nav.practice': 'Gürtel-Quiz',
     'nav.news': 'Aktuelles',
 
     'home.hero.title': 'Willkommen beim TKD Junglinster',

@@ -1,10 +1,28 @@
 import { ui, defaultLang, type Lang, type UiKey } from './ui';
 
+/**
+ * The belt exam practice quiz puts its language at the END of the address
+ * (/practice/en, /practice/de) and has no French version. /practice/ on its
+ * own is a page for choosing the language.
+ */
+const PRACTICE = '/practice';
+const isPracticePath = (pathname: string) =>
+  pathname === PRACTICE || pathname.startsWith(`${PRACTICE}/`);
+
 /** Work out the current language from the page URL (e.g. /en/about -> 'en'). */
 export function getLangFromUrl(url: URL): Lang {
-  const [, lang] = url.pathname.split('/');
-  if (lang && lang in ui) return lang as Lang;
+  const segments = url.pathname.split('/').filter(Boolean);
+  const first = segments[0];
+  if (first && first in ui) return first as Lang;
+  // Practice pages: /practice/de -> 'de'.
+  const last = segments.at(-1);
+  if (isPracticePath(url.pathname) && last && last in ui) return last as Lang;
   return defaultLang;
+}
+
+/** Address of the practice quiz for a site language (French -> the chooser). */
+export function practicePath(lang: Lang): string {
+  return lang === 'fr' ? `${PRACTICE}/` : `${PRACTICE}/${lang}`;
 }
 
 /** Returns a translation function `t('some.key')` for the given language. */
@@ -19,6 +37,7 @@ export function useTranslations(lang: Lang) {
  * the same page in another language (e.g. /fr/about + 'en' -> /en/about).
  */
 export function getLocalizedPath(pathname: string, targetLang: Lang): string {
+  if (isPracticePath(pathname)) return practicePath(targetLang);
   const segments = pathname.split('/');
   if (segments[1] && segments[1] in ui) {
     segments[1] = targetLang;
