@@ -54,7 +54,7 @@
    "id": "v8:4",
    "kup": 1,
    "cat": "technique_name",
-   "q": "Gawi-chagi bedeutet",
+   "q": "Kawi-chagi bedeutet",
    "a": "In einem Sprung wird zuerst Yeop-chagi rechts, dann Biteureo-chagi links ausgeführt",
    "w": [
     "Mit beiden Füßen in einem Sprung nach vorne treten",
@@ -66,7 +66,7 @@
    "id": "v8:5",
    "kup": 1,
    "cat": "technique_name",
-   "q": "Geodeureo-bakkat-makgi (gyeonumsae) bedeutet",
+   "q": "Keodeureo-bakkat-makgi (kyeonumsae) bedeutet",
    "a": "Mit beiden Fäusten unterstützter Block",
    "w": [
     "Unterstützter Block",
@@ -355,11 +355,11 @@
    "kup": 1,
    "cat": "history",
    "q": "In alten Zeiten war Korea in 3 Königreiche geteilt; nenne sie",
-   "a": "Silla; Baekje; und Goguryeo",
+   "a": "Silla; Baekje; und Koguryo",
    "w": [
-    "Silla; Joseon; und Goryeo",
-    "Baekje; Gaya; und Balhae",
-    "Goguryeo; Joseon; und Han"
+    "Silla; Joseon; und Koryo",
+    "Baekje; Kaya; und Balhae",
+    "Koguryo; Joseon; und Han"
    ]
   },
   {
@@ -426,7 +426,7 @@
    "id": "v8:32",
    "kup": 2,
    "cat": "vocabulary",
-   "q": "Gawi bedeutet",
+   "q": "Kawi bedeutet",
    "a": "Schere",
    "w": [
     "Hefter",
@@ -438,7 +438,7 @@
    "id": "v8:33",
    "kup": 2,
    "cat": "technique_name",
-   "q": "Batangson-momtong-geodeureo-an-makgi bedeutet",
+   "q": "Batangson-momtong-keodeureo-an-makgi bedeutet",
    "a": "Unterstützter Handballen-Körperblock",
    "w": [
     "Unterstützter Block",
@@ -462,7 +462,7 @@
    "id": "v8:35",
    "kup": 2,
    "cat": "technique_name",
-   "q": "Gawi-makgi bedeutet",
+   "q": "Kawi-makgi bedeutet",
    "a": "Scherenblock; gleichzeitig vorne und hinten",
    "w": [
     "Mit beiden Fäusten unterstützter Block",
@@ -474,7 +474,7 @@
    "id": "v8:36",
    "kup": 2,
    "cat": "technique_name",
-   "q": "Geodeureo-makgi bedeutet",
+   "q": "Keodeureo-makgi bedeutet",
    "a": "Unterstützter Block",
    "w": [
     "Fußstoß rückwärts",
@@ -655,9 +655,9 @@
    "kup": 2,
    "cat": "technique_name",
    "q": "Wie lautet das koreanische Wort für 'Scherenblock'?",
-   "a": "Gawi-makgi",
+   "a": "Kawi-makgi",
    "w": [
-    "Geodeureo-makgi",
+    "Keodeureo-makgi",
     "Santeul-makgi",
     "Sonnal-makgi"
    ]
@@ -959,7 +959,7 @@
    "w": [
     "Sonnal-makgi",
     "Arae-makgi",
-    "Gawi-makgi"
+    "Kawi-makgi"
    ]
   },
   {
@@ -981,7 +981,7 @@
    "q": "Wie lautet das koreanische Wort für 'auseinander' (wie bei einem Block zu beiden Seiten)?",
    "a": "Hechyeo",
    "w": [
-    "Gawi",
+    "Kawi",
     "Jeotyeo",
     "Bandae"
    ]
@@ -1113,7 +1113,7 @@
    "q": "Mejumeok-chigi bedeutet",
    "a": "Hammerfaustschlag",
    "w": [
-    "Gibon-junbi",
+    "Kibon-junbi",
     "Hakenkick",
     "Faustrückenschlag"
    ]
@@ -1278,7 +1278,7 @@
    "id": "v8:89",
    "kup": 4,
    "cat": "poomsae",
-   "q": "Annyeonghi gaseyo bedeutet",
+   "q": "Annyeonghi kaseyo bedeutet",
    "a": "Auf Wiedersehen",
    "w": [
     "Begrüßung",
@@ -1410,7 +1410,7 @@
    "id": "v8:100",
    "kup": 4,
    "cat": "competition",
-   "q": "Gyeong-go bedeutet",
+   "q": "Kyeong-go bedeutet",
    "a": "Verwarnung",
    "w": [
     "Große Ewigkeit",
@@ -1446,7 +1446,7 @@
    "id": "v8:103",
    "kup": 4,
    "cat": "competition",
-   "q": "Sil-gyeok bedeutet",
+   "q": "Sil-kyeok bedeutet",
    "a": "Disqualifikation",
    "w": [
     "Sieg",
@@ -1602,7 +1602,7 @@
    "id": "v8:115",
    "kup": 5,
    "cat": "vocabulary",
-   "q": "Gyeokpa bedeutet",
+   "q": "Kyeokpa bedeutet",
    "a": "Bruchtest",
    "w": [
     "Reparieren",
@@ -3727,7 +3727,7 @@
    "kup": 9,
    "cat": "stance",
    "q": "Wie lautet das koreanische Wort für die Grund-Bereitschaftsstellung?",
-   "a": "Gibon-junbi",
+   "a": "Kibon-junbi",
    "w": [
     "Ap-gubi",
     "Juchum-seogi",
@@ -3762,7 +3762,7 @@
    "id": "v8:277",
    "kup": 9,
    "cat": "poomsae",
-   "q": "Was bedeutet 'gibon poomsae'?",
+   "q": "Was bedeutet 'kibon poomsae'?",
    "a": "Grundform",
    "w": [
     "Kyorugi",
@@ -4146,7 +4146,7 @@
    "id": "v8:309",
    "kup": 9,
    "cat": "command",
-   "q": "Gamsahamnida bedeutet",
+   "q": "Kamsahamnida bedeutet",
    "a": "Danke",
    "w": [
     "Weitermachen",

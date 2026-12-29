@@ -54,7 +54,7 @@
    "id": "v8:4",
    "kup": 1,
    "cat": "technique_name",
-   "q": "Gawi-chagi means",
+   "q": "Kawi-chagi means",
    "a": "In one jump first Yeop-chagi right then Biteureo-chagi left is executed",
    "w": [
     "Kicking forward with both feet in one jump",
@@ -66,7 +66,7 @@
    "id": "v8:5",
    "kup": 1,
    "cat": "technique_name",
-   "q": "Geodeureo-bakkat-makgi (gyeonumsae) means",
+   "q": "Keodeureo-bakkat-makgi (kyeonumsae) means",
    "a": "Two fist-assisting block",
    "w": [
     "Supporting block",
@@ -355,11 +355,11 @@
    "kup": 1,
    "cat": "history",
    "q": "In ancient times Korea was divided into 3 kingdoms; name them",
-   "a": "Silla; Baekje; and Goguryeo",
+   "a": "Silla; Baekje; and Koguryo",
    "w": [
-    "Silla; Joseon; and Goryeo",
-    "Baekje; Gaya; and Balhae",
-    "Goguryeo; Joseon; and Han"
+    "Silla; Joseon; and Koryo",
+    "Baekje; Kaya; and Balhae",
+    "Koguryo; Joseon; and Han"
    ]
   },
   {
@@ -426,7 +426,7 @@
    "id": "v8:32",
    "kup": 2,
    "cat": "vocabulary",
-   "q": "Gawi means",
+   "q": "Kawi means",
    "a": "Scissors",
    "w": [
     "Stapler",
@@ -438,7 +438,7 @@
    "id": "v8:33",
    "kup": 2,
    "cat": "technique_name",
-   "q": "Batangson-momtong-geodeureo-an-makgi means",
+   "q": "Batangson-momtong-keodeureo-an-makgi means",
    "a": "Assisted Palm hand body block",
    "w": [
     "Supporting block",
@@ -462,7 +462,7 @@
    "id": "v8:35",
    "kup": 2,
    "cat": "technique_name",
-   "q": "Gawi-makgi means",
+   "q": "Kawi-makgi means",
    "a": "Scissor Block; At the same time front and back",
    "w": [
     "Two fist-assisting block",
@@ -474,7 +474,7 @@
    "id": "v8:36",
    "kup": 2,
    "cat": "technique_name",
-   "q": "Geodeureo-makgi means",
+   "q": "Keodeureo-makgi means",
    "a": "Supporting block",
    "w": [
     "Back kick",
@@ -655,9 +655,9 @@
    "kup": 2,
    "cat": "technique_name",
    "q": "What is the Korean for 'scissor block'?",
-   "a": "Gawi-makgi",
+   "a": "Kawi-makgi",
    "w": [
-    "Geodeureo-makgi",
+    "Keodeureo-makgi",
     "Santeul-makgi",
     "Sonnal-makgi"
    ]
@@ -959,7 +959,7 @@
    "w": [
     "Sonnal-makgi",
     "Arae-makgi",
-    "Gawi-makgi"
+    "Kawi-makgi"
    ]
   },
   {
@@ -981,7 +981,7 @@
    "q": "What is the Korean word for 'apart' (as in a block to both sides)?",
    "a": "Hechyeo",
    "w": [
-    "Gawi",
+    "Kawi",
     "Jeotyeo",
     "Bandae"
    ]
@@ -1113,7 +1113,7 @@
    "q": "Mejumeok-chigi means",
    "a": "Hammer-fist strike",
    "w": [
-    "Gibon-junbi",
+    "Kibon-junbi",
     "Hook kick",
     "Back fist strike"
    ]
@@ -1278,7 +1278,7 @@
    "id": "v8:89",
    "kup": 4,
    "cat": "poomsae",
-   "q": "Annyeonghi gaseyo means",
+   "q": "Annyeonghi kaseyo means",
    "a": "Good bye",
    "w": [
     "Greeting",
@@ -1410,7 +1410,7 @@
    "id": "v8:100",
    "kup": 4,
    "cat": "competition",
-   "q": "Gyeong-go means",
+   "q": "Kyeong-go means",
    "a": "Warning",
    "w": [
     "Great eternity",
@@ -1446,7 +1446,7 @@
    "id": "v8:103",
    "kup": 4,
    "cat": "competition",
-   "q": "Sil-gyeok means",
+   "q": "Sil-kyeok means",
    "a": "Disqualification",
    "w": [
     "Win",
@@ -1602,7 +1602,7 @@
    "id": "v8:115",
    "kup": 5,
    "cat": "vocabulary",
-   "q": "Gyeokpa means",
+   "q": "Kyeokpa means",
    "a": "Breaking",
    "w": [
     "Fixing",
@@ -3727,7 +3727,7 @@
    "kup": 9,
    "cat": "stance",
    "q": "What is the Korean for the basic ready stance?",
-   "a": "Gibon-junbi",
+   "a": "Kibon-junbi",
    "w": [
     "Ap-gubi",
     "Juchum-seogi",
@@ -3762,7 +3762,7 @@
    "id": "v8:277",
    "kup": 9,
    "cat": "poomsae",
-   "q": "What does 'gibon poomsae' mean?",
+   "q": "What does 'kibon poomsae' mean?",
    "a": "Basic form",
    "w": [
     "Sparring",
@@ -4146,7 +4146,7 @@
    "id": "v8:309",
    "kup": 9,
    "cat": "command",
-   "q": "Gamsahamnida means",
+   "q": "Kamsahamnida means",
    "a": "Thank you",
    "w": [
     "Continue",
