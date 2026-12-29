@@ -177,7 +177,8 @@ choose English or Deutsch.
 
 - Children pick the belt they are **testing for**, answer 10, 20 or all questions,
   and see the right answer straight away. At the end they can practise just
-  their mistakes, or read every question with its answer.
+  their mistakes. There is no list of all questions and answers on purpose: it
+  could be printed and used in the real quiz.
 - The page remembers which questions a child already knows **on that device
   only** (the browser's local storage). There is no login, and nothing is sent anywhere.
 - A link like `/practice/en#kup5` opens a belt directly, which is handy to send to parents.

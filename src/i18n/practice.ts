@@ -48,7 +48,6 @@ export const practiceText = {
     scopeNew: 'Only what is new for this belt ({n})',
     scopeHelp: 'The real quiz also asks about the earlier belts.',
     start: 'Start practising',
-    study: 'Read all questions and answers',
 
     questionOf: 'Question {i} of {n}',
     quit: 'Stop',
@@ -68,8 +67,6 @@ export const practiceText = {
     retryMistakes: 'Practise my mistakes',
     again: 'New round',
 
-    studyTitle: 'All questions and answers',
-    studyIntro: 'Read through these, then try a practice round.',
     back: '← Back',
 
     belts: {
@@ -122,7 +119,6 @@ export const practiceText = {
     scopeNew: 'Nur das Neue für diesen Gürtel ({n})',
     scopeHelp: 'Das echte Quiz fragt auch Stoff von früheren Gürteln ab.',
     start: 'Üben starten',
-    study: 'Alle Fragen und Antworten lesen',
 
     questionOf: 'Frage {i} von {n}',
     quit: 'Beenden',
@@ -142,8 +138,6 @@ export const practiceText = {
     retryMistakes: 'Meine Fehler üben',
     again: 'Neue Runde',
 
-    studyTitle: 'Alle Fragen und Antworten',
-    studyIntro: 'Lies sie durch und probiere dann eine Übungsrunde.',
     back: '← Zurück',
 
     belts: {

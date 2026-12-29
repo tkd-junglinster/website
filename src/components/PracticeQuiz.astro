@@ -130,9 +130,6 @@ const payload = JSON.stringify({ t, questions }).replace(/</g, '\\u003c');
         <button id="pq-start" type="button" class="rounded-md bg-brand-red px-6 py-3 text-lg font-semibold text-white transition-colors hover:bg-brand-red-dark">
           {t.start}
         </button>
-        <button id="pq-study-btn" type="button" class="rounded-md border-2 border-brand-black/15 px-6 py-3 font-semibold transition-colors hover:border-brand-black">
-          {t.study}
-        </button>
       </div>
     </div>
   </div>
@@ -175,15 +172,6 @@ const payload = JSON.stringify({ t, questions }).replace(/</g, '\\u003c');
       <h2 class="text-xl font-bold">{t.mistakesTitle}</h2>
       <ol id="pq-mistakes" class="mt-4 space-y-4"></ol>
     </div>
-  </div>
-
-  <!-- 4. Read-through list of all questions with their answers -->
-  <div id="pq-study" class="mt-10" hidden>
-    <button id="pq-study-back" type="button" class="font-semibold text-brand-black/70 underline hover:text-brand-red">{t.back}</button>
-    <h2 class="mt-4 text-2xl font-bold">{t.studyTitle}</h2>
-    <p id="pq-study-sub" class="mt-1 text-brand-black/70"></p>
-    <p class="mt-1 text-sm text-brand-black/60">{t.studyIntro}</p>
-    <div id="pq-study-list" class="mt-6 space-y-8"></div>
   </div>
 
   <script is:inline type="application/json" id="pq-data" set:html={payload} />
@@ -257,7 +245,7 @@ const payload = JSON.stringify({ t, questions }).replace(/</g, '\\u003c');
     return shuffle([...notKnown, ...isKnown].slice(0, n));
   }
 
-  const screens = ['pq-setup', 'pq-quiz', 'pq-results', 'pq-study'];
+  const screens = ['pq-setup', 'pq-quiz', 'pq-results'];
   function show(id: string) {
     for (const s of screens) $(s).hidden = s !== id;
     $('pq-intro').hidden = id !== 'pq-setup'; // more room for the question on phones
@@ -328,7 +316,6 @@ const payload = JSON.stringify({ t, questions }).replace(/</g, '\\u003c');
     startRound(pickRound(p, count === 'all' ? p.length : count));
   };
   $('pq-start').addEventListener('click', newRound);
-  $('pq-study-btn').addEventListener('click', showStudy);
 
   // ---- 2. quiz ----------------------------------------------------------------
   const ANSWER = 'w-full rounded-lg border-2 px-4 py-3 text-left text-lg transition-colors';
@@ -436,32 +423,6 @@ const payload = JSON.stringify({ t, questions }).replace(/</g, '\\u003c');
     updateOptions();
     show('pq-setup');
   });
-
-  // ---- 4. study list ------------------------------------------------------------
-  function showStudy() {
-    const p = pool();
-    $('pq-study-sub').textContent = `Kup ${kup} · ${t.belts[kup]} · ${p.length}`;
-    const byCat = new Map<string, Question[]>();
-    for (const q of p) byCat.set(q.cat, [...(byCat.get(q.cat) ?? []), q]);
-    const cats = Object.keys(t.categories).filter((c) => byCat.has(c));
-    for (const c of byCat.keys()) if (!cats.includes(c)) cats.push(c);
-    $('pq-study-list').replaceChildren(
-      ...cats.map((c) => {
-        const sec = el('section', '');
-        sec.append(el('h3', 'border-b-2 border-brand-red pb-1 text-lg font-bold', t.categories[c] ?? c));
-        const ul = el('ul', 'mt-3 divide-y divide-brand-black/10');
-        for (const q of byCat.get(c)!.sort((a, b) => b.kup - a.kup)) {
-          const li = el('li', 'py-3');
-          li.append(el('p', '', q.q), el('p', 'mt-1 font-semibold text-green-800', q.a));
-          ul.append(li);
-        }
-        sec.append(ul);
-        return sec;
-      }),
-    );
-    show('pq-study');
-  }
-  $('pq-study-back').addEventListener('click', () => show('pq-setup'));
 
   // ---- start: a link like /practice/en#kup5 opens that belt; otherwise the
   // belt chosen last time on this device.

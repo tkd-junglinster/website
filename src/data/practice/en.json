@@ -1,6 +1,6 @@
 {
  "source": "tkd_master_v9_EN.xlsx",
- "exported": "2026-12-17",
+ "exported": "2026-12-29",
  "questions": [
   {
    "id": "v8:0",
@@ -1458,7 +1458,7 @@
    "id": "v8:104",
    "kup": 4,
    "cat": "command",
-   "q": "Gyesok means",
+   "q": "Kye-sok means",
    "a": "Continue",
    "w": [
     "Stop",
@@ -1470,7 +1470,7 @@
    "id": "v8:105",
    "kup": 4,
    "cat": "command",
-   "q": "Gallyeo means",
+   "q": "Kal-yeo means",
    "a": "Break",
    "w": [
     "Ready",
@@ -1482,7 +1482,7 @@
    "id": "v8:106",
    "kup": 4,
    "cat": "command",
-   "q": "Gyeongnye means",
+   "q": "Kyeong-rye means",
    "a": "Bow",
    "w": [
     "Reverse",
@@ -3154,7 +3154,7 @@
    "a": "Arae-makgi",
    "w": [
     "Eolgul-makgi",
-    "Gyeongnye",
+    "Kyeong-rye",
     "Yeop-chagi"
    ]
   },
@@ -3178,7 +3178,7 @@
    "a": "Ap-chagi",
    "w": [
     "Dollyeo-chagi",
-    "Gyeongnye",
+    "Kyeong-rye",
     "Hana"
    ]
   },
@@ -3250,7 +3250,7 @@
    "a": "Dwiro-dora",
    "w": [
     "Kihap",
-    "Geuman",
+    "Keu-man",
     "Arae"
    ]
   },
@@ -3258,7 +3258,7 @@
    "id": "v8:243",
    "kup": 8,
    "cat": "command",
-   "q": "What should you do when the master says 'Geuman'?",
+   "q": "What should you do when the master says 'Keu-man'?",
    "a": "Stop",
    "w": [
     "Bow",
@@ -4075,7 +4075,7 @@
    "kup": 9,
    "cat": "etiquette",
    "q": "What is the Korean for Bow",
-   "a": "Gyeongnye",
+   "a": "Kyeong-rye",
    "w": [
     "Seung",
     "Kihap",
@@ -4171,7 +4171,7 @@
    "kup": 9,
    "cat": "command",
    "q": "What is the Korean for Stop",
-   "a": "Geuman",
+   "a": "Keu-man",
    "w": [
     "Kihap",
     "Charyeot",
@@ -4185,7 +4185,7 @@
    "q": "What is the Korean for Yell/shout",
    "a": "Kihap",
    "w": [
-    "Geuman",
+    "Keu-man",
     "Baro",
     "Charyeot"
    ]

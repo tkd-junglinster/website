@@ -1,6 +1,6 @@
 {
  "source": "tkd_master_v9_DE.xlsx",
- "exported": "2026-12-17",
+ "exported": "2026-12-29",
  "questions": [
   {
    "id": "v8:0",
@@ -1435,7 +1435,7 @@
    "kup": 4,
    "cat": "competition",
    "q": "Sihap bedeutet",
-   "a": "Kampf",
+   "a": "Wettkampf",
    "w": [
     "Trainingshalle",
     "Teamarbeit",
@@ -1451,14 +1451,14 @@
    "w": [
     "Sieg",
     "Gegner",
-    "Schrei"
+    "Kihap"
    ]
   },
   {
    "id": "v8:104",
    "kup": 4,
    "cat": "command",
-   "q": "Gyesok bedeutet",
+   "q": "Kye-sok bedeutet",
    "a": "Weitermachen",
    "w": [
     "Stopp",
@@ -1470,7 +1470,7 @@
    "id": "v8:105",
    "kup": 4,
    "cat": "command",
-   "q": "Gallyeo bedeutet",
+   "q": "Kal-yeo bedeutet",
    "a": "Trennen",
    "w": [
     "Bereit",
@@ -1482,7 +1482,7 @@
    "id": "v8:106",
    "kup": 4,
    "cat": "command",
-   "q": "Gyeongnye bedeutet",
+   "q": "Kyeong-rye bedeutet",
    "a": "Verbeugung",
    "w": [
     "Umgekehrt",
@@ -1583,7 +1583,7 @@
    "w": [
     "Hammerfaustschlag zum Kopf.",
     "Drehkick",
-    "Einschrittkampf"
+    "Ein-Schritt-Kyorugi"
    ]
   },
   {
@@ -1606,7 +1606,7 @@
    "a": "Bruchtest",
    "w": [
     "Reparieren",
-    "Freikampf",
+    "Kyorugi",
     "Springen"
    ]
   },
@@ -1655,7 +1655,7 @@
    "w": [
     "Ohrläppchen",
     "Fußkante und/oder Ferse",
-    "Einschrittkampf"
+    "Ein-Schritt-Kyorugi"
    ]
   },
   {
@@ -1914,7 +1914,7 @@
    "id": "v8:141",
    "kup": 5,
    "cat": "philosophy",
-   "q": "Warum üben wir kontrollierten Freikampf?",
+   "q": "Warum üben wir Kyorugi mit Kontrolle?",
    "a": "Um geistige Disziplin zu zeigen und körperliche Kontrolle über unsere Techniken zu beweisen und um Selbstvertrauen aufzubauen, das einen starken Geist erkennen lässt.",
    "w": [
     "Um stark zu werden",
@@ -2314,7 +2314,7 @@
    "a": "Sieg",
    "w": [
     "Einmal",
-    "Kampf",
+    "Kyorugi",
     "Stopp"
    ]
   },
@@ -2793,7 +2793,7 @@
    "q": "Dwit-gubi bedeutet",
    "a": "Rückwärtsstellung (70 % des Körpergewichts auf dem hinteren Fuß)",
    "w": [
-    "Einschrittkampf",
+    "Ein-Schritt-Kyorugi",
     "Geschlossene Stellung (Füße zusammen)",
     "Parallelstellung (Füße eine Schrittbreite auseinander)"
    ]
@@ -2874,7 +2874,7 @@
    "id": "v8:214",
    "kup": 7,
    "cat": "philosophy",
-   "q": "Warum machen wir im Tae Kwon Do einen Kihap/Schrei?",
+   "q": "Warum machen wir im Tae Kwon Do einen Kihap?",
    "a": "Geistige Stärke durch Konzentrationskraft und Selbstvertrauen entwickeln.",
    "w": [
     "Deinen Gegner erschrecken",
@@ -2937,7 +2937,7 @@
    "q": "Wie wendest du Zusammenarbeit im Tae Kwon Do an?",
    "a": "Einander helfen",
    "w": [
-    "Versuchen, jeden im Freikampf zu besiegen",
+    "Versuchen, jeden im Kyorugi zu besiegen",
     "Allein hart trainieren",
     "Die niedrigeren Gürtel ignorieren"
    ]
@@ -3154,7 +3154,7 @@
    "a": "Arae-makgi",
    "w": [
     "Eolgul-makgi",
-    "Gyeongnye",
+    "Kyeong-rye",
     "Yeop-chagi"
    ]
   },
@@ -3178,7 +3178,7 @@
    "a": "Ap-chagi",
    "w": [
     "Dollyeo-chagi",
-    "Gyeongnye",
+    "Kyeong-rye",
     "Hana"
    ]
   },
@@ -3250,7 +3250,7 @@
    "a": "Dwiro-dora",
    "w": [
     "Kihap",
-    "Geuman",
+    "Keu-man",
     "Arae"
    ]
   },
@@ -3258,7 +3258,7 @@
    "id": "v8:243",
    "kup": 8,
    "cat": "command",
-   "q": "Was sollst du tun, wenn der Meister 'Geuman' sagt?",
+   "q": "Was sollst du tun, wenn der Meister 'Keu-man' sagt?",
    "a": "Stopp",
    "w": [
     "Verbeugung",
@@ -3765,7 +3765,7 @@
    "q": "Was bedeutet 'gibon poomsae'?",
    "a": "Grundform",
    "w": [
-    "Freikampf",
+    "Kyorugi",
     "Bewegung",
     "Probe"
    ]
@@ -3835,7 +3835,7 @@
    "kup": 9,
    "cat": "philosophy",
    "q": "Welches davon ist NICHT Teil der Bedeutung von Tae-kwon-do?",
-   "a": "Schreien/Brüllen",
+   "a": "Kihap (Kampfschrei)",
    "w": [
     "Fuß / Treten",
     "Hand / Faust",
@@ -3983,7 +3983,7 @@
    "w": [
     "Training. Gleichgewicht. Kraft.",
     "Fokus; Visualisierung; Selbstvertrauen",
-    "Du, ich, Kampf"
+    "Du, ich, Kyorugi"
    ]
   },
   {
@@ -4019,7 +4019,7 @@
    "w": [
     "Wenn du einen Fehler machst",
     "Wann immer du eine Pause machst",
-    "Nach einem Punktgewinn im Freikampf"
+    "Nach einem Punktgewinn im Kyorugi"
    ]
   },
   {
@@ -4075,7 +4075,7 @@
    "kup": 9,
    "cat": "etiquette",
    "q": "Wie lautet das koreanische Wort für Verbeugung",
-   "a": "Gyeongnye",
+   "a": "Kyeong-rye",
    "w": [
     "Seung",
     "Kihap",
@@ -4126,7 +4126,7 @@
    "a": "Achtung",
    "w": [
     "Weitermachen",
-    "Schrei",
+    "Kihap",
     "Bereit"
    ]
   },
@@ -4137,7 +4137,7 @@
    "q": "Junbi bedeutet",
    "a": "Bereit",
    "w": [
-    "Schrei",
+    "Kihap",
     "Auf Wiedersehen",
     "Begrüßung"
    ]
@@ -4150,7 +4150,7 @@
    "a": "Danke",
    "w": [
     "Weitermachen",
-    "Schrei",
+    "Kihap",
     "Meister"
    ]
   },
@@ -4162,7 +4162,7 @@
    "a": "Pause",
    "w": [
     "Achtung",
-    "Schrei",
+    "Kihap",
     "Bereit"
    ]
   },
@@ -4171,7 +4171,7 @@
    "kup": 9,
    "cat": "command",
    "q": "Wie lautet das koreanische Wort für Stopp",
-   "a": "Geuman",
+   "a": "Keu-man",
    "w": [
     "Kihap",
     "Charyeot",
@@ -4182,10 +4182,10 @@
    "id": "v8:312",
    "kup": 9,
    "cat": "command",
-   "q": "Wie lautet das koreanische Wort für Schreien/Brüllen",
+   "q": "Wie lautet das koreanische Wort für Kampfschrei",
    "a": "Kihap",
    "w": [
-    "Geuman",
+    "Keu-man",
     "Baro",
     "Charyeot"
    ]
